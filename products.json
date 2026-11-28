@@ -16612,15 +16612,13 @@
               "kind": "decant",
               "ml": 10,
               "price": 125,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-11-26"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "decant",
               "ml": 30,
               "price": 360,
-              "first_seen": "2026-11-26",
-              "sold_since": "2026-11-26"
+              "first_seen": "2026-11-26"
             },
             {
               "kind": "leftover",
@@ -16640,8 +16638,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1050,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-11-27"
+              "first_seen": "2026-07-19"
             }
           ],
           "image": "images/asad-bourbon--og-perfume.jpg",
@@ -20144,23 +20141,21 @@
             {
               "kind": "decant",
               "ml": 10,
-              "price": 175,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-07-23"
+              "price": 210,
+              "first_seen": "2026-07-19"
             },
             {
-              "kind": "leftover",
-              "ml": 50,
-              "price": 800,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
+              "kind": "decant",
+              "ml": 30,
+              "price": 575,
+              "first_seen": "2026-11-28",
+              "sold_since": "2026-11-28"
             },
             {
               "kind": "full",
               "ml": 100,
-              "price": 1600,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
+              "price": 1800,
+              "first_seen": "2026-07-19"
             }
           ],
           "image": "images/azzure-aoud--og-perfume.jpg",
@@ -39202,7 +39197,8 @@
               "kind": "leftover",
               "ml": 50,
               "price": 750,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-11-28"
             },
             {
               "kind": "full",
@@ -40709,7 +40705,8 @@
               "kind": "decant",
               "ml": 30,
               "price": 400,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-11-28"
             },
             {
               "kind": "leftover",
@@ -57370,6 +57367,33 @@
           ],
           "image": "images/fakhar-black--mazaya.jpg",
           "product_url": "https://mazaya.eg/en/spray-fakhar-lattafa-man-100-ml"
+        },
+        {
+          "name": "og-perfume",
+          "url": "https://og-perfume.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 135,
+              "first_seen": "2026-11-28"
+            },
+            {
+              "kind": "decant",
+              "ml": 30,
+              "price": 350,
+              "first_seen": "2026-11-28",
+              "sold_since": "2026-11-28"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1050,
+              "first_seen": "2026-11-28"
+            }
+          ],
+          "image": "images/fakhar-black--og-perfume.jpg",
+          "product_url": "https://og-perfume.com/products/fakhar-lattafa-men-lattafa"
         }
       ],
       "_hero_source": "sniffz",
@@ -149856,7 +149880,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 375,
-              "first_seen": "2026-08-22"
+              "first_seen": "2026-08-22",
+              "sold_since": "2026-11-28"
             },
             {
               "kind": "full",
@@ -196593,7 +196618,7 @@
       "dupe_of": [
         "L'Interdit — Givenchy"
       ],
-      "image": "images/fakhar-lattafa-plain--eslam-nasser.jpg",
+      "image": "images/fakhar-lattafa-plain.jpg",
       "accords": [],
       "stores": [
         {
@@ -196621,9 +196646,35 @@
           ],
           "image": "images/fakhar-lattafa-plain--eslam-nasser.jpg",
           "product_url": "https://www.facebook.com/groups/720783370622840/posts/905558275478681"
+        },
+        {
+          "name": "og-perfume",
+          "url": "https://og-perfume.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 135,
+              "first_seen": "2026-11-28"
+            },
+            {
+              "kind": "decant",
+              "ml": 30,
+              "price": 350,
+              "first_seen": "2026-11-28"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1050,
+              "first_seen": "2026-11-28"
+            }
+          ],
+          "image": "images/fakhar-lattafa-plain--og-perfume.jpg",
+          "product_url": "https://og-perfume.com/products/fakhar-lattafa-women-lattafa"
         }
       ],
-      "_hero_source": "EsLam Nasser"
+      "_hero_source": "og-perfume"
     },
     {
       "id": "scoppio-jean-antoine",
@@ -199353,21 +199404,23 @@
             {
               "kind": "decant",
               "ml": 10,
-              "price": 220,
-              "first_seen": "2026-08-26"
+              "price": 195,
+              "first_seen": "2026-08-26",
+              "prev_price": 220
             },
             {
               "kind": "decant",
               "ml": 30,
-              "price": 625,
+              "price": 535,
               "first_seen": "2026-08-26",
-              "sold_since": "2026-09-13"
+              "prev_price": 625
             },
             {
               "kind": "full",
               "ml": 100,
-              "price": 1900,
-              "first_seen": "2026-08-26"
+              "price": 1650,
+              "first_seen": "2026-08-26",
+              "prev_price": 1900
             }
           ],
           "image": "images/imperial-ocean--og-perfume.jpg",
@@ -199795,8 +199848,7 @@
               "kind": "leftover",
               "ml": 50,
               "price": 875,
-              "first_seen": "2026-10-29",
-              "sold_since": "2026-11-07"
+              "first_seen": "2026-10-29"
             },
             {
               "kind": "full",
@@ -221402,7 +221454,8 @@
               "kind": "decant",
               "ml": 30,
               "price": 630,
-              "first_seen": "2026-11-23"
+              "first_seen": "2026-11-23",
+              "sold_since": "2026-11-28"
             },
             {
               "kind": "full",
@@ -223764,7 +223817,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 280,
-              "first_seen": "2026-11-06"
+              "first_seen": "2026-11-06",
+              "sold_since": "2026-11-28"
             },
             {
               "kind": "decant",
@@ -223784,8 +223838,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2500,
-              "first_seen": "2026-11-06",
-              "sold_since": "2026-11-26"
+              "first_seen": "2026-11-06"
             }
           ],
           "image": "images/ameer--og-perfume.jpg",
