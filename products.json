@@ -85879,13 +85879,20 @@
           "offers": [
             {
               "kind": "decant",
+              "ml": 3,
+              "price": 185,
+              "first_seen": "2026-11-28"
+            },
+            {
+              "kind": "decant",
               "ml": 5,
               "price": 225,
-              "first_seen": "2026-07-17"
+              "first_seen": "2026-07-17",
+              "sold_since": "2026-11-28"
             }
           ],
           "image": "images/kenzo-homme-indigo--mo-shawky.jpg",
-          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/kenzo-homme-indigo-5ml-356"
+          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/kenzo-homme-indigo-3ml-608"
         },
         {
           "name": "sniffz",
@@ -108369,7 +108376,7 @@
             }
           ],
           "image": "images/million-gold-for-her-edp--mo-shawky.jpg",
-          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/rabanne-million-gold-for-her-edp-5ml-388"
+          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/rabanne-million-gold-for-her-edp-3ml-448"
         },
         {
           "name": "Ahmed Abdel Kareem",
@@ -214889,7 +214896,7 @@
             }
           ],
           "image": "images/eld-o-experimentum-crucis--mo-shawky.jpg",
-          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/etat-libre-d-orange-experimentum-crucis-10ml-551"
+          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/etat-libre-d-orange-experimentum-crucis-5ml-552"
         }
       ],
       "_hero_source": "MO Shawky"
