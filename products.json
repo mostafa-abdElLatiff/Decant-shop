@@ -41083,8 +41083,9 @@
             {
               "kind": "full",
               "ml": 200,
-              "price": 2050,
-              "first_seen": "2026-07-19"
+              "price": 1650,
+              "first_seen": "2026-07-19",
+              "prev_price": 2050
             }
           ],
           "image": "images/dangerous-arrogate--eldesoki-fragrances.jpg",
@@ -119746,6 +119747,12 @@
               "sold_since": "2026-10-23"
             },
             {
+              "kind": "leftover",
+              "ml": 70,
+              "price": 975,
+              "first_seen": "2026-11-28"
+            },
+            {
               "kind": "full",
               "ml": 150,
               "price": 1750,
@@ -119753,7 +119760,7 @@
             }
           ],
           "image": "images/nude-coral-diamond--eldesoki-fragrances.jpg",
-          "product_url": "https://eldesoki-fragrances.com/product/nude-coral-10ml%d9%86%d9%88%d8%af-%d9%83%d9%88%d8%b1%d8%a7%d9%84-%d9%a1%d9%a0%d9%85%d9%84%d9%8a-%d8%b2%d8%ac%d8%a7%d8%ac%d8%a9-%d8%a7%d8%a8%d8%b1%d8%a7%d9%82/"
+          "product_url": "https://eldesoki-fragrances.com/product/nude-coral-diamond-80ml/"
         },
         {
           "name": "emaratiscents",
@@ -158298,6 +158305,12 @@
             },
             {
               "kind": "leftover",
+              "ml": 30,
+              "price": 675,
+              "first_seen": "2026-11-28"
+            },
+            {
+              "kind": "leftover",
               "ml": 60,
               "price": 1250,
               "first_seen": "2026-09-26",
@@ -158311,7 +158324,7 @@
             }
           ],
           "image": "images/strike-black--eldesoki-fragrances.jpg",
-          "product_url": "https://eldesoki-fragrances.com/product/strick-black-60ml%d8%b3%d8%aa%d8%b1%d8%a7%d9%8a%d9%83-%d8%a8%d9%84%d8%a7%d9%83-%d9%a6%d9%a0%d9%85%d9%84%d9%8a/"
+          "product_url": "https://eldesoki-fragrances.com/product/strike-black-30ml-%d8%b3%d8%aa%d8%b1%d8%a7%d9%8a%d9%83-%d8%a8%d9%84%d8%a7%d9%83-%d9%a3%d9%a0%d9%85%d9%84%d9%8a/"
         },
         {
           "name": "emaratiscents",
@@ -224556,8 +224569,9 @@
             {
               "kind": "full",
               "ml": 200,
-              "price": 1950,
-              "first_seen": "2026-11-11"
+              "price": 1650,
+              "first_seen": "2026-11-11",
+              "prev_price": 1950
             }
           ],
           "image": "images/frankel-black-out-assaf--eldesoki-fragrances.jpg",
@@ -224583,8 +224597,9 @@
             {
               "kind": "full",
               "ml": 200,
-              "price": 1850,
-              "first_seen": "2026-11-11"
+              "price": 1550,
+              "first_seen": "2026-11-11",
+              "prev_price": 1850
             }
           ],
           "image": "images/kilkat-monaya-ezz-oud--eldesoki-fragrances.jpg",
@@ -224611,8 +224626,7 @@
               "kind": "full",
               "ml": 6,
               "price": 150,
-              "first_seen": "2026-11-12",
-              "prev_price": 175
+              "first_seen": "2026-11-12"
             }
           ],
           "image": "images/don-roll-french-fragrance--eldesoki-fragrances.jpg",
@@ -229997,6 +230011,87 @@
         }
       ],
       "_hero_source": "roseperfume"
+    },
+    {
+      "id": "emerald-soul-tester",
+      "name_ar": "ايميرالد سول تستر ١٠ملي",
+      "name_en": "Emerald Soul tester &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/emerald-soul-tester.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 160,
+              "first_seen": "2026-11-28"
+            }
+          ],
+          "image": "images/emerald-soul-tester--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/emerald-soul-tester-10ml-%d8%a7%d9%8a%d9%85%d9%8a%d8%b1%d8%a7%d9%84%d8%af-%d8%b3%d9%88%d9%84-%d8%aa%d8%b3%d8%aa%d8%b1-%d9%a1%d9%a0%d9%85%d9%84%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "nude-coral-tester",
+      "name_ar": "نود كورال تستر ١٠ملي",
+      "name_en": "Nude Coral tester &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/nude-coral-tester.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 160,
+              "first_seen": "2026-11-28"
+            }
+          ],
+          "image": "images/nude-coral-tester--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/nude-coral-tester-10ml-%d9%86%d9%88%d8%af-%d9%83%d9%88%d8%b1%d8%a7%d9%84-%d8%aa%d8%b3%d8%aa%d8%b1-%d9%a1%d9%a0%d9%85%d9%84%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "emerald-soul",
+      "name_ar": "ايميرالد سول ٧٠ملي",
+      "name_en": "Emerald Soul &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/emerald-soul.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "leftover",
+              "ml": 70,
+              "price": 975,
+              "first_seen": "2026-11-28"
+            }
+          ],
+          "image": "images/emerald-soul--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/emerald-soul-70ml-%d8%a7%d9%8a%d9%85%d9%8a%d8%b1%d8%a7%d9%84%d8%af-%d8%b3%d9%88%d9%84-%d9%a7%d9%a0%d9%85%d9%84%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
     }
   ]
 }
