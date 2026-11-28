@@ -35992,7 +35992,8 @@
               "kind": "full",
               "ml": 55,
               "price": 3675,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-11-28"
             }
           ],
           "image": "images/club-de-nuit-precieux-i-unisex--mazaya.jpg",
@@ -128954,7 +128955,8 @@
               "kind": "full",
               "ml": 100,
               "price": 6225,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-11-28"
             }
           ],
           "image": "images/paco-rabanne-men-s-1-million-golden-oud-edp--mazaya.jpg",
@@ -130202,15 +130204,23 @@
               "kind": "full",
               "ml": 50,
               "price": 4612,
-              "first_seen": "2026-11-21",
-              "sold_since": "2026-11-21"
+              "first_seen": "2026-11-28",
+              "sold_since": "2026-11-28"
             },
             {
               "kind": "full",
               "ml": 100,
-              "price": 9050,
+              "price": 6788,
               "first_seen": "2026-11-13",
-              "sold_since": "2026-11-22"
+              "prev_price": 9050,
+              "sold_since": "2026-11-28"
+            },
+            {
+              "kind": "full",
+              "ml": 150,
+              "price": 8175,
+              "first_seen": "2026-11-28",
+              "sold_since": "2026-11-28"
             }
           ],
           "image": "images/pasha-de-cartier-parfum--mazaya.jpg",
@@ -147840,7 +147850,7 @@
             }
           ],
           "image": "images/scandal-intense-men--mazaya.jpg",
-          "product_url": "https://mazaya.eg/en/scandal-intense-men-100-ml"
+          "product_url": "https://mazaya.eg/en/scandal-intense-men"
         },
         {
           "name": "faces",
@@ -147911,7 +147921,6 @@
               "ml": 50,
               "price": 5100,
               "first_seen": "2026-07-23",
-              "prev_price": 6800,
               "sold_since": "2026-07-23"
             },
             {
@@ -147919,7 +147928,7 @@
               "ml": 100,
               "price": 6900,
               "first_seen": "2026-07-23",
-              "prev_price": 9200
+              "sold_since": "2026-11-28"
             }
           ],
           "image": "images/scandal-re24-him-parfum--mazaya.jpg",
@@ -158948,7 +158957,7 @@
             }
           ],
           "image": "images/stronger-with-you-intensely--mazaya.jpg",
-          "product_url": "https://mazaya.eg/en/emporio-armani-stronger-with-you-intensely-edp123455-html12"
+          "product_url": "https://mazaya.eg/en/emporio-armani-stronger-with-you-intensely-30ml"
         },
         {
           "name": "faces",
@@ -182386,7 +182395,8 @@
               "kind": "full",
               "ml": 60,
               "price": 4725,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-11-28"
             },
             {
               "kind": "full",
@@ -218364,13 +218374,14 @@
             {
               "kind": "full",
               "ml": 50,
-              "price": 5175,
+              "price": 4650,
               "first_seen": "2026-10-12",
+              "prev_price": 5175,
               "sold_since": "2026-11-28"
             }
           ],
           "image": "images/the-one-pour-homme-parfum--mazaya.jpg",
-          "product_url": "https://mazaya.eg/en/the-one-pour-homme-parfum-50ml"
+          "product_url": "https://mazaya.eg/en/the-one-pour-homme-eau-de-parfum-50ml"
         }
       ],
       "_hero_source": "mazaya"
@@ -228814,7 +228825,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1046,
-              "first_seen": "2026-11-20"
+              "first_seen": "2026-11-20",
+              "sold_since": "2026-11-28"
             }
           ],
           "image": "images/charisma-homme-eau-de-parfum--mazaya.jpg",
