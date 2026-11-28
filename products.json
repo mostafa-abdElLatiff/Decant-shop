@@ -2170,7 +2170,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1850,
-              "first_seen": "2026-01-01"
+              "first_seen": "2026-01-01",
+              "sold_since": "2026-11-28"
             }
           ],
           "image": "images/9pm-night-out--sniffz.jpg",
@@ -23131,6 +23132,24 @@
           "url": "https://sniffz-eg.com/",
           "offers": [
             {
+              "kind": "decant",
+              "ml": 3,
+              "price": 400,
+              "first_seen": "2026-11-28"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 570,
+              "first_seen": "2026-11-28"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 950,
+              "first_seen": "2026-11-28"
+            },
+            {
               "kind": "full",
               "ml": 100,
               "price": 9750,
@@ -23138,7 +23157,7 @@
             }
           ],
           "image": "images/bianco-latte--sniffz.jpg",
-          "product_url": "https://sniffz-eg.com/products/giardini-di-toscana-bianco-latte-copy"
+          "product_url": "https://sniffz-eg.com/products/giardini-di-toscana-bianco-latte"
         },
         {
           "name": "Ahmed Abdel Kareem",
@@ -97154,7 +97173,8 @@
               "kind": "decant",
               "ml": 5,
               "price": 410,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-11-28"
             },
             {
               "kind": "decant",
@@ -99648,22 +99668,19 @@
               "kind": "decant",
               "ml": 3,
               "price": 165,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-11-28"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 220,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-11-28"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 340,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-11-28"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "full",
@@ -113718,7 +113735,8 @@
               "kind": "full",
               "ml": 100,
               "price": 4990,
-              "first_seen": "2026-01-01"
+              "first_seen": "2026-01-01",
+              "sold_since": "2026-11-28"
             }
           ],
           "image": "images/myslf-le-parfum--sniffz.jpg",
@@ -118303,22 +118321,19 @@
               "kind": "decant",
               "ml": 3,
               "price": 145,
-              "first_seen": "2026-09-30",
-              "sold_since": "2026-11-27"
+              "first_seen": "2026-09-30"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 195,
-              "first_seen": "2026-09-30",
-              "sold_since": "2026-11-27"
+              "first_seen": "2026-09-30"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 295,
-              "first_seen": "2026-09-30",
-              "sold_since": "2026-11-27"
+              "first_seen": "2026-09-30"
             }
           ],
           "image": "images/noir-150ml-al-majed-oud--sniffz.jpg",
