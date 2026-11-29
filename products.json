@@ -1581,27 +1581,6 @@
           "url": "https://sniffz-eg.com/",
           "offers": [
             {
-              "kind": "decant",
-              "ml": 3,
-              "price": 135,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
-            },
-            {
-              "kind": "decant",
-              "ml": 5,
-              "price": 180,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
-            },
-            {
-              "kind": "decant",
-              "ml": 10,
-              "price": 280,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
-            },
-            {
               "kind": "full",
               "ml": 100,
               "price": 1950,
@@ -1609,7 +1588,7 @@
             }
           ],
           "image": "images/9pm--sniffz.jpg",
-          "product_url": "https://sniffz-eg.com/products/afnan-9pm"
+          "product_url": "https://sniffz-eg.com/products/afnan-9pm-full-sealed"
         },
         {
           "name": "emaratiscents",
@@ -1877,8 +1856,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2000,
-              "first_seen": "2026-01-01"
+              "price": 1600,
+              "first_seen": "2026-01-01",
+              "prev_price": 2000
             }
           ],
           "image": "images/9pm-elixir--sniffz.jpg",
@@ -7148,27 +7128,6 @@
           "url": "https://sniffz-eg.com/",
           "offers": [
             {
-              "kind": "decant",
-              "ml": 3,
-              "price": 695,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
-            },
-            {
-              "kind": "decant",
-              "ml": 5,
-              "price": 990,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
-            },
-            {
-              "kind": "decant",
-              "ml": 10,
-              "price": 1650,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
-            },
-            {
               "kind": "full",
               "ml": 100,
               "price": 18000,
@@ -7176,7 +7135,7 @@
             }
           ],
           "image": "images/alexandria-ii--sniffz.jpg",
-          "product_url": "https://sniffz-eg.com/products/xerjoff-alexandria-ii"
+          "product_url": "https://sniffz-eg.com/products/xerjoff-alexandria-ii-full-sealed"
         },
         {
           "name": "eldesoki-fragrances",
@@ -8429,30 +8388,30 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 165,
+              "price": 130,
               "first_seen": "2026-07-19",
-              "sold_since": "2026-11-05"
+              "prev_price": 165
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 215,
+              "price": 170,
               "first_seen": "2026-07-19",
-              "sold_since": "2026-11-05"
+              "prev_price": 215
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 330,
+              "price": 260,
               "first_seen": "2026-07-19",
-              "sold_since": "2026-11-05"
+              "prev_price": 330
             },
             {
               "kind": "full",
               "ml": 100,
-              "price": 2550,
+              "price": 2100,
               "first_seen": "2026-01-01",
-              "sold_since": "2026-08-12"
+              "prev_price": 2550
             }
           ],
           "image": "images/amber-empire--sniffz.jpg",
@@ -10960,14 +10919,33 @@
           "url": "https://sniffz-eg.com/",
           "offers": [
             {
+              "kind": "decant",
+              "ml": 3,
+              "price": 1135,
+              "first_seen": "2026-11-29"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 1620,
+              "first_seen": "2026-11-29"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 2700,
+              "first_seen": "2026-11-29"
+            },
+            {
               "kind": "full",
               "ml": 50,
               "price": 17500,
-              "first_seen": "2026-01-01"
+              "first_seen": "2026-01-01",
+              "sold_since": "2026-11-29"
             }
           ],
           "image": "images/angels-share-paradis--sniffz.jpg",
-          "product_url": "https://sniffz-eg.com/products/kilian-angels-share-paradis-full-sealed"
+          "product_url": "https://sniffz-eg.com/products/kilian-angels-share-paradis"
         }
       ],
       "_hero_source": "sniffz",
@@ -16531,20 +16509,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 145,
-              "first_seen": "2026-07-19"
+              "price": 110,
+              "first_seen": "2026-07-19",
+              "prev_price": 145
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 180,
-              "first_seen": "2026-07-19"
+              "price": 145,
+              "first_seen": "2026-07-19",
+              "prev_price": 180
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 270,
-              "first_seen": "2026-07-19"
+              "price": 220,
+              "first_seen": "2026-07-19",
+              "prev_price": 270
             },
             {
               "kind": "full",
@@ -17028,8 +17009,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1550,
-              "first_seen": "2026-11-17"
+              "price": 1200,
+              "first_seen": "2026-11-17",
+              "prev_price": 1550
             }
           ],
           "image": "images/asad-elixir-lattafa-perfumes--sniffz.jpg",
@@ -48735,27 +48717,6 @@
           "url": "https://sniffz-eg.com/",
           "offers": [
             {
-              "kind": "decant",
-              "ml": 3,
-              "price": 145,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
-            },
-            {
-              "kind": "decant",
-              "ml": 5,
-              "price": 180,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
-            },
-            {
-              "kind": "decant",
-              "ml": 10,
-              "price": 280,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
-            },
-            {
               "kind": "full",
               "ml": 100,
               "price": 1800,
@@ -48763,7 +48724,7 @@
             }
           ],
           "image": "images/eclaire--sniffz.jpg",
-          "product_url": "https://sniffz-eg.com/products/lattafa-eclaire"
+          "product_url": "https://sniffz-eg.com/products/lattafa-eclaire-full-sealed"
         },
         {
           "name": "eldesoki-fragrances",
@@ -50694,14 +50655,14 @@
               "ml": 5,
               "price": 140,
               "first_seen": "2026-11-27",
-              "sold_since": "2026-11-27"
+              "sold_since": "2026-11-29"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 210,
               "first_seen": "2026-11-24",
-              "sold_since": "2026-11-24"
+              "sold_since": "2026-11-29"
             },
             {
               "kind": "full",
@@ -69189,20 +69150,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 165,
-              "first_seen": "2026-08-05"
+              "price": 135,
+              "first_seen": "2026-08-05",
+              "prev_price": 165
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 215,
-              "first_seen": "2026-08-05"
+              "price": 175,
+              "first_seen": "2026-08-05",
+              "prev_price": 215
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 330,
-              "first_seen": "2026-08-05"
+              "price": 270,
+              "first_seen": "2026-08-05",
+              "prev_price": 330
             }
           ],
           "image": "images/hawas-chrome--sniffz.jpg",
@@ -72838,27 +72802,24 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 195,
-              "first_seen": "2026-01-01"
+              "price": 170,
+              "first_seen": "2026-01-01",
+              "prev_price": 195
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 260,
-              "first_seen": "2026-01-01"
+              "price": 230,
+              "first_seen": "2026-01-01",
+              "prev_price": 260
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 400,
-              "first_seen": "2026-01-01"
-            },
-            {
-              "kind": "full",
-              "ml": 100,
-              "price": 2300,
+              "price": 350,
               "first_seen": "2026-01-01",
-              "sold_since": "2026-11-14"
+              "prev_price": 400,
+              "sold_since": "2026-11-29"
             }
           ],
           "image": "images/hersh-2-hersh--sniffz.jpg",
@@ -74296,20 +74257,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 210,
-              "first_seen": "2026-07-19"
+              "price": 180,
+              "first_seen": "2026-07-19",
+              "prev_price": 210
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 285,
-              "first_seen": "2026-07-19"
+              "price": 240,
+              "first_seen": "2026-07-19",
+              "prev_price": 285
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 450,
-              "first_seen": "2026-07-19"
+              "price": 370,
+              "first_seen": "2026-07-19",
+              "prev_price": 450
             }
           ],
           "image": "images/homme-eau-de-toilette-intense--sniffz.jpg",
@@ -78404,20 +78368,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 165,
-              "first_seen": "2026-10-05"
+              "price": 150,
+              "first_seen": "2026-10-05",
+              "prev_price": 165
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 215,
-              "first_seen": "2026-10-05"
+              "price": 195,
+              "first_seen": "2026-10-05",
+              "prev_price": 215
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 330,
-              "first_seen": "2026-10-05"
+              "price": 300,
+              "first_seen": "2026-10-05",
+              "prev_price": 330
             },
             {
               "kind": "full",
@@ -85283,20 +85250,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 145,
-              "first_seen": "2026-07-19"
+              "price": 125,
+              "first_seen": "2026-07-19",
+              "prev_price": 145
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 190,
-              "first_seen": "2026-07-19"
+              "price": 165,
+              "first_seen": "2026-07-19",
+              "prev_price": 190
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 290,
-              "first_seen": "2026-07-19"
+              "price": 250,
+              "first_seen": "2026-07-19",
+              "prev_price": 290
             }
           ],
           "image": "images/kayaan-classic--sniffz.jpg",
@@ -85626,27 +85596,6 @@
           "url": "https://sniffz-eg.com/",
           "offers": [
             {
-              "kind": "decant",
-              "ml": 3,
-              "price": 245,
-              "first_seen": "2026-01-01",
-              "sold_since": "2026-08-21"
-            },
-            {
-              "kind": "decant",
-              "ml": 5,
-              "price": 325,
-              "first_seen": "2026-01-01",
-              "sold_since": "2026-08-21"
-            },
-            {
-              "kind": "decant",
-              "ml": 10,
-              "price": 500,
-              "first_seen": "2026-01-01",
-              "sold_since": "2026-08-21"
-            },
-            {
               "kind": "full",
               "ml": 110,
               "price": 4250,
@@ -85654,7 +85603,7 @@
             }
           ],
           "image": "images/kenzo-homme-eau-de-parfum--sniffz.jpg",
-          "product_url": "https://sniffz-eg.com/products/kenzo-homme-eau-de-parfum-1"
+          "product_url": "https://sniffz-eg.com/products/kenzo-homme-eau-de-parfum"
         },
         {
           "name": "MO Shawky",
@@ -85921,23 +85870,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 185,
+              "price": 170,
               "first_seen": "2026-07-19",
-              "sold_since": "2026-11-26"
+              "prev_price": 185
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 250,
+              "price": 230,
               "first_seen": "2026-07-19",
-              "sold_since": "2026-11-26"
+              "prev_price": 250
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 400,
+              "price": 350,
               "first_seen": "2026-07-19",
-              "sold_since": "2026-11-18"
+              "prev_price": 400
             }
           ],
           "image": "images/kenzo-homme-indigo--sniffz.jpg",
@@ -86491,20 +86440,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 130,
-              "first_seen": "2026-07-19"
+              "price": 115,
+              "first_seen": "2026-07-19",
+              "prev_price": 130
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 170,
-              "first_seen": "2026-07-19"
+              "price": 150,
+              "first_seen": "2026-07-19",
+              "prev_price": 170
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 260,
-              "first_seen": "2026-07-19"
+              "price": 230,
+              "first_seen": "2026-07-19",
+              "prev_price": 260
             }
           ],
           "image": "images/khamrah--sniffz.jpg",
@@ -86832,21 +86784,20 @@
               "kind": "decant",
               "ml": 5,
               "price": 170,
-              "first_seen": "2026-10-24",
-              "sold_since": "2026-11-29"
+              "first_seen": "2026-10-24"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 260,
-              "first_seen": "2026-10-24",
-              "sold_since": "2026-11-24"
+              "first_seen": "2026-10-24"
             },
             {
               "kind": "full",
               "ml": 100,
               "price": 1800,
-              "first_seen": "2026-10-16"
+              "first_seen": "2026-10-16",
+              "sold_since": "2026-11-29"
             }
           ],
           "image": "images/khamrah-dukhan--sniffz.jpg",
@@ -86919,20 +86870,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 130,
-              "first_seen": "2026-07-19"
+              "price": 120,
+              "first_seen": "2026-07-19",
+              "prev_price": 130
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 170,
-              "first_seen": "2026-07-19"
+              "price": 160,
+              "first_seen": "2026-07-19",
+              "prev_price": 170
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 260,
-              "first_seen": "2026-07-19"
+              "price": 240,
+              "first_seen": "2026-07-19",
+              "prev_price": 260
             },
             {
               "kind": "full",
@@ -87187,13 +87141,6 @@
               "ml": 10,
               "price": 280,
               "first_seen": "2026-01-01"
-            },
-            {
-              "kind": "full",
-              "ml": 100,
-              "price": 1650,
-              "first_seen": "2026-11-11",
-              "sold_since": "2026-11-21"
             }
           ],
           "image": "images/khamrah-waha--sniffz.jpg",
@@ -96754,20 +96701,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 300,
-              "first_seen": "2026-07-19"
+              "price": 275,
+              "first_seen": "2026-07-19",
+              "prev_price": 300
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 410,
-              "first_seen": "2026-07-19"
+              "price": 375,
+              "first_seen": "2026-07-19",
+              "prev_price": 410
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 650,
-              "first_seen": "2026-07-19"
+              "price": 600,
+              "first_seen": "2026-07-19",
+              "prev_price": 650
             },
             {
               "kind": "full",
@@ -97212,22 +97162,25 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 295,
+              "price": 275,
               "first_seen": "2026-07-19",
+              "prev_price": 295,
               "sold_since": "2026-11-29"
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 410,
+              "price": 375,
               "first_seen": "2026-07-19",
+              "prev_price": 410,
               "sold_since": "2026-11-28"
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 650,
+              "price": 600,
               "first_seen": "2026-07-19",
+              "prev_price": 650,
               "sold_since": "2026-11-27"
             }
           ],
@@ -99713,20 +99666,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 165,
-              "first_seen": "2026-07-19"
+              "price": 150,
+              "first_seen": "2026-07-19",
+              "prev_price": 165
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 220,
-              "first_seen": "2026-07-19"
+              "price": 195,
+              "first_seen": "2026-07-19",
+              "prev_price": 220
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 340,
-              "first_seen": "2026-07-19"
+              "price": 300,
+              "first_seen": "2026-07-19",
+              "prev_price": 340
             },
             {
               "kind": "full",
@@ -102295,27 +102251,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 170,
-              "first_seen": "2026-01-01"
+              "price": 150,
+              "first_seen": "2026-01-01",
+              "prev_price": 170
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 215,
-              "first_seen": "2026-01-01"
+              "price": 195,
+              "first_seen": "2026-01-01",
+              "prev_price": 215
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 325,
-              "first_seen": "2026-01-01"
-            },
-            {
-              "kind": "full",
-              "ml": 100,
-              "price": 2500,
+              "price": 300,
               "first_seen": "2026-01-01",
-              "sold_since": "2026-08-05"
+              "prev_price": 325
             }
           ],
           "image": "images/magnetiq--sniffz.jpg",
@@ -111232,8 +111184,7 @@
               "kind": "decant",
               "ml": 10,
               "price": 330,
-              "first_seen": "2026-09-25",
-              "sold_since": "2026-11-28"
+              "first_seen": "2026-09-25"
             }
           ],
           "image": "images/muharib--sniffz.jpg",
@@ -118346,13 +118297,15 @@
               "kind": "decant",
               "ml": 3,
               "price": 145,
-              "first_seen": "2026-09-30"
+              "first_seen": "2026-09-30",
+              "sold_since": "2026-11-29"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 195,
-              "first_seen": "2026-09-30"
+              "first_seen": "2026-09-30",
+              "sold_since": "2026-11-29"
             },
             {
               "kind": "decant",
@@ -119340,20 +119293,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 145,
-              "first_seen": "2026-01-01"
+              "price": 100,
+              "first_seen": "2026-01-01",
+              "prev_price": 145
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 185,
-              "first_seen": "2026-01-01"
+              "price": 130,
+              "first_seen": "2026-01-01",
+              "prev_price": 185
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 280,
-              "first_seen": "2026-01-01"
+              "price": 200,
+              "first_seen": "2026-01-01",
+              "prev_price": 280
             }
           ],
           "image": "images/notes-jazz--sniffz.jpg",
@@ -119921,13 +119877,15 @@
               "kind": "decant",
               "ml": 5,
               "price": 120,
-              "first_seen": "2026-08-17"
+              "first_seen": "2026-08-17",
+              "sold_since": "2026-11-29"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 180,
-              "first_seen": "2026-08-17"
+              "first_seen": "2026-08-17",
+              "sold_since": "2026-11-29"
             },
             {
               "kind": "full",
@@ -122138,20 +122096,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 120,
-              "first_seen": "2026-08-03"
+              "price": 100,
+              "first_seen": "2026-08-03",
+              "prev_price": 120
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 160,
-              "first_seen": "2026-08-03"
+              "price": 130,
+              "first_seen": "2026-08-03",
+              "prev_price": 160
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 245,
-              "first_seen": "2026-08-03"
+              "price": 200,
+              "first_seen": "2026-08-03",
+              "prev_price": 245
             },
             {
               "kind": "full",
@@ -122417,20 +122378,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 120,
-              "first_seen": "2026-08-03"
+              "price": 100,
+              "first_seen": "2026-08-03",
+              "prev_price": 120
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 160,
-              "first_seen": "2026-08-03"
+              "price": 130,
+              "first_seen": "2026-08-03",
+              "prev_price": 160
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 245,
-              "first_seen": "2026-08-03"
+              "price": 200,
+              "first_seen": "2026-08-03",
+              "prev_price": 245
             },
             {
               "kind": "decant",
@@ -122599,20 +122563,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 120,
-              "first_seen": "2026-08-06"
+              "price": 100,
+              "first_seen": "2026-08-06",
+              "prev_price": 120
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 160,
-              "first_seen": "2026-08-06"
+              "price": 130,
+              "first_seen": "2026-08-06",
+              "prev_price": 160
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 245,
-              "first_seen": "2026-08-06"
+              "price": 200,
+              "first_seen": "2026-08-06",
+              "prev_price": 245
             },
             {
               "kind": "full",
@@ -123919,20 +123886,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 150,
-              "first_seen": "2026-10-26"
+              "price": 135,
+              "first_seen": "2026-10-26",
+              "prev_price": 150
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 195,
-              "first_seen": "2026-10-26"
+              "price": 175,
+              "first_seen": "2026-10-26",
+              "prev_price": 195
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 300,
-              "first_seen": "2026-10-26"
+              "price": 265,
+              "first_seen": "2026-10-26",
+              "prev_price": 300
             }
           ],
           "image": "images/onyx-gold--sniffz.jpg",
@@ -134151,27 +134121,6 @@
           "url": "https://sniffz-eg.com/",
           "offers": [
             {
-              "kind": "decant",
-              "ml": 3,
-              "price": 195,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
-            },
-            {
-              "kind": "decant",
-              "ml": 5,
-              "price": 275,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
-            },
-            {
-              "kind": "decant",
-              "ml": 10,
-              "price": 410,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
-            },
-            {
               "kind": "full",
               "ml": 100,
               "price": 2990,
@@ -134187,7 +134136,7 @@
             }
           ],
           "image": "images/pour-homme-eau-de-toilette-versace--sniffz.jpg",
-          "product_url": "https://sniffz-eg.com/products/versace-pour-homme"
+          "product_url": "https://sniffz-eg.com/products/versace-pour-homme-full-sealed"
         },
         {
           "name": "perfuzone",
@@ -139394,20 +139343,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 165,
-              "first_seen": "2026-09-20"
+              "price": 140,
+              "first_seen": "2026-09-20",
+              "prev_price": 165
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 215,
-              "first_seen": "2026-09-20"
+              "price": 185,
+              "first_seen": "2026-09-20",
+              "prev_price": 215
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 330,
-              "first_seen": "2026-09-20"
+              "price": 280,
+              "first_seen": "2026-09-20",
+              "prev_price": 330
             }
           ],
           "image": "images/ramad-earthy--sniffz.jpg",
@@ -143363,27 +143315,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 165,
-              "first_seen": "2026-01-01"
+              "price": 135,
+              "first_seen": "2026-01-01",
+              "prev_price": 165
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 215,
-              "first_seen": "2026-01-01"
+              "price": 175,
+              "first_seen": "2026-01-01",
+              "prev_price": 215
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 330,
-              "first_seen": "2026-01-01"
-            },
-            {
-              "kind": "full",
-              "ml": 100,
-              "price": 2100,
+              "price": 270,
               "first_seen": "2026-01-01",
-              "sold_since": "2026-09-15"
+              "prev_price": 330
             }
           ],
           "image": "images/riffs-freeze--sniffz.jpg",
@@ -156845,27 +156793,6 @@
           "url": "https://sniffz-eg.com/",
           "offers": [
             {
-              "kind": "decant",
-              "ml": 3,
-              "price": 275,
-              "first_seen": "2026-01-01",
-              "sold_since": "2026-08-09"
-            },
-            {
-              "kind": "decant",
-              "ml": 5,
-              "price": 380,
-              "first_seen": "2026-01-01",
-              "sold_since": "2026-08-09"
-            },
-            {
-              "kind": "decant",
-              "ml": 10,
-              "price": 600,
-              "first_seen": "2026-01-01",
-              "sold_since": "2026-08-09"
-            },
-            {
               "kind": "full",
               "ml": 90,
               "price": 6000,
@@ -156873,7 +156800,7 @@
             }
           ],
           "image": "images/spicebomb-extreme-viktor-rolf--sniffz.jpg",
-          "product_url": "https://sniffz-eg.com/products/viktor-rolf-spicebomb-extreme"
+          "product_url": "https://sniffz-eg.com/products/viktor-rolf-spicebomb-extreme-full-sealed"
         },
         {
           "name": "Abo Anas Sayed",
@@ -158592,20 +158519,6 @@
               "sold_since": "2026-11-24"
             },
             {
-              "kind": "decant",
-              "ml": 5,
-              "price": 410,
-              "first_seen": "2026-11-07",
-              "sold_since": "2026-11-21"
-            },
-            {
-              "kind": "decant",
-              "ml": 10,
-              "price": 650,
-              "first_seen": "2026-11-07",
-              "sold_since": "2026-11-18"
-            },
-            {
               "kind": "full",
               "ml": 100,
               "price": 5500,
@@ -158613,7 +158526,7 @@
             }
           ],
           "image": "images/stronger-with-you-absolutely--sniffz.jpg",
-          "product_url": "https://sniffz-eg.com/products/armani-stronger-with-you-absolutely"
+          "product_url": "https://sniffz-eg.com/products/armani-stronger-with-you-absolutely-copy"
         },
         {
           "name": "Ahmed Abdel Kareem",
@@ -158864,22 +158777,25 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 300,
+              "price": 270,
               "first_seen": "2026-07-19",
+              "prev_price": 300,
               "sold_since": "2026-11-28"
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 410,
+              "price": 375,
               "first_seen": "2026-07-19",
+              "prev_price": 410,
               "sold_since": "2026-11-28"
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 650,
+              "price": 600,
               "first_seen": "2026-07-19",
+              "prev_price": 650,
               "sold_since": "2026-11-28"
             },
             {
@@ -159296,22 +159212,25 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 300,
+              "price": 295,
               "first_seen": "2026-09-03",
+              "prev_price": 300,
               "sold_since": "2026-11-28"
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 410,
+              "price": 390,
               "first_seen": "2026-09-03",
+              "prev_price": 410,
               "sold_since": "2026-11-28"
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 650,
+              "price": 600,
               "first_seen": "2026-09-03",
+              "prev_price": 650,
               "sold_since": "2026-11-27"
             }
           ],
@@ -160414,23 +160333,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 200,
+              "price": 170,
               "first_seen": "2026-01-01",
-              "sold_since": "2026-11-17"
+              "prev_price": 200
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 260,
+              "price": 230,
               "first_seen": "2026-01-01",
-              "sold_since": "2026-11-14"
+              "prev_price": 260
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 400,
+              "price": 350,
               "first_seen": "2026-01-01",
-              "sold_since": "2026-11-14"
+              "prev_price": 400
             },
             {
               "kind": "full",
@@ -163278,29 +163197,19 @@
               "kind": "decant",
               "ml": 3,
               "price": 130,
-              "first_seen": "2026-09-05",
-              "sold_since": "2026-11-22"
+              "first_seen": "2026-09-05"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 170,
-              "first_seen": "2026-09-05",
-              "sold_since": "2026-11-22"
+              "first_seen": "2026-09-05"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 260,
-              "first_seen": "2026-09-05",
-              "sold_since": "2026-11-20"
-            },
-            {
-              "kind": "full",
-              "ml": 100,
-              "price": 1800,
-              "first_seen": "2026-09-05",
-              "sold_since": "2026-09-18"
+              "first_seen": "2026-09-05"
             }
           ],
           "image": "images/terra-rayhaan--sniffz.jpg",
@@ -164530,14 +164439,16 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 135,
-              "first_seen": "2026-09-25"
+              "price": 114,
+              "first_seen": "2026-09-25",
+              "prev_price": 135
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 180,
-              "first_seen": "2026-09-25"
+              "price": 150,
+              "first_seen": "2026-09-25",
+              "prev_price": 180
             },
             {
               "kind": "decant",
@@ -164717,27 +164628,6 @@
           "url": "https://sniffz-eg.com/",
           "offers": [
             {
-              "kind": "decant",
-              "ml": 3,
-              "price": 255,
-              "first_seen": "2026-01-01",
-              "sold_since": "2026-08-12"
-            },
-            {
-              "kind": "decant",
-              "ml": 5,
-              "price": 345,
-              "first_seen": "2026-01-01",
-              "sold_since": "2026-08-12"
-            },
-            {
-              "kind": "decant",
-              "ml": 10,
-              "price": 550,
-              "first_seen": "2026-01-01",
-              "sold_since": "2026-08-12"
-            },
-            {
               "kind": "full",
               "ml": 100,
               "price": 4800,
@@ -164745,7 +164635,7 @@
             }
           ],
           "image": "images/the-most-wanted-eau-de-parfum-intense--sniffz.jpg",
-          "product_url": "https://sniffz-eg.com/products/azzaro-the-most-wanted-eau-de-parfum-intense"
+          "product_url": "https://sniffz-eg.com/products/azzaro-the-most-wanted-eau-de-parfum-intense-copy"
         },
         {
           "name": "feel22",
@@ -164873,22 +164763,25 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 305,
+              "price": 295,
               "first_seen": "2026-07-19",
+              "prev_price": 305,
               "sold_since": "2026-11-28"
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 410,
+              "price": 390,
               "first_seen": "2026-07-19",
+              "prev_price": 410,
               "sold_since": "2026-11-28"
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 650,
+              "price": 600,
               "first_seen": "2026-07-19",
+              "prev_price": 650,
               "sold_since": "2026-11-28"
             },
             {
@@ -165037,20 +164930,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 255,
-              "first_seen": "2026-07-19"
+              "price": 230,
+              "first_seen": "2026-07-19",
+              "prev_price": 255
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 345,
-              "first_seen": "2026-07-19"
+              "price": 310,
+              "first_seen": "2026-07-19",
+              "prev_price": 345
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 550,
+              "price": 500,
               "first_seen": "2026-07-19",
+              "prev_price": 550,
               "sold_since": "2026-11-29"
             },
             {
@@ -166279,20 +166175,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 160,
-              "first_seen": "2026-08-23"
+              "price": 150,
+              "first_seen": "2026-08-23",
+              "prev_price": 160
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 210,
-              "first_seen": "2026-08-23"
+              "price": 195,
+              "first_seen": "2026-08-23",
+              "prev_price": 210
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 320,
-              "first_seen": "2026-08-23"
+              "price": 300,
+              "first_seen": "2026-08-23",
+              "prev_price": 320
             }
           ],
           "image": "images/thriller--sniffz.jpg",
@@ -170367,27 +170266,6 @@
           "url": "https://sniffz-eg.com/",
           "offers": [
             {
-              "kind": "decant",
-              "ml": 3,
-              "price": 280,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
-            },
-            {
-              "kind": "decant",
-              "ml": 5,
-              "price": 380,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
-            },
-            {
-              "kind": "decant",
-              "ml": 10,
-              "price": 600,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
-            },
-            {
               "kind": "full",
               "ml": 125,
               "price": 6000,
@@ -170395,7 +170273,7 @@
             }
           ],
           "image": "images/ultra-male--sniffz.jpg",
-          "product_url": "https://sniffz-eg.com/products/jean-paul-gaultier-ultra-male"
+          "product_url": "https://sniffz-eg.com/products/jean-paul-gaultier-ultra-male-full-sealed"
         }
       ],
       "_hero_source": "sniffz",
@@ -170834,20 +170712,24 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 355,
-              "first_seen": "2026-07-19"
+              "price": 295,
+              "first_seen": "2026-07-19",
+              "prev_price": 355
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 455,
-              "first_seen": "2026-07-19"
+              "price": 405,
+              "first_seen": "2026-07-19",
+              "prev_price": 455
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 700,
-              "first_seen": "2026-07-19"
+              "price": 650,
+              "first_seen": "2026-07-19",
+              "prev_price": 700,
+              "sold_since": "2026-11-29"
             },
             {
               "kind": "full",
@@ -183545,20 +183427,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 160,
-              "first_seen": "2026-10-03"
+              "price": 145,
+              "first_seen": "2026-10-03",
+              "prev_price": 160
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 210,
-              "first_seen": "2026-10-03"
+              "price": 190,
+              "first_seen": "2026-10-03",
+              "prev_price": 210
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 320,
-              "first_seen": "2026-10-03"
+              "price": 290,
+              "first_seen": "2026-10-03",
+              "prev_price": 320
             }
           ],
           "image": "images/zenith--sniffz.jpg",
@@ -190395,20 +190280,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 120,
-              "first_seen": "2026-08-06"
+              "price": 100,
+              "first_seen": "2026-08-06",
+              "prev_price": 120
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 160,
-              "first_seen": "2026-08-06"
+              "price": 130,
+              "first_seen": "2026-08-06",
+              "prev_price": 160
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 245,
-              "first_seen": "2026-08-06"
+              "price": 200,
+              "first_seen": "2026-08-06",
+              "prev_price": 245
             },
             {
               "kind": "full",
@@ -191677,27 +191565,6 @@
           "url": "https://sniffz-eg.com/",
           "offers": [
             {
-              "kind": "decant",
-              "ml": 3,
-              "price": 120,
-              "first_seen": "2026-09-08",
-              "sold_since": "2026-11-09"
-            },
-            {
-              "kind": "decant",
-              "ml": 5,
-              "price": 155,
-              "first_seen": "2026-09-08",
-              "sold_since": "2026-11-09"
-            },
-            {
-              "kind": "decant",
-              "ml": 10,
-              "price": 240,
-              "first_seen": "2026-09-08",
-              "sold_since": "2026-11-09"
-            },
-            {
               "kind": "full",
               "ml": 100,
               "price": 1600,
@@ -191706,7 +191573,7 @@
             }
           ],
           "image": "images/bade-e-al-oud-honor-glory--sniffz.jpg",
-          "product_url": "https://sniffz-eg.com/products/lattafa-badee-al-oud-honor-glory"
+          "product_url": "https://sniffz-eg.com/products/lattafa-badee-al-oud-honor-glory-full-sealed"
         }
       ],
       "_hero_source": "sniffz",
@@ -195169,19 +195036,22 @@
               "kind": "decant",
               "ml": 3,
               "price": 195,
-              "first_seen": "2026-08-12"
+              "first_seen": "2026-08-12",
+              "sold_since": "2026-11-29"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 260,
-              "first_seen": "2026-08-12"
+              "first_seen": "2026-08-12",
+              "sold_since": "2026-11-29"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 400,
-              "first_seen": "2026-08-12"
+              "first_seen": "2026-08-12",
+              "sold_since": "2026-11-29"
             },
             {
               "kind": "full",
@@ -206945,20 +206815,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 150,
-              "first_seen": "2026-11-11"
+              "price": 135,
+              "first_seen": "2026-11-11",
+              "prev_price": 150
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 195,
-              "first_seen": "2026-11-11"
+              "price": 175,
+              "first_seen": "2026-11-11",
+              "prev_price": 195
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 300,
-              "first_seen": "2026-11-11"
+              "price": 270,
+              "first_seen": "2026-11-11",
+              "prev_price": 300
             }
           ],
           "image": "images/freeze-in-flames--sniffz.jpg",
@@ -209845,14 +209718,16 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 145,
-              "first_seen": "2026-09-08"
+              "price": 130,
+              "first_seen": "2026-09-08",
+              "prev_price": 145
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 195,
-              "first_seen": "2026-09-08"
+              "price": 175,
+              "first_seen": "2026-09-08",
+              "prev_price": 195
             },
             {
               "kind": "decant",
@@ -210416,20 +210291,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 110,
-              "first_seen": "2026-10-18"
+              "price": 100,
+              "first_seen": "2026-10-18",
+              "prev_price": 110
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 150,
-              "first_seen": "2026-10-18"
+              "price": 130,
+              "first_seen": "2026-10-18",
+              "prev_price": 150
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 230,
-              "first_seen": "2026-10-18"
+              "price": 200,
+              "first_seen": "2026-10-18",
+              "prev_price": 230
             }
           ],
           "image": "images/qasida-signature-faan--sniffz.jpg",
@@ -214723,22 +214601,25 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 155,
+              "price": 125,
               "first_seen": "2026-10-18",
+              "prev_price": 155,
               "sold_since": "2026-11-19"
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 205,
+              "price": 165,
               "first_seen": "2026-10-18",
+              "prev_price": 205,
               "sold_since": "2026-11-19"
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 315,
+              "price": 250,
               "first_seen": "2026-10-18",
+              "prev_price": 315,
               "sold_since": "2026-11-17"
             }
           ],
@@ -216519,20 +216400,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 150,
-              "first_seen": "2026-09-30"
+              "price": 140,
+              "first_seen": "2026-09-30",
+              "prev_price": 150
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 195,
-              "first_seen": "2026-09-30"
+              "price": 185,
+              "first_seen": "2026-09-30",
+              "prev_price": 195
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 300,
-              "first_seen": "2026-09-30"
+              "price": 280,
+              "first_seen": "2026-09-30",
+              "prev_price": 300
             }
           ],
           "image": "images/kaf--sniffz.jpg",
@@ -219748,20 +219632,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 150,
-              "first_seen": "2026-10-24"
+              "price": 140,
+              "first_seen": "2026-10-24",
+              "prev_price": 150
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 195,
-              "first_seen": "2026-10-24"
+              "price": 185,
+              "first_seen": "2026-10-24",
+              "prev_price": 195
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 300,
-              "first_seen": "2026-10-24"
+              "price": 280,
+              "first_seen": "2026-10-24",
+              "prev_price": 300
             }
           ],
           "image": "images/rayhaan-vantage--sniffz.jpg",
@@ -223825,20 +223712,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 190,
-              "first_seen": "2026-11-15"
+              "price": 170,
+              "first_seen": "2026-11-15",
+              "prev_price": 190
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 250,
-              "first_seen": "2026-11-15"
+              "price": 230,
+              "first_seen": "2026-11-15",
+              "prev_price": 250
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 385,
-              "first_seen": "2026-11-15"
+              "price": 350,
+              "first_seen": "2026-11-15",
+              "prev_price": 385
             }
           ],
           "image": "images/ameer--sniffz.jpg",
@@ -223930,20 +223820,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 125,
-              "first_seen": "2026-11-07"
+              "price": 115,
+              "first_seen": "2026-11-07",
+              "prev_price": 125
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 165,
-              "first_seen": "2026-11-07"
+              "price": 150,
+              "first_seen": "2026-11-07",
+              "prev_price": 165
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 250,
-              "first_seen": "2026-11-07"
+              "price": 230,
+              "first_seen": "2026-11-07",
+              "prev_price": 250
             }
           ],
           "image": "images/lipstick--sniffz.jpg",
@@ -229983,7 +229876,8 @@
               "kind": "decant",
               "ml": 5,
               "price": 380,
-              "first_seen": "2026-11-26"
+              "first_seen": "2026-11-26",
+              "sold_since": "2026-11-29"
             },
             {
               "kind": "decant",
