@@ -884,6 +884,13 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 100,
+              "price": 5300,
+              "first_seen": "2026-11-29",
+              "sold_since": "2026-11-29"
+            },
+            {
+              "kind": "full",
               "ml": 200,
               "price": 6000,
               "first_seen": "2026-11-29",
@@ -3172,8 +3179,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 37000,
+              "price": 32995,
               "first_seen": "2026-07-23",
+              "prev_price": 37000,
               "sold_since": "2026-11-07"
             }
           ],
@@ -4203,7 +4211,8 @@
               "kind": "full",
               "ml": 90,
               "price": 22000,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-11-29"
             }
           ],
           "image": "images/addictive-vibration--mazaya.jpg",
@@ -28167,7 +28176,8 @@
               "kind": "full",
               "ml": 50,
               "price": 6700,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-11-29"
             }
           ],
           "image": "images/born-in-roma-eau-de-toilette--mazaya.jpg",
@@ -39339,7 +39349,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 33900,
+              "price": 29995,
               "first_seen": "2026-07-23",
               "sold_since": "2026-11-29"
             }
@@ -78538,6 +78548,13 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 100,
+              "price": 5350,
+              "first_seen": "2026-11-29",
+              "sold_since": "2026-11-29"
+            },
+            {
+              "kind": "full",
               "ml": 120,
               "price": 4230,
               "first_seen": "2026-11-26",
@@ -80860,8 +80877,7 @@
               "kind": "full",
               "ml": 125,
               "price": 7700,
-              "first_seen": "2026-07-23",
-              "sold_since": "2026-11-28"
+              "first_seen": "2026-07-23"
             }
           ],
           "image": "images/issey-miyake-nuit-homme-edp--mazaya.jpg",
@@ -83663,7 +83679,8 @@
               "kind": "full",
               "ml": 100,
               "price": 35500,
-              "first_seen": "2026-09-27"
+              "first_seen": "2026-09-27",
+              "sold_since": "2026-11-29"
             }
           ],
           "image": "images/jubilation-40--mazaya.jpg",
@@ -84127,6 +84144,13 @@
           "name": "mazaya",
           "url": "https://mazaya.eg/",
           "offers": [
+            {
+              "kind": "full",
+              "ml": 75,
+              "price": 4200,
+              "first_seen": "2026-11-29",
+              "sold_since": "2026-11-29"
+            },
             {
               "kind": "full",
               "ml": 125,
@@ -96304,7 +96328,8 @@
               "kind": "full",
               "ml": 125,
               "price": 8500,
-              "first_seen": "2026-10-30"
+              "first_seen": "2026-10-30",
+              "sold_since": "2026-11-29"
             }
           ],
           "image": "images/le-beau-paradise-garden-edp--mazaya.jpg",
@@ -103551,7 +103576,7 @@
               "ml": 100,
               "price": 10900,
               "first_seen": "2026-11-20",
-              "sold_since": "2026-11-27"
+              "sold_since": "2026-11-29"
             },
             {
               "kind": "full",
@@ -126383,7 +126408,8 @@
               "kind": "full",
               "ml": 100,
               "price": 880,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-11-29"
             }
           ],
           "image": "images/oud-al-hayat--mazaya.jpg",
@@ -141229,7 +141255,8 @@
               "kind": "full",
               "ml": 120,
               "price": 16500,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-11-29"
             }
           ],
           "image": "images/red-tobacco-intense--mazaya.jpg",
@@ -147894,14 +147921,14 @@
             {
               "kind": "full",
               "ml": 50,
-              "price": 5100,
+              "price": 6800,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             },
             {
               "kind": "full",
               "ml": 100,
-              "price": 6900,
+              "price": 9200,
               "first_seen": "2026-07-23",
               "sold_since": "2026-11-28"
             }
@@ -158909,6 +158936,13 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 30,
+              "price": 3700,
+              "first_seen": "2026-11-29",
+              "sold_since": "2026-11-29"
+            },
+            {
+              "kind": "full",
               "ml": 50,
               "price": 5600,
               "first_seen": "2026-11-16",
@@ -159232,7 +159266,8 @@
               "kind": "full",
               "ml": 100,
               "price": 7200,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-11-29"
             }
           ],
           "image": "images/stronger-with-you-powerfully--mazaya.jpg",
@@ -165583,11 +165618,25 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 50,
+              "price": 4900,
+              "first_seen": "2026-11-29",
+              "sold_since": "2026-11-29"
+            },
+            {
+              "kind": "full",
               "ml": 100,
               "price": 6100,
               "first_seen": "2026-07-23",
               "prev_price": 7500,
-              "sold_since": "2026-11-27"
+              "sold_since": "2026-11-29"
+            },
+            {
+              "kind": "full",
+              "ml": 200,
+              "price": 9900,
+              "first_seen": "2026-11-29",
+              "sold_since": "2026-11-29"
             }
           ],
           "image": "images/the-scent-eau-de-toilette--mazaya.jpg",
@@ -165683,7 +165732,8 @@
               "kind": "full",
               "ml": 100,
               "price": 8700,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-11-29"
             }
           ],
           "image": "images/the-scent-perfume--mazaya.jpg",
@@ -170914,7 +170964,8 @@
               "kind": "full",
               "ml": 50,
               "price": 6700,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-11-29"
             },
             {
               "kind": "full",
@@ -170925,7 +170976,7 @@
             }
           ],
           "image": "images/uomo-born-in-roma-yellow-dream--mazaya.jpg",
-          "product_url": "https://mazaya.eg/en/uomo-born-in-roma-yellow-dream-eau-de-toilette-50-ml"
+          "product_url": "https://mazaya.eg/en/uomo-born-in-roma-yellow-dream-eau-de-toilette"
         },
         {
           "name": "faces",
@@ -171312,14 +171363,14 @@
               "ml": 50,
               "price": 7000,
               "first_seen": "2026-11-07",
-              "prev_price": 7200,
               "sold_since": "2026-11-27"
             },
             {
               "kind": "full",
               "ml": 100,
-              "price": 8800,
+              "price": 8000,
               "first_seen": "2026-11-25",
+              "prev_price": 8800,
               "sold_since": "2026-11-25"
             }
           ],
@@ -182230,8 +182281,7 @@
               "kind": "full",
               "ml": 60,
               "price": 7000,
-              "first_seen": "2026-08-23",
-              "sold_since": "2026-11-29"
+              "first_seen": "2026-08-23"
             },
             {
               "kind": "full",
@@ -182249,7 +182299,7 @@
             }
           ],
           "image": "images/y-eau-de-parfum--mazaya.jpg",
-          "product_url": "https://mazaya.eg/en/y-edp-refill-150ml"
+          "product_url": "https://mazaya.eg/en/yves-saint-laurent-y-edp123455-html12344"
         },
         {
           "name": "faces",
@@ -215125,8 +215175,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 29600,
+              "price": 26995,
               "first_seen": "2026-09-27",
+              "prev_price": 29600,
               "sold_since": "2026-11-16"
             }
           ],
@@ -226749,7 +226800,8 @@
               "kind": "full",
               "ml": 100,
               "price": 8300,
-              "first_seen": "2026-11-16"
+              "first_seen": "2026-11-16",
+              "sold_since": "2026-11-29"
             }
           ],
           "image": "images/narciso-rodriguez--mazaya.jpg",
