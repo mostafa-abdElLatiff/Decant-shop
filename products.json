@@ -92462,6 +92462,32 @@
           ],
           "image": "images/la-nuit-de-l-homme--mazaya.jpg",
           "product_url": "https://mazaya.eg/en/la-nuit-de-l-homme-edp-100ml"
+        },
+        {
+          "name": "MO Shawky",
+          "url": "https://www.facebook.com/mo.freeto.play/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 3,
+              "price": 270,
+              "first_seen": "2026-11-29"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 385,
+              "first_seen": "2026-11-29"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 665,
+              "first_seen": "2026-11-29"
+            }
+          ],
+          "image": "images/la-nuit-de-l-homme--mo-shawky.jpg",
+          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/ysl-la-nuit-de-l-homme-edp-3ml-611"
         }
       ],
       "_hero_source": "sniffz",
@@ -155076,7 +155102,7 @@
             }
           ],
           "image": "images/sole-patchouli--mo-shawky.jpg",
-          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/vertus-sole-patchouli-3ml-581"
+          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/vertus-sole-patchouli-5ml-580"
         }
       ],
       "_hero_source": "perfuzone",
@@ -179170,6 +179196,32 @@
           ],
           "image": "images/white-in-black--feel22.jpg",
           "product_url": "https://eg.feel22.com/products/lalique-white-in-black-eau-de-parfum-for-men-125ml"
+        },
+        {
+          "name": "MO Shawky",
+          "url": "https://www.facebook.com/mo.freeto.play/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 3,
+              "price": 150,
+              "first_seen": "2026-11-29"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 190,
+              "first_seen": "2026-11-29"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 275,
+              "first_seen": "2026-11-29"
+            }
+          ],
+          "image": "images/white-in-black--mo-shawky.jpg",
+          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/lalique-white-in-black-3ml-617"
         }
       ],
       "_hero_source": "feel22",
@@ -212432,18 +212484,20 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 255,
-              "first_seen": "2026-09-22"
+              "price": 245,
+              "first_seen": "2026-09-22",
+              "prev_price": 255
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 360,
-              "first_seen": "2026-09-22"
+              "first_seen": "2026-09-22",
+              "sold_since": "2026-11-29"
             }
           ],
           "image": "images/crystal-noir-parfum--mo-shawky.jpg",
-          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/versace-crystal-noir-parfum-3ml-567"
+          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/versace-crystal-noir-edp-3ml-527"
         }
       ],
       "_hero_source": "MO Shawky"
@@ -212662,7 +212716,7 @@
             }
           ],
           "image": "images/santal-marin--mo-shawky.jpg",
-          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/kenzo-santal-marin-5ml-576"
+          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/kenzo-santal-marin-3ml-577"
         }
       ],
       "_hero_source": "MO Shawky"
@@ -229076,7 +229130,7 @@
             }
           ],
           "image": "images/forever-wanted-absolu--mo-shawky.jpg",
-          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/azzaro-forever-wanted-absolu-5ml-605"
+          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/azzaro-forever-wanted-absolu-3ml-606"
         }
       ],
       "_hero_source": "MO Shawky"
@@ -230300,6 +230354,84 @@
         }
       ],
       "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "my-way-parfum",
+      "name_ar": "",
+      "name_en": "My Way Parfum",
+      "brand": "Giorgio Armani",
+      "category": "designer",
+      "dupe_of": [],
+      "image": "images/my-way-parfum.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "MO Shawky",
+          "url": "https://www.facebook.com/mo.freeto.play/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 3,
+              "price": 270,
+              "first_seen": "2026-11-29"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 385,
+              "first_seen": "2026-11-29"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 665,
+              "first_seen": "2026-11-29"
+            }
+          ],
+          "image": "images/my-way-parfum--mo-shawky.jpg",
+          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/giorgio-armani-my-way-parfum-3ml-620"
+        }
+      ],
+      "_hero_source": "MO Shawky"
+    },
+    {
+      "id": "jimmy-choo-man-intense",
+      "name_ar": "",
+      "name_en": "Jimmy Choo Man Intense",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/jimmy-choo-man-intense.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "MO Shawky",
+          "url": "https://www.facebook.com/mo.freeto.play/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 3,
+              "price": 170,
+              "first_seen": "2026-11-29"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 220,
+              "first_seen": "2026-11-29"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 335,
+              "first_seen": "2026-11-29"
+            }
+          ],
+          "image": "images/jimmy-choo-man-intense--mo-shawky.jpg",
+          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/jimmy-choo-man-intense-3ml-614"
+        }
+      ],
+      "_hero_source": "MO Shawky"
     }
   ]
 }
