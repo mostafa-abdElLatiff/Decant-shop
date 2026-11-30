@@ -3339,6 +3339,13 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 50,
+              "price": 13300,
+              "first_seen": "2026-11-30",
+              "sold_since": "2026-11-30"
+            },
+            {
+              "kind": "full",
               "ml": 100,
               "price": 20100,
               "first_seen": "2026-11-28",
@@ -28778,6 +28785,13 @@
           "name": "mazaya",
           "url": "https://mazaya.eg/",
           "offers": [
+            {
+              "kind": "full",
+              "ml": 50,
+              "price": 6100,
+              "first_seen": "2026-11-30",
+              "sold_since": "2026-11-30"
+            },
             {
               "kind": "full",
               "ml": 100,
@@ -79112,11 +79126,11 @@
               "ml": 100,
               "price": 8600,
               "first_seen": "2026-08-19",
-              "sold_since": "2026-11-27"
+              "sold_since": "2026-11-30"
             }
           ],
           "image": "images/invictus-elixir--mazaya.jpg",
-          "product_url": "https://mazaya.eg/en/invictus-elixir-men-perfume-100-ml"
+          "product_url": "https://mazaya.eg/en/invictus-elixir-50ml"
         }
       ],
       "_hero_source": "mazaya",
@@ -79397,7 +79411,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 7900,
+              "price": 8450,
               "first_seen": "2026-07-23",
               "sold_since": "2026-11-27"
             }
@@ -101260,6 +101274,13 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 50,
+              "price": 14200,
+              "first_seen": "2026-11-30",
+              "sold_since": "2026-11-30"
+            },
+            {
+              "kind": "full",
               "ml": 100,
               "price": 27900,
               "first_seen": "2026-07-23",
@@ -111830,7 +111851,8 @@
               "kind": "full",
               "ml": 100,
               "price": 2915,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-11-30"
             }
           ],
           "image": "images/musamam-white-intense-edp--mazaya.jpg",
@@ -113686,8 +113708,7 @@
               "kind": "full",
               "ml": 100,
               "price": 9400,
-              "first_seen": "2026-07-23",
-              "sold_since": "2026-11-27"
+              "first_seen": "2026-07-23"
             }
           ],
           "image": "images/myslf-le-parfum--mazaya.jpg",
@@ -137223,7 +137244,8 @@
               "kind": "full",
               "ml": 100,
               "price": 25500,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-11-30"
             }
           ],
           "image": "images/purpose--mazaya.jpg",
@@ -170725,19 +170747,18 @@
               "kind": "full",
               "ml": 50,
               "price": 6700,
-              "first_seen": "2026-07-23",
-              "sold_since": "2026-11-30"
+              "first_seen": "2026-07-23"
             },
             {
               "kind": "full",
               "ml": 100,
               "price": 7900,
               "first_seen": "2026-08-27",
-              "sold_since": "2026-11-29"
+              "sold_since": "2026-11-30"
             }
           ],
           "image": "images/uomo-born-in-roma-yellow-dream--mazaya.jpg",
-          "product_url": "https://mazaya.eg/en/uomo-born-in-roma-yellow-dream-eau-de-toilette"
+          "product_url": "https://mazaya.eg/en/uomo-born-in-roma-yellow-dream-eau-de-toilette-50-ml"
         },
         {
           "name": "faces",
@@ -182094,7 +182115,8 @@
               "kind": "full",
               "ml": 60,
               "price": 7000,
-              "first_seen": "2026-08-23"
+              "first_seen": "2026-08-23",
+              "sold_since": "2026-11-30"
             },
             {
               "kind": "full",
@@ -182112,7 +182134,7 @@
             }
           ],
           "image": "images/y-eau-de-parfum--mazaya.jpg",
-          "product_url": "https://mazaya.eg/en/yves-saint-laurent-y-edp123455-html12344"
+          "product_url": "https://mazaya.eg/en/y-edp-refill-150ml"
         },
         {
           "name": "faces",
@@ -228776,8 +228798,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1800,
-              "first_seen": "2026-11-20",
-              "sold_since": "2026-11-21"
+              "first_seen": "2026-11-20"
             }
           ],
           "image": "images/tiramisu-caramel-eau-de-parfum--mazaya.jpg",
