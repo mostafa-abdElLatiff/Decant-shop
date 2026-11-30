@@ -27404,6 +27404,13 @@
               "sold_since": "2026-11-24"
             },
             {
+              "kind": "full",
+              "ml": 20,
+              "price": 175,
+              "first_seen": "2026-11-30",
+              "sold_since": "2026-11-30"
+            },
+            {
               "kind": "decant",
               "ml": 30,
               "price": 350,
@@ -66740,7 +66747,8 @@
               "kind": "decant",
               "ml": 5,
               "price": 130,
-              "first_seen": "2026-07-20"
+              "first_seen": "2026-07-20",
+              "sold_since": "2026-11-30"
             },
             {
               "kind": "decant",
@@ -105296,7 +105304,14 @@
               "kind": "full",
               "ml": 50,
               "price": 2000,
-              "first_seen": "2026-11-26"
+              "first_seen": "2026-11-26",
+              "sold_since": "2026-11-30"
+            },
+            {
+              "kind": "full",
+              "ml": 60,
+              "price": 2000,
+              "first_seen": "2026-11-30"
             }
           ],
           "image": "images/marwa--roseperfume.jpg",
@@ -137664,7 +137679,8 @@
               "kind": "full",
               "ml": 100,
               "price": 650,
-              "first_seen": "2026-11-18"
+              "first_seen": "2026-11-18",
+              "sold_since": "2026-11-30"
             }
           ],
           "image": "images/qaed-al-fursan--roseperfume.jpg",
@@ -145823,8 +145839,7 @@
               "kind": "decant",
               "ml": 10,
               "price": 210,
-              "first_seen": "2026-07-20",
-              "sold_since": "2026-10-11"
+              "first_seen": "2026-07-20"
             },
             {
               "kind": "decant",
@@ -230349,6 +230364,202 @@
         }
       ],
       "_hero_source": "emaratiscents"
+    },
+    {
+      "id": "bujairami-mafia-boss-for-men-100ml-eau-de-parfum",
+      "name_ar": "",
+      "name_en": "Bujairami Mafia Boss for Men 100ml | Eau De Parfum",
+      "brand": "Bujairami",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/bujairami-mafia-boss-for-men-100ml-eau-de-parfum.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "roseperfume",
+          "url": "https://roseperfume.online/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 175,
+              "first_seen": "2026-11-30",
+              "sold_since": "2026-11-30"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 325,
+              "first_seen": "2026-11-30",
+              "sold_since": "2026-11-30"
+            },
+            {
+              "kind": "decant",
+              "ml": 30,
+              "price": 925,
+              "first_seen": "2026-11-30",
+              "sold_since": "2026-11-30"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 3000,
+              "first_seen": "2026-11-30",
+              "sold_since": "2026-11-30"
+            }
+          ],
+          "image": "images/bujairami-mafia-boss-for-men-100ml-eau-de-parfum--roseperfume.jpg",
+          "product_url": "https://roseperfume.online/products/bujairami-mafia-boss-for-men-100ml-eau-de-parfum"
+        }
+      ],
+      "_hero_source": "roseperfume"
+    },
+    {
+      "id": "bujairami-too-damn-good-100ml-eau-de-parfum-unisex",
+      "name_ar": "",
+      "name_en": "Bujairami Too Damn Good 100ml Eau De Parfum | unisex",
+      "brand": "Bujairami",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/bujairami-too-damn-good-100ml-eau-de-parfum-unisex.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "roseperfume",
+          "url": "https://roseperfume.online/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 175,
+              "first_seen": "2026-11-30",
+              "sold_since": "2026-11-30"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 325,
+              "first_seen": "2026-11-30",
+              "sold_since": "2026-11-30"
+            },
+            {
+              "kind": "decant",
+              "ml": 30,
+              "price": 925,
+              "first_seen": "2026-11-30",
+              "sold_since": "2026-11-30"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 3000,
+              "first_seen": "2026-11-30",
+              "sold_since": "2026-11-30"
+            }
+          ],
+          "image": "images/bujairami-too-damn-good-100ml-eau-de-parfum-unisex--roseperfume.jpg",
+          "product_url": "https://roseperfume.online/products/bujairami-too-damn-good-100ml-eau-de-parfum-unisex"
+        }
+      ],
+      "_hero_source": "roseperfume"
+    },
+    {
+      "id": "bujairami-red-static-eau-de-parfum-100ml-unisex",
+      "name_ar": "",
+      "name_en": "Bujairami Red Static Eau de Parfum 100ml | Unisex",
+      "brand": "Bujairami",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/bujairami-red-static-eau-de-parfum-100ml-unisex.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "roseperfume",
+          "url": "https://roseperfume.online/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 150,
+              "first_seen": "2026-11-30",
+              "sold_since": "2026-11-30"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 275,
+              "first_seen": "2026-11-30",
+              "sold_since": "2026-11-30"
+            },
+            {
+              "kind": "decant",
+              "ml": 30,
+              "price": 775,
+              "first_seen": "2026-11-30",
+              "sold_since": "2026-11-30"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2250,
+              "first_seen": "2026-11-30",
+              "sold_since": "2026-11-30"
+            }
+          ],
+          "image": "images/bujairami-red-static-eau-de-parfum-100ml-unisex--roseperfume.jpg",
+          "product_url": "https://roseperfume.online/products/bujairami-red-static-eau-de-parfum-100ml-unisex"
+        }
+      ],
+      "_hero_source": "roseperfume"
+    },
+    {
+      "id": "bujairami-full-throttle-100ml-eau-de-parfum-unisex",
+      "name_ar": "",
+      "name_en": "Bujairami Full Throttle 100ml Eau De Parfum | unisex",
+      "brand": "Bujairami",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/bujairami-full-throttle-100ml-eau-de-parfum-unisex.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "roseperfume",
+          "url": "https://roseperfume.online/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 150,
+              "first_seen": "2026-11-30",
+              "sold_since": "2026-11-30"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 275,
+              "first_seen": "2026-11-30",
+              "sold_since": "2026-11-30"
+            },
+            {
+              "kind": "decant",
+              "ml": 30,
+              "price": 775,
+              "first_seen": "2026-11-30",
+              "sold_since": "2026-11-30"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2250,
+              "first_seen": "2026-11-30",
+              "sold_since": "2026-11-30"
+            }
+          ],
+          "image": "images/bujairami-full-throttle-100ml-eau-de-parfum-unisex--roseperfume.jpg",
+          "product_url": "https://roseperfume.online/products/bujairami-full-throttle-100ml-eau-de-parfum-unisex"
+        }
+      ],
+      "_hero_source": "roseperfume"
     }
   ]
 }
