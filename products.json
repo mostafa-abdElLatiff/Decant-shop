@@ -12421,22 +12421,19 @@
               "kind": "decant",
               "ml": 3,
               "price": 320,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-11-28"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 440,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-11-27"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 700,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-11-26"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "full",
@@ -72763,13 +72760,15 @@
               "kind": "decant",
               "ml": 3,
               "price": 170,
-              "first_seen": "2026-01-01"
+              "first_seen": "2026-01-01",
+              "sold_since": "2026-11-30"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 230,
-              "first_seen": "2026-01-01"
+              "first_seen": "2026-01-01",
+              "sold_since": "2026-11-30"
             },
             {
               "kind": "decant",
@@ -86814,13 +86813,15 @@
               "kind": "decant",
               "ml": 3,
               "price": 120,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-11-30"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 160,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-11-30"
             },
             {
               "kind": "decant",
@@ -119803,7 +119804,8 @@
               "kind": "decant",
               "ml": 3,
               "price": 90,
-              "first_seen": "2026-08-17"
+              "first_seen": "2026-08-17",
+              "sold_since": "2026-11-30"
             },
             {
               "kind": "decant",
@@ -172715,6 +172717,32 @@
           ],
           "image": "images/vanilla--eslam-nasser.jpg",
           "product_url": "https://www.facebook.com/groups/720783370622840/posts/907937451907430"
+        },
+        {
+          "name": "sniffz",
+          "url": "https://sniffz-eg.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 3,
+              "price": 125,
+              "first_seen": "2026-11-30"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 165,
+              "first_seen": "2026-11-30"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 250,
+              "first_seen": "2026-11-30"
+            }
+          ],
+          "image": "images/vanilla--sniffz.jpg",
+          "product_url": "https://sniffz-eg.com/products/french-avenue-zenith-vanilla"
         }
       ],
       "_hero_source": "eldesoki-fragrances",
@@ -194925,8 +194953,7 @@
               "kind": "decant",
               "ml": 3,
               "price": 195,
-              "first_seen": "2026-08-12",
-              "sold_since": "2026-11-29"
+              "first_seen": "2026-08-12"
             },
             {
               "kind": "decant",
@@ -219505,19 +219532,22 @@
               "kind": "decant",
               "ml": 3,
               "price": 140,
-              "first_seen": "2026-10-24"
+              "first_seen": "2026-10-24",
+              "sold_since": "2026-11-30"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 185,
-              "first_seen": "2026-10-24"
+              "first_seen": "2026-10-24",
+              "sold_since": "2026-11-30"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 280,
-              "first_seen": "2026-10-24"
+              "first_seen": "2026-10-24",
+              "sold_since": "2026-11-30"
             }
           ],
           "image": "images/rayhaan-vantage--sniffz.jpg",
@@ -229748,7 +229778,8 @@
               "kind": "decant",
               "ml": 3,
               "price": 275,
-              "first_seen": "2026-11-26"
+              "first_seen": "2026-11-26",
+              "sold_since": "2026-11-30"
             },
             {
               "kind": "decant",
@@ -230560,6 +230591,34 @@
         }
       ],
       "_hero_source": "roseperfume"
+    },
+    {
+      "id": "mohdesh-aura",
+      "name_ar": "",
+      "name_en": "Mohdesh Aura",
+      "brand": "Zimaya",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/mohdesh-aura.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "sniffz",
+          "url": "https://sniffz-eg.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1000,
+              "first_seen": "2026-11-30",
+              "sold_since": "2026-11-30"
+            }
+          ],
+          "image": "images/mohdesh-aura--sniffz.jpg",
+          "product_url": "https://sniffz-eg.com/products/zimaya-mohdesh-aura-missing-few-sprays"
+        }
+      ],
+      "_hero_source": "sniffz"
     }
   ]
 }
