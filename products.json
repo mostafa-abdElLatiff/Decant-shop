@@ -4770,7 +4770,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 225,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-01"
             },
             {
               "kind": "leftover",
@@ -11838,8 +11839,7 @@
               "kind": "decant",
               "ml": 30,
               "price": 480,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-08-08"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "leftover",
@@ -24745,7 +24745,8 @@
               "kind": "leftover",
               "ml": 80,
               "price": 1200,
-              "first_seen": "2026-09-12"
+              "first_seen": "2026-09-12",
+              "sold_since": "2026-12-01"
             },
             {
               "kind": "full",
@@ -26551,6 +26552,13 @@
               "price": 910,
               "first_seen": "2026-11-28",
               "sold_since": "2026-11-28"
+            },
+            {
+              "kind": "full",
+              "ml": 150,
+              "price": 1950,
+              "first_seen": "2026-12-01",
+              "sold_since": "2026-12-01"
             },
             {
               "kind": "leftover",
@@ -30585,7 +30593,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 190,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-01"
             },
             {
               "kind": "decant",
@@ -40560,6 +40569,13 @@
               "price": 375,
               "first_seen": "2026-11-27",
               "sold_since": "2026-11-27"
+            },
+            {
+              "kind": "leftover",
+              "ml": 50,
+              "price": 625,
+              "first_seen": "2026-12-01",
+              "sold_since": "2026-12-01"
             },
             {
               "kind": "full",
@@ -54856,7 +54872,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 215,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-01"
             },
             {
               "kind": "decant",
@@ -54876,7 +54893,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1850,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-01"
             }
           ],
           "image": "images/eternal-vanille--og-perfume.jpg",
@@ -70219,7 +70237,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1650,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-01"
             }
           ],
           "image": "images/hawas-for-him-ice--og-perfume.jpg",
@@ -87119,14 +87138,16 @@
             {
               "kind": "decant",
               "ml": 10,
-              "price": 195,
-              "first_seen": "2026-07-19"
+              "price": 180,
+              "first_seen": "2026-07-19",
+              "prev_price": 195
             },
             {
               "kind": "decant",
               "ml": 30,
-              "price": 535,
-              "first_seen": "2026-07-19"
+              "price": 500,
+              "first_seen": "2026-07-19",
+              "prev_price": 535
             },
             {
               "kind": "leftover",
@@ -87138,8 +87159,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1650,
-              "first_seen": "2026-07-19"
+              "price": 1500,
+              "first_seen": "2026-07-19",
+              "prev_price": 1650
             }
           ],
           "image": "images/khamrah-waha--og-perfume.jpg",
@@ -88495,7 +88517,7 @@
               "ml": 10,
               "price": 150,
               "first_seen": "2026-07-19",
-              "sold_since": "2026-11-30"
+              "sold_since": "2026-12-01"
             },
             {
               "kind": "leftover",
@@ -101598,9 +101620,8 @@
             {
               "kind": "decant",
               "ml": 10,
-              "price": 265,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-08-25"
+              "price": 270,
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "leftover",
@@ -101626,9 +101647,8 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2350,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-09-10"
+              "price": 2400,
+              "first_seen": "2026-07-19"
             }
           ],
           "image": "images/lynked-freedom--og-perfume.jpg",
@@ -105239,27 +105259,6 @@
               "first_seen": "2026-07-19"
             },
             {
-              "kind": "decant",
-              "ml": 30,
-              "price": 525,
-              "first_seen": "2026-11-24",
-              "sold_since": "2026-11-24"
-            },
-            {
-              "kind": "leftover",
-              "ml": 40,
-              "price": 650,
-              "first_seen": "2026-11-24",
-              "sold_since": "2026-11-24"
-            },
-            {
-              "kind": "leftover",
-              "ml": 50,
-              "price": 800,
-              "first_seen": "2026-11-24",
-              "sold_since": "2026-11-24"
-            },
-            {
               "kind": "full",
               "ml": 60,
               "price": 2000,
@@ -105270,7 +105269,7 @@
               "ml": 100,
               "price": 1600,
               "first_seen": "2026-07-19",
-              "sold_since": "2026-11-30"
+              "sold_since": "2026-12-01"
             }
           ],
           "image": "images/marwa--og-perfume.jpg",
@@ -110084,6 +110083,13 @@
               "price": 750,
               "first_seen": "2026-07-19",
               "sold_since": "2026-10-25"
+            },
+            {
+              "kind": "leftover",
+              "ml": 60,
+              "price": 900,
+              "first_seen": "2026-12-01",
+              "sold_since": "2026-12-01"
             },
             {
               "kind": "leftover",
@@ -119722,7 +119728,8 @@
               "kind": "decant",
               "ml": 30,
               "price": 385,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-01"
             },
             {
               "kind": "leftover",
@@ -160896,14 +160903,7 @@
               "price": 220,
               "first_seen": "2026-07-19",
               "prev_price": 225,
-              "sold_since": "2026-11-30"
-            },
-            {
-              "kind": "decant",
-              "ml": 30,
-              "price": 625,
-              "first_seen": "2026-11-24",
-              "sold_since": "2026-11-24"
+              "sold_since": "2026-12-01"
             },
             {
               "kind": "leftover",
@@ -160931,7 +160931,7 @@
               "ml": 150,
               "price": 2900,
               "first_seen": "2026-07-31",
-              "sold_since": "2026-11-30"
+              "sold_since": "2026-12-01"
             }
           ],
           "image": "images/supremacy-not-only-intense--og-perfume.jpg",
@@ -201942,7 +201942,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 240,
-              "first_seen": "2026-08-22"
+              "first_seen": "2026-08-22",
+              "sold_since": "2026-12-01"
             },
             {
               "kind": "leftover",
@@ -207931,7 +207932,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 170,
-              "first_seen": "2026-09-05"
+              "first_seen": "2026-09-05",
+              "sold_since": "2026-12-01"
             },
             {
               "kind": "decant",
@@ -224459,6 +224461,13 @@
               "first_seen": "2026-11-10"
             },
             {
+              "kind": "leftover",
+              "ml": 50,
+              "price": 675,
+              "first_seen": "2026-12-01",
+              "sold_since": "2026-12-01"
+            },
+            {
               "kind": "full",
               "ml": 100,
               "price": 1350,
@@ -230520,6 +230529,35 @@
           ],
           "image": "images/bujairami-too-damn-good-100ml-eau-de-parfum-unisex--roseperfume.jpg",
           "product_url": "https://roseperfume.online/products/bujairami-too-damn-good-100ml-eau-de-parfum-unisex"
+        },
+        {
+          "name": "og-perfume",
+          "url": "https://og-perfume.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 330,
+              "first_seen": "2026-12-01",
+              "sold_since": "2026-12-01"
+            },
+            {
+              "kind": "decant",
+              "ml": 30,
+              "price": 945,
+              "first_seen": "2026-12-01",
+              "sold_since": "2026-12-01"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 3000,
+              "first_seen": "2026-12-01",
+              "sold_since": "2026-12-01"
+            }
+          ],
+          "image": "images/bujairami-too-damn-good-100ml-eau-de-parfum-unisex--og-perfume.jpg",
+          "product_url": "https://og-perfume.com/products/too-damn-good"
         }
       ],
       "_hero_source": "roseperfume"
@@ -230565,6 +230603,35 @@
           ],
           "image": "images/bujairami-red-static-eau-de-parfum-100ml-unisex--roseperfume.jpg",
           "product_url": "https://roseperfume.online/products/bujairami-red-static-eau-de-parfum-100ml-unisex"
+        },
+        {
+          "name": "og-perfume",
+          "url": "https://og-perfume.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 255,
+              "first_seen": "2026-12-01",
+              "sold_since": "2026-12-01"
+            },
+            {
+              "kind": "decant",
+              "ml": 30,
+              "price": 720,
+              "first_seen": "2026-12-01",
+              "sold_since": "2026-12-01"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2250,
+              "first_seen": "2026-12-01",
+              "sold_since": "2026-12-01"
+            }
+          ],
+          "image": "images/bujairami-red-static-eau-de-parfum-100ml-unisex--og-perfume.jpg",
+          "product_url": "https://og-perfume.com/products/red-static"
         }
       ],
       "_hero_source": "roseperfume"
@@ -230610,6 +230677,27 @@
           ],
           "image": "images/bujairami-full-throttle-100ml-eau-de-parfum-unisex--roseperfume.jpg",
           "product_url": "https://roseperfume.online/products/bujairami-full-throttle-100ml-eau-de-parfum-unisex"
+        },
+        {
+          "name": "og-perfume",
+          "url": "https://og-perfume.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 255,
+              "first_seen": "2026-12-01"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2250,
+              "first_seen": "2026-12-01",
+              "sold_since": "2026-12-01"
+            }
+          ],
+          "image": "images/bujairami-full-throttle-100ml-eau-de-parfum-unisex--og-perfume.jpg",
+          "product_url": "https://og-perfume.com/products/full-throttle"
         }
       ],
       "_hero_source": "roseperfume"
@@ -230722,6 +230810,39 @@
         }
       ],
       "_hero_source": "dar.elarabia"
+    },
+    {
+      "id": "mafia-boss",
+      "name_ar": "Mafia Boss",
+      "name_en": "Mafia Boss",
+      "brand": "Bujairami",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/mafia-boss.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "og-perfume",
+          "url": "https://og-perfume.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 330,
+              "first_seen": "2026-12-01"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 3000,
+              "first_seen": "2026-12-01"
+            }
+          ],
+          "image": "images/mafia-boss--og-perfume.jpg",
+          "product_url": "https://og-perfume.com/products/mafia-boss"
+        }
+      ],
+      "_hero_source": "og-perfume"
     }
   ]
 }
