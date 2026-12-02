@@ -12392,6 +12392,20 @@
           ],
           "image": "images/arabian-tobacco--abo-anas-sayed.jpg",
           "product_url": "https://www.facebook.com/groups/756846691875916/posts/2124739308419974"
+        },
+        {
+          "name": "dar.elarabia",
+          "url": "https://darelarabia.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 150,
+              "price": 1650,
+              "first_seen": "2026-12-02"
+            }
+          ],
+          "image": "images/arabian-tobacco--dar-elarabia.jpg",
+          "product_url": "https://darelarabia.com/products/arabian-tobacco"
         }
       ],
       "_hero_source": "eldesoki-fragrances",
@@ -50884,8 +50898,7 @@
               "kind": "full",
               "ml": 150,
               "price": 1650,
-              "first_seen": "2026-08-20",
-              "sold_since": "2026-12-01"
+              "first_seen": "2026-08-20"
             }
           ],
           "image": "images/emerald-soul-diamond--dar-elarabia.jpg",
@@ -66708,6 +66721,20 @@
           ],
           "image": "images/grey-pearl-diamond--og-perfume.jpg",
           "product_url": "https://og-perfume.com/products/grey-pearl-diamond"
+        },
+        {
+          "name": "dar.elarabia",
+          "url": "https://darelarabia.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 150,
+              "price": 1650,
+              "first_seen": "2026-12-02"
+            }
+          ],
+          "image": "images/grey-pearl-diamond--dar-elarabia.jpg",
+          "product_url": "https://darelarabia.com/products/grey-pearl-diamond"
         }
       ],
       "_hero_source": "emaratiscents",
@@ -66853,7 +66880,8 @@
               "kind": "full",
               "ml": 100,
               "price": 2150,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-02"
             }
           ],
           "image": "images/grow--dar-elarabia.jpg",
@@ -139457,9 +139485,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1990,
+              "price": 1950,
               "first_seen": "2026-09-12",
-              "sold_since": "2026-11-29"
+              "prev_price": 1990
             }
           ],
           "image": "images/ramad-earthy--dar-elarabia.jpg",
@@ -149777,7 +149805,8 @@
               "kind": "full",
               "ml": 50,
               "price": 2150,
-              "first_seen": "2026-11-15"
+              "first_seen": "2026-11-15",
+              "sold_since": "2026-12-02"
             }
           ],
           "image": "images/shadow--dar-elarabia.jpg",
@@ -179855,8 +179884,7 @@
               "kind": "full",
               "ml": 150,
               "price": 1650,
-              "first_seen": "2026-08-20",
-              "sold_since": "2026-11-14"
+              "first_seen": "2026-08-20"
             }
           ],
           "image": "images/white-regent-diamond--dar-elarabia.jpg",
@@ -224234,8 +224262,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1500,
-              "first_seen": "2026-11-09",
-              "sold_since": "2026-11-13"
+              "first_seen": "2026-11-09"
             }
           ],
           "image": "images/rayhaan-nova-sol--dar-elarabia.jpg",
@@ -231966,6 +231993,87 @@
         }
       ],
       "_hero_source": "emaratiscents"
+    },
+    {
+      "id": "ainaak",
+      "name_ar": "Ainaak",
+      "name_en": "Ainaak",
+      "brand": "Ahmed Al Maghribi",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/ainaak.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "dar.elarabia",
+          "url": "https://darelarabia.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1900,
+              "first_seen": "2026-12-02"
+            }
+          ],
+          "image": "images/ainaak--dar-elarabia.jpg",
+          "product_url": "https://darelarabia.com/products/ainaak"
+        }
+      ],
+      "_hero_source": "dar.elarabia"
+    },
+    {
+      "id": "jree",
+      "name_ar": "Jree",
+      "name_en": "Jree",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/jree.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "dar.elarabia",
+          "url": "https://darelarabia.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1900,
+              "first_seen": "2026-12-02"
+            }
+          ],
+          "image": "images/jree--dar-elarabia.jpg",
+          "product_url": "https://darelarabia.com/products/jree"
+        }
+      ],
+      "_hero_source": "dar.elarabia"
+    },
+    {
+      "id": "ighraa",
+      "name_ar": "Ighraa",
+      "name_en": "Ighraa",
+      "brand": "Ahmed Al Maghribi",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/ighraa.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "dar.elarabia",
+          "url": "https://darelarabia.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1950,
+              "first_seen": "2026-12-02"
+            }
+          ],
+          "image": "images/ighraa--dar-elarabia.jpg",
+          "product_url": "https://darelarabia.com/products/ighraa"
+        }
+      ],
+      "_hero_source": "dar.elarabia"
     }
   ]
 }
