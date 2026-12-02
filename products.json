@@ -1854,6 +1854,24 @@
           "url": "https://sniffz-eg.com/",
           "offers": [
             {
+              "kind": "decant",
+              "ml": 3,
+              "price": 125,
+              "first_seen": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 165,
+              "first_seen": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 250,
+              "first_seen": "2026-12-02"
+            },
+            {
               "kind": "full",
               "ml": 100,
               "price": 1600,
@@ -1861,7 +1879,7 @@
             }
           ],
           "image": "images/9pm-elixir--sniffz.jpg",
-          "product_url": "https://sniffz-eg.com/products/afnan-9pm-elixir-full-sealed"
+          "product_url": "https://sniffz-eg.com/products/afnan-9pm-elixir"
         },
         {
           "name": "eldesoki-fragrances",
@@ -2138,13 +2156,15 @@
               "kind": "decant",
               "ml": 5,
               "price": 185,
-              "first_seen": "2026-01-01"
+              "first_seen": "2026-01-01",
+              "sold_since": "2026-12-02"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 280,
-              "first_seen": "2026-01-01"
+              "first_seen": "2026-01-01",
+              "sold_since": "2026-12-02"
             },
             {
               "kind": "full",
@@ -50679,21 +50699,21 @@
               "ml": 3,
               "price": 105,
               "first_seen": "2026-11-29",
-              "sold_since": "2026-12-01"
+              "sold_since": "2026-12-02"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 140,
               "first_seen": "2026-11-27",
-              "sold_since": "2026-12-01"
+              "sold_since": "2026-12-02"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 210,
               "first_seen": "2026-11-24",
-              "sold_since": "2026-11-29"
+              "sold_since": "2026-12-02"
             },
             {
               "kind": "full",
@@ -63613,6 +63633,24 @@
           "url": "https://sniffz-eg.com/",
           "offers": [
             {
+              "kind": "decant",
+              "ml": 3,
+              "price": 250,
+              "first_seen": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 345,
+              "first_seen": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 550,
+              "first_seen": "2026-12-02"
+            },
+            {
               "kind": "full",
               "ml": 100,
               "price": 5500,
@@ -63620,7 +63658,7 @@
             }
           ],
           "image": "images/gentleman-r-serve-priv-e--sniffz.jpg",
-          "product_url": "https://sniffz-eg.com/products/gentleman-reserve-privee-givenchy-1"
+          "product_url": "https://sniffz-eg.com/products/gentleman-reserve-privee-givenchy"
         },
         {
           "name": "eldesoki-fragrances",
@@ -86547,7 +86585,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 230,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-02"
             }
           ],
           "image": "images/khamrah--sniffz.jpg",
@@ -97278,22 +97317,19 @@
               "kind": "decant",
               "ml": 3,
               "price": 275,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-11-29"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 375,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-11-28"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 600,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-11-27"
+              "first_seen": "2026-07-19"
             }
           ],
           "image": "images/le-male-le-parfum--sniffz.jpg",
@@ -123983,7 +124019,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 265,
-              "first_seen": "2026-10-26"
+              "first_seen": "2026-10-26",
+              "sold_since": "2026-12-02"
             }
           ],
           "image": "images/onyx-gold--sniffz.jpg",
@@ -142583,22 +142620,19 @@
               "kind": "decant",
               "ml": 3,
               "price": 300,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-11-09"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 410,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-11-08"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 650,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-11-07"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "full",
@@ -158849,22 +158883,19 @@
               "kind": "decant",
               "ml": 3,
               "price": 270,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-11-28"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 375,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-11-28"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 600,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-11-28"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "full",
@@ -159043,6 +159074,24 @@
           "url": "https://sniffz-eg.com/",
           "offers": [
             {
+              "kind": "decant",
+              "ml": 3,
+              "price": 275,
+              "first_seen": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 375,
+              "first_seen": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 600,
+              "first_seen": "2026-12-02"
+            },
+            {
               "kind": "full",
               "ml": 100,
               "price": 6300,
@@ -159050,7 +159099,7 @@
             }
           ],
           "image": "images/stronger-with-you-parfum--sniffz.jpg",
-          "product_url": "https://sniffz-eg.com/products/armani-stronger-with-you-parfum-full-sealed"
+          "product_url": "https://sniffz-eg.com/products/armani-stronger-with-you-parfum"
         },
         {
           "name": "eldesoki-fragrances",
@@ -159279,22 +159328,19 @@
               "kind": "decant",
               "ml": 3,
               "price": 295,
-              "first_seen": "2026-09-03",
-              "sold_since": "2026-11-28"
+              "first_seen": "2026-09-03"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 390,
-              "first_seen": "2026-09-03",
-              "sold_since": "2026-11-28"
+              "first_seen": "2026-09-03"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 600,
-              "first_seen": "2026-09-03",
-              "sold_since": "2026-11-27"
+              "first_seen": "2026-09-03"
             }
           ],
           "image": "images/stronger-with-you-powerfully--sniffz.jpg",
@@ -164985,15 +165031,13 @@
               "kind": "decant",
               "ml": 3,
               "price": 230,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-11-30"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 310,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-11-30"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "decant",
@@ -176529,22 +176573,19 @@
               "kind": "decant",
               "ml": 3,
               "price": 165,
-              "first_seen": "2026-09-30",
-              "sold_since": "2026-11-28"
+              "first_seen": "2026-09-30"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 215,
-              "first_seen": "2026-09-30",
-              "sold_since": "2026-11-25"
+              "first_seen": "2026-09-30"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 330,
-              "first_seen": "2026-09-30",
-              "sold_since": "2026-11-25"
+              "first_seen": "2026-09-30"
             }
           ],
           "image": "images/vintage-tobacco--sniffz.jpg",
@@ -195539,22 +195580,19 @@
               "kind": "decant",
               "ml": 3,
               "price": 300,
-              "first_seen": "2026-10-15",
-              "sold_since": "2026-10-26"
+              "first_seen": "2026-10-15"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 410,
-              "first_seen": "2026-10-15",
-              "sold_since": "2026-10-26"
+              "first_seen": "2026-10-15"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 650,
-              "first_seen": "2026-10-15",
-              "sold_since": "2026-10-26"
+              "first_seen": "2026-10-15"
             }
           ],
           "image": "images/bottled-absolu--sniffz.jpg",
@@ -218487,6 +218525,32 @@
           ],
           "image": "images/the-one-pour-homme-parfum--mazaya.jpg",
           "product_url": "https://mazaya.eg/en/the-one-pour-homme-eau-de-parfum-50ml"
+        },
+        {
+          "name": "sniffz",
+          "url": "https://sniffz-eg.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 3,
+              "price": 295,
+              "first_seen": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 390,
+              "first_seen": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 600,
+              "first_seen": "2026-12-02"
+            }
+          ],
+          "image": "images/the-one-pour-homme-parfum--sniffz.jpg",
+          "product_url": "https://sniffz-eg.com/products/dolce-gabbana-the-one-pour-homme-parfum"
         }
       ],
       "_hero_source": "mazaya"
@@ -219803,22 +219867,19 @@
               "kind": "decant",
               "ml": 3,
               "price": 140,
-              "first_seen": "2026-10-24",
-              "sold_since": "2026-11-30"
+              "first_seen": "2026-10-24"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 185,
-              "first_seen": "2026-10-24",
-              "sold_since": "2026-11-30"
+              "first_seen": "2026-10-24"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 280,
-              "first_seen": "2026-10-24",
-              "sold_since": "2026-11-30"
+              "first_seen": "2026-10-24"
             }
           ],
           "image": "images/rayhaan-vantage--sniffz.jpg",
@@ -220761,19 +220822,22 @@
               "kind": "decant",
               "ml": 3,
               "price": 485,
-              "first_seen": "2026-10-24"
+              "first_seen": "2026-10-24",
+              "sold_since": "2026-12-02"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 690,
-              "first_seen": "2026-10-24"
+              "first_seen": "2026-10-24",
+              "sold_since": "2026-12-02"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 1150,
-              "first_seen": "2026-10-24"
+              "first_seen": "2026-10-24",
+              "sold_since": "2026-12-02"
             }
           ],
           "image": "images/haltane--sniffz.jpg",
@@ -231072,6 +231136,35 @@
           ],
           "image": "images/mafia-boss--og-perfume.jpg",
           "product_url": "https://og-perfume.com/products/mafia-boss"
+        },
+        {
+          "name": "sniffz",
+          "url": "https://sniffz-eg.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 3,
+              "price": 195,
+              "first_seen": "2026-12-02",
+              "sold_since": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 260,
+              "first_seen": "2026-12-02",
+              "sold_since": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 400,
+              "first_seen": "2026-12-02",
+              "sold_since": "2026-12-02"
+            }
+          ],
+          "image": "images/mafia-boss--sniffz.jpg",
+          "product_url": "https://sniffz-eg.com/products/bujairami-mafia-boss"
         }
       ],
       "_hero_source": "og-perfume"
@@ -231562,6 +231655,243 @@
         }
       ],
       "_hero_source": "roseperfume"
+    },
+    {
+      "id": "bujairami-nonstop",
+      "name_ar": "",
+      "name_en": "Bujairami NonStop",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/bujairami-nonstop.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "sniffz",
+          "url": "https://sniffz-eg.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 3,
+              "price": 195,
+              "first_seen": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 260,
+              "first_seen": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 400,
+              "first_seen": "2026-12-02"
+            }
+          ],
+          "image": "images/bujairami-nonstop--sniffz.jpg",
+          "product_url": "https://sniffz-eg.com/products/bujairami-nonstop"
+        }
+      ],
+      "_hero_source": "sniffz"
+    },
+    {
+      "id": "bujairami-inferno",
+      "name_ar": "",
+      "name_en": "Bujairami Inferno",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/bujairami-inferno.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "sniffz",
+          "url": "https://sniffz-eg.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 3,
+              "price": 195,
+              "first_seen": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 260,
+              "first_seen": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 400,
+              "first_seen": "2026-12-02"
+            }
+          ],
+          "image": "images/bujairami-inferno--sniffz.jpg",
+          "product_url": "https://sniffz-eg.com/products/bujairami-inferno"
+        }
+      ],
+      "_hero_source": "sniffz"
+    },
+    {
+      "id": "bujairami-hectic",
+      "name_ar": "",
+      "name_en": "Bujairami hectic",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/bujairami-hectic.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "sniffz",
+          "url": "https://sniffz-eg.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 3,
+              "price": 195,
+              "first_seen": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 260,
+              "first_seen": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 400,
+              "first_seen": "2026-12-02"
+            }
+          ],
+          "image": "images/bujairami-hectic--sniffz.jpg",
+          "product_url": "https://sniffz-eg.com/products/bujairami-hectic"
+        }
+      ],
+      "_hero_source": "sniffz"
+    },
+    {
+      "id": "zodiac-mazajyy",
+      "name_ar": "",
+      "name_en": "Zodiac Mazajyy",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/zodiac-mazajyy.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "sniffz",
+          "url": "https://sniffz-eg.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 3,
+              "price": 150,
+              "first_seen": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 195,
+              "first_seen": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 300,
+              "first_seen": "2026-12-02"
+            }
+          ],
+          "image": "images/zodiac-mazajyy--sniffz.jpg",
+          "product_url": "https://sniffz-eg.com/products/zodiac-mazajyy"
+        }
+      ],
+      "_hero_source": "sniffz"
+    },
+    {
+      "id": "zodiac-havana",
+      "name_ar": "",
+      "name_en": "Zodiac Havana",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/zodiac-havana.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "sniffz",
+          "url": "https://sniffz-eg.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 3,
+              "price": 150,
+              "first_seen": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 195,
+              "first_seen": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 300,
+              "first_seen": "2026-12-02"
+            }
+          ],
+          "image": "images/zodiac-havana--sniffz.jpg",
+          "product_url": "https://sniffz-eg.com/products/zodiac-havana"
+        }
+      ],
+      "_hero_source": "sniffz"
+    },
+    {
+      "id": "bujairami-ya-habibi",
+      "name_ar": "",
+      "name_en": "Bujairami Ya Habibi",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/bujairami-ya-habibi.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "sniffz",
+          "url": "https://sniffz-eg.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 3,
+              "price": 195,
+              "first_seen": "2026-12-02",
+              "sold_since": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 260,
+              "first_seen": "2026-12-02",
+              "sold_since": "2026-12-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 400,
+              "first_seen": "2026-12-02",
+              "sold_since": "2026-12-02"
+            }
+          ],
+          "image": "images/bujairami-ya-habibi--sniffz.jpg",
+          "product_url": "https://sniffz-eg.com/products/bujairami-ya-habibi"
+        }
+      ],
+      "_hero_source": "sniffz"
     }
   ]
 }
