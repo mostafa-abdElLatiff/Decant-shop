@@ -14549,8 +14549,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1150,
-              "first_seen": "2026-08-21"
+              "price": 1100,
+              "first_seen": "2026-08-21",
+              "prev_price": 1150
             },
             {
               "kind": "full",
@@ -15073,8 +15074,9 @@
             {
               "kind": "leftover",
               "ml": 100,
-              "price": 1175,
-              "first_seen": "2026-07-18"
+              "price": 1100,
+              "first_seen": "2026-07-18",
+              "prev_price": 1175
             },
             {
               "kind": "full",
@@ -15897,8 +15899,9 @@
             {
               "kind": "leftover",
               "ml": 30,
-              "price": 725,
-              "first_seen": "2026-11-20"
+              "price": 700,
+              "first_seen": "2026-11-20",
+              "prev_price": 725
             },
             {
               "kind": "full",
@@ -18018,8 +18021,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1075,
-              "first_seen": "2026-09-01"
+              "price": 1025,
+              "first_seen": "2026-09-01",
+              "prev_price": 1075
             },
             {
               "kind": "full",
@@ -19112,8 +19116,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 550,
-              "first_seen": "2026-07-18"
+              "price": 500,
+              "first_seen": "2026-07-18",
+              "prev_price": 550
             },
             {
               "kind": "full",
@@ -21453,8 +21458,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 675,
-              "first_seen": "2026-08-04"
+              "price": 650,
+              "first_seen": "2026-08-04",
+              "prev_price": 675
             },
             {
               "kind": "full",
@@ -27286,8 +27292,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1025,
-              "first_seen": "2026-07-18"
+              "price": 1000,
+              "first_seen": "2026-07-18",
+              "prev_price": 1025
             }
           ],
           "image": "images/blue-zenith--eldesoki-fragrances.jpg",
@@ -29735,8 +29742,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1000,
-              "first_seen": "2026-11-03"
+              "price": 975,
+              "first_seen": "2026-11-03",
+              "prev_price": 1000
             },
             {
               "kind": "full",
@@ -31385,8 +31393,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1225,
-              "first_seen": "2026-07-18"
+              "price": 1125,
+              "first_seen": "2026-07-18",
+              "prev_price": 1225
             },
             {
               "kind": "full",
@@ -34160,11 +34169,12 @@
               "kind": "leftover",
               "ml": 70,
               "price": 1200,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-03"
             }
           ],
           "image": "images/citrus-amber-ibraq--eldesoki-fragrances.jpg",
-          "product_url": "https://eldesoki-fragrances.com/product/citrus-amber-%d9%85%d9%81%d9%83%d9%88%d9%83-%d8%ac%d9%85%d8%b1%d9%83-%d9%88%d8%aa%d8%ac%d8%b1%d8%a8%d8%a9-%d8%b1%d8%b4%d8%a7%d8%aa-%d8%a8%d8%b3%d9%8a%d8%b7%d8%a9/"
+          "product_url": "https://eldesoki-fragrances.com/product/citrus-amber-30ml%d8%b3%d8%aa%d8%b1%d8%b3-%d8%b9%d9%86%d8%a8%d8%b1-%d9%a3%d9%a0%d9%85%d9%84%d9%8a/"
         }
       ],
       "_hero_source": "eldesoki-fragrances",
@@ -37363,6 +37373,20 @@
           ],
           "image": "images/cold-fire--roseperfume.jpg",
           "product_url": "https://roseperfume.online/products/iven-cold-fire"
+        },
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2575,
+              "first_seen": "2026-12-03"
+            }
+          ],
+          "image": "images/cold-fire--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/cold-fire-100ml-iven-%d9%83%d9%88%d9%84%d8%af-%d9%81%d8%a7%d9%8a%d8%b1-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d8%a7%d9%8a%da%a4%d9%86/"
         }
       ],
       "_hero_source": "og-perfume",
@@ -39809,6 +39833,20 @@
           ],
           "image": "images/crimson--emaratiscents.jpg",
           "product_url": "https://emaratiscents.com/products/rayhaan-crimson"
+        },
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1500,
+              "first_seen": "2026-12-03"
+            }
+          ],
+          "image": "images/crimson--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/rayhaan-crimson-100ml-%d8%b1%d9%8a%d8%ad%d8%a7%d9%86-%d9%83%d8%b1%d9%8a%d9%85%d8%b2%d9%88%d9%86-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a/"
         }
       ],
       "_hero_source": "sniffz",
@@ -41283,8 +41321,7 @@
               "kind": "full",
               "ml": 200,
               "price": 1550,
-              "first_seen": "2026-07-19",
-              "prev_price": 1650
+              "first_seen": "2026-07-19"
             }
           ],
           "image": "images/dangerous-arrogate--eldesoki-fragrances.jpg",
@@ -44722,8 +44759,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1475,
-              "first_seen": "2026-07-18",
-              "prev_price": 1550
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/divin-vert--eldesoki-fragrances.jpg",
@@ -60845,8 +60881,9 @@
             {
               "kind": "leftover",
               "ml": 100,
-              "price": 1250,
-              "first_seen": "2026-08-10"
+              "price": 1175,
+              "first_seen": "2026-08-10",
+              "prev_price": 1250
             },
             {
               "kind": "full",
@@ -67007,8 +67044,9 @@
             {
               "kind": "leftover",
               "ml": 100,
-              "price": 1250,
-              "first_seen": "2026-11-01"
+              "price": 1175,
+              "first_seen": "2026-11-01",
+              "prev_price": 1250
             },
             {
               "kind": "full",
@@ -69255,8 +69293,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 925,
-              "first_seen": "2026-09-02"
+              "price": 900,
+              "first_seen": "2026-09-02",
+              "prev_price": 925
             },
             {
               "kind": "full",
@@ -69565,8 +69604,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1025,
-              "first_seen": "2026-09-02"
+              "price": 1000,
+              "first_seen": "2026-09-02",
+              "prev_price": 1025
             },
             {
               "kind": "full",
@@ -69886,8 +69926,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 900,
-              "first_seen": "2026-11-24"
+              "price": 800,
+              "first_seen": "2026-11-24",
+              "prev_price": 900
             },
             {
               "kind": "full",
@@ -70263,8 +70304,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 950,
-              "first_seen": "2026-07-18"
+              "price": 900,
+              "first_seen": "2026-07-18",
+              "prev_price": 950
             },
             {
               "kind": "full",
@@ -70549,15 +70591,15 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 975,
-              "first_seen": "2026-09-05"
+              "price": 875,
+              "first_seen": "2026-09-05",
+              "prev_price": 975
             },
             {
               "kind": "full",
               "ml": 100,
               "price": 1500,
-              "first_seen": "2026-07-18",
-              "prev_price": 1525
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/hawas-for-him-ice--eldesoki-fragrances.jpg",
@@ -71378,8 +71420,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1075,
-              "first_seen": "2026-08-10"
+              "price": 1000,
+              "first_seen": "2026-08-10",
+              "prev_price": 1075
             },
             {
               "kind": "full",
@@ -83120,8 +83163,9 @@
             {
               "kind": "full",
               "ml": 200,
-              "price": 1850,
-              "first_seen": "2026-07-18"
+              "price": 1650,
+              "first_seen": "2026-07-18",
+              "prev_price": 1850
             }
           ],
           "image": "images/jassas-ezz-oud--eldesoki-fragrances.jpg",
@@ -87210,7 +87254,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1475,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-03"
             }
           ],
           "image": "images/khamrah-dukhan--eldesoki-fragrances.jpg",
@@ -88818,8 +88863,9 @@
             {
               "kind": "leftover",
               "ml": 100,
-              "price": 1475,
-              "first_seen": "2026-09-05"
+              "price": 1400,
+              "first_seen": "2026-09-05",
+              "prev_price": 1475
             },
             {
               "kind": "full",
@@ -105343,7 +105389,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1875,
-              "first_seen": "2026-08-13"
+              "first_seen": "2026-08-13",
+              "sold_since": "2026-12-03"
             }
           ],
           "image": "images/marmara--eldesoki-fragrances.jpg",
@@ -105795,8 +105842,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 950,
-              "first_seen": "2026-09-20"
+              "price": 925,
+              "first_seen": "2026-09-20",
+              "prev_price": 950
             },
             {
               "kind": "full",
@@ -106853,8 +106901,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 750,
-              "first_seen": "2026-09-04"
+              "price": 725,
+              "first_seen": "2026-09-04",
+              "prev_price": 750
             },
             {
               "kind": "full",
@@ -107769,8 +107818,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 875,
-              "first_seen": "2026-07-18"
+              "price": 825,
+              "first_seen": "2026-07-18",
+              "prev_price": 875
             }
           ],
           "image": "images/mersal-valantine--eldesoki-fragrances.jpg",
@@ -110445,8 +110495,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 675,
-              "first_seen": "2026-11-03"
+              "price": 625,
+              "first_seen": "2026-11-03",
+              "prev_price": 675
             }
           ],
           "image": "images/mohra-silky-rose--eldesoki-fragrances.jpg",
@@ -120730,8 +120781,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1950,
-              "first_seen": "2026-11-01"
+              "price": 1850,
+              "first_seen": "2026-11-01",
+              "prev_price": 1950
             }
           ],
           "image": "images/nyc-212-edt--eldesoki-fragrances.jpg",
@@ -125190,8 +125242,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 475,
-              "first_seen": "2026-09-05"
+              "price": 425,
+              "first_seen": "2026-09-05",
+              "prev_price": 475
             },
             {
               "kind": "full",
@@ -139963,8 +140016,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1025,
-              "first_seen": "2026-09-20"
+              "price": 1000,
+              "first_seen": "2026-09-20",
+              "prev_price": 1025
             },
             {
               "kind": "full",
@@ -141127,8 +141181,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1075,
-              "first_seen": "2026-08-21"
+              "price": 1000,
+              "first_seen": "2026-08-21",
+              "prev_price": 1075
             },
             {
               "kind": "full",
@@ -145726,8 +145781,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 950,
-              "first_seen": "2026-07-18"
+              "price": 900,
+              "first_seen": "2026-07-18",
+              "prev_price": 950
             },
             {
               "kind": "full",
@@ -152370,8 +152426,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 975,
-              "first_seen": "2026-11-01"
+              "price": 925,
+              "first_seen": "2026-11-01",
+              "prev_price": 975
             },
             {
               "kind": "full",
@@ -161147,8 +161204,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1475,
-              "first_seen": "2026-08-02"
+              "price": 1400,
+              "first_seen": "2026-08-02",
+              "prev_price": 1475
             }
           ],
           "image": "images/supremacy-collector-s-edition--eldesoki-fragrances.jpg",
@@ -168103,15 +168161,15 @@
             {
               "kind": "leftover",
               "ml": 30,
-              "price": 750,
-              "first_seen": "2026-09-05"
+              "price": 700,
+              "first_seen": "2026-09-05",
+              "prev_price": 750
             },
             {
               "kind": "full",
               "ml": 100,
               "price": 1850,
-              "first_seen": "2026-07-19",
-              "prev_price": 1975
+              "first_seen": "2026-07-19"
             }
           ],
           "image": "images/tobacco-jam-50--eldesoki-fragrances.jpg",
@@ -170261,8 +170319,9 @@
             {
               "kind": "leftover",
               "ml": 40,
-              "price": 1000,
-              "first_seen": "2026-08-10"
+              "price": 975,
+              "first_seen": "2026-08-10",
+              "prev_price": 1000
             },
             {
               "kind": "full",
@@ -174818,8 +174877,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 975,
-              "first_seen": "2026-10-27"
+              "price": 950,
+              "first_seen": "2026-10-27",
+              "prev_price": 975
             },
             {
               "kind": "full",
@@ -178310,8 +178370,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 975,
-              "first_seen": "2026-07-18"
+              "price": 950,
+              "first_seen": "2026-07-18",
+              "prev_price": 975
             },
             {
               "kind": "full",
@@ -182340,8 +182401,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1225,
-              "first_seen": "2026-07-18"
+              "price": 1125,
+              "first_seen": "2026-07-18",
+              "prev_price": 1225
             },
             {
               "kind": "full",
@@ -186798,8 +186860,9 @@
             {
               "kind": "leftover",
               "ml": 80,
-              "price": 1650,
-              "first_seen": "2026-08-04"
+              "price": 1600,
+              "first_seen": "2026-08-04",
+              "prev_price": 1650
             }
           ],
           "image": "images/supermacy-not-only-intense-tester-box--eldesoki-fragrances.jpg",
@@ -192891,8 +192954,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1050,
-              "first_seen": "2026-08-18"
+              "price": 1025,
+              "first_seen": "2026-08-18",
+              "prev_price": 1050
             }
           ],
           "image": "images/prime-26-almas--eldesoki-fragrances.jpg",
@@ -194835,8 +194899,7 @@
               "kind": "full",
               "ml": 200,
               "price": 1500,
-              "first_seen": "2026-09-19",
-              "prev_price": 1600
+              "first_seen": "2026-09-19"
             }
           ],
           "image": "images/hook-blue--eldesoki-fragrances.jpg",
@@ -196409,8 +196472,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1050,
-              "first_seen": "2026-09-24"
+              "price": 975,
+              "first_seen": "2026-09-24",
+              "prev_price": 1050
             },
             {
               "kind": "full",
@@ -204476,8 +204540,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1025,
-              "first_seen": "2026-11-20"
+              "price": 900,
+              "first_seen": "2026-11-20",
+              "prev_price": 1025
             },
             {
               "kind": "full",
@@ -206131,8 +206196,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1075,
-              "first_seen": "2026-08-31"
+              "price": 1025,
+              "first_seen": "2026-08-31",
+              "prev_price": 1075
             }
           ],
           "image": "images/maramara--eldesoki-fragrances.jpg",
@@ -207471,7 +207537,8 @@
               "kind": "full",
               "ml": 100,
               "price": 2050,
-              "first_seen": "2026-09-02"
+              "first_seen": "2026-09-02",
+              "sold_since": "2026-12-03"
             }
           ],
           "image": "images/faris-al-arab-maison-asar--eldesoki-fragrances.jpg",
@@ -208157,6 +208224,12 @@
               "ml": 10,
               "price": 230,
               "first_seen": "2026-09-20"
+            },
+            {
+              "kind": "leftover",
+              "ml": 30,
+              "price": 750,
+              "first_seen": "2026-12-03"
             },
             {
               "kind": "leftover",
@@ -212697,7 +212770,8 @@
               "kind": "full",
               "ml": 200,
               "price": 2100,
-              "first_seen": "2026-11-24"
+              "first_seen": "2026-11-24",
+              "sold_since": "2026-12-03"
             }
           ],
           "image": "images/attacks-blue--eldesoki-fragrances.jpg",
@@ -221451,8 +221525,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 475,
-              "first_seen": "2026-10-24"
+              "price": 425,
+              "first_seen": "2026-10-24",
+              "prev_price": 475
             }
           ],
           "image": "images/silk-musk-wadi-alkhalij--eldesoki-fragrances.jpg",
@@ -223483,7 +223558,8 @@
               "kind": "leftover",
               "ml": 50,
               "price": 975,
-              "first_seen": "2026-11-01"
+              "first_seen": "2026-11-01",
+              "sold_since": "2026-12-03"
             }
           ],
           "image": "images/encre-noir-extreme--eldesoki-fragrances.jpg",
@@ -223509,8 +223585,9 @@
             {
               "kind": "leftover",
               "ml": 30,
-              "price": 550,
-              "first_seen": "2026-11-01"
+              "price": 500,
+              "first_seen": "2026-11-01",
+              "prev_price": 550
             }
           ],
           "image": "images/ana-abyadeh-scarlet--eldesoki-fragrances.jpg",
@@ -224194,8 +224271,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 775,
-              "first_seen": "2026-11-03"
+              "price": 750,
+              "first_seen": "2026-11-03",
+              "prev_price": 775
             }
           ],
           "image": "images/angham-second-song--eldesoki-fragrances.jpg",
@@ -224393,7 +224471,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2500,
+              "price": 2650,
               "first_seen": "2026-11-04"
             }
           ],
@@ -225564,8 +225642,7 @@
               "kind": "full",
               "ml": 200,
               "price": 1550,
-              "first_seen": "2026-11-11",
-              "prev_price": 1575
+              "first_seen": "2026-11-11"
             }
           ],
           "image": "images/frankel-black-out-assaf--eldesoki-fragrances.jpg",
@@ -229598,8 +229675,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1550,
-              "first_seen": "2026-11-20"
+              "price": 1500,
+              "first_seen": "2026-11-20",
+              "prev_price": 1550
             }
           ],
           "image": "images/hersh-mehwar--eldesoki-fragrances.jpg",
@@ -230466,8 +230544,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1300,
-              "first_seen": "2026-11-24"
+              "price": 1275,
+              "first_seen": "2026-11-24",
+              "prev_price": 1300
             }
           ],
           "image": "images/solo-intoxicated-amaran--eldesoki-fragrances.jpg",
@@ -232365,6 +232444,20 @@
           ],
           "image": "images/samam-mina-100ml-eau-de-parfum--roseperfume.jpg",
           "product_url": "https://roseperfume.online/products/samam-mina-100ml-eau-de-parfum"
+        },
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2650,
+              "first_seen": "2026-12-03"
+            }
+          ],
+          "image": "images/samam-mina-100ml-eau-de-parfum--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/mina-edp-100ml-samam-%d9%85%d9%8a%d9%86%d8%a7-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d8%b5%d9%85%d8%a7%d9%85/"
         }
       ],
       "_hero_source": "roseperfume"
@@ -232410,6 +232503,20 @@
           ],
           "image": "images/iven-red-sugar-100ml-eau-de-parfum--roseperfume.jpg",
           "product_url": "https://roseperfume.online/products/iven-red-sugar-100ml-eau-de-parfum"
+        },
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2575,
+              "first_seen": "2026-12-03"
+            }
+          ],
+          "image": "images/iven-red-sugar-100ml-eau-de-parfum--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/red-sugar-iven-100ml-%d8%b1%d9%8a%d8%af-%d8%b4%d9%88%d8%ac%d8%a7%d8%b1-%d9%85%d9%86-%d8%a7%d9%8a%da%a4%d9%86-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a/"
         }
       ],
       "_hero_source": "roseperfume"
@@ -232995,6 +233102,20 @@
           ],
           "image": "images/samam-kiss-sea-red-prive-100ml-eau-de-parfum--roseperfume.jpg",
           "product_url": "https://roseperfume.online/products/samam-kiss-sea-red-prive-100ml-eau-de-parfum"
+        },
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2400,
+              "first_seen": "2026-12-03"
+            }
+          ],
+          "image": "images/samam-kiss-sea-red-prive-100ml-eau-de-parfum--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/kiss-sea-red-prive-100ml-%d9%83%d9%8a%d8%b3-%d8%a7%d9%86%d8%af-%d8%b3%d9%8a-%d8%b1%d9%8a%d8%af-%d8%a8%d8%b1%d9%8a%da%a4%d9%8a-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d8%b5%d9%85/"
         }
       ],
       "_hero_source": "roseperfume"
@@ -233037,6 +233158,249 @@
         }
       ],
       "_hero_source": "roseperfume"
+    },
+    {
+      "id": "khumar-cafee-wadi-al-khalij",
+      "name_ar": "خمار كافيه ١٠٠ملي من وادي الخليج",
+      "name_en": "Khumar Cafee Wadi Al Khalij &",
+      "brand": "Wadi Al Khaleej",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/khumar-cafee-wadi-al-khalij.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 800,
+              "first_seen": "2026-12-03"
+            }
+          ],
+          "image": "images/khumar-cafee-wadi-al-khalij--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/khumar-cafee-100ml-wadi-al-khalij-%d8%ae%d9%85%d8%a7%d8%b1-%d9%83%d8%a7%d9%81%d9%8a%d9%87-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d9%88%d8%a7%d8%af%d9%8a-%d8%a7%d9%84%d8%ae%d9%84/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "oud-kalimat-wadi-al-khalij",
+      "name_ar": "عود كلمات ١٠٠ملي من وادي الخليج",
+      "name_en": "Oud Kalimat Wadi Al Khalij &",
+      "brand": "Wadi Al Khaleej",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/oud-kalimat-wadi-al-khalij.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 850,
+              "first_seen": "2026-12-03"
+            }
+          ],
+          "image": "images/oud-kalimat-wadi-al-khalij--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/oud-kalimat-100ml-wadi-al-khalij-%d8%b9%d9%88%d8%af-%d9%83%d9%84%d9%85%d8%a7%d8%aa-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d9%88%d8%a7%d8%af%d9%8a-%d8%a7%d9%84%d8%ae%d9%84%d9%8a%d8%ac/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "iven-badge",
+      "name_ar": "بادچ من ايڤن ١٠٠ملي",
+      "name_en": "Iven Badge &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/iven-badge.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2575,
+              "first_seen": "2026-12-03"
+            }
+          ],
+          "image": "images/iven-badge--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/iven-badge-100ml-%d8%a8%d8%a7%d8%af%da%86-%d9%85%d9%86-%d8%a7%d9%8a%da%a4%d9%86-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "samam-oud",
+      "name_ar": "صمام عود ١٠٠ملي",
+      "name_en": "Samam Oud &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/samam-oud.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2400,
+              "first_seen": "2026-12-03"
+            }
+          ],
+          "image": "images/samam-oud--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/samam-oud-100ml-%d8%b5%d9%85%d8%a7%d9%85-%d8%b9%d9%88%d8%af-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "madain-saleh-samam",
+      "name_ar": "ميدان صالح ١٠٠ملي من صمام",
+      "name_en": "Madain Saleh Samam &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/madain-saleh-samam.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2475,
+              "first_seen": "2026-12-03"
+            }
+          ],
+          "image": "images/madain-saleh-samam--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/madain-saleh-100ml-samam-%d9%85%d9%8a%d8%af%d8%a7%d9%86-%d8%b5%d8%a7%d9%84%d8%ad-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d8%b5%d9%85%d8%a7%d9%85/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "ganawa-samam",
+      "name_ar": "جناوة ١٠٠ملي من صمام",
+      "name_en": "Ganawa Samam &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/ganawa-samam.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2400,
+              "first_seen": "2026-12-03"
+            }
+          ],
+          "image": "images/ganawa-samam--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/ganawa-100ml-samam-%d8%ac%d9%86%d8%a7%d9%88%d8%a9-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d8%b5%d9%85%d8%a7%d9%85/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "cindaria-x-aqua-noir",
+      "name_ar": "سينداريا اكوا نوار ١٠٠ملي من صمام",
+      "name_en": "Cindaria X Aqua Noir &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/cindaria-x-aqua-noir.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2225,
+              "first_seen": "2026-12-03"
+            }
+          ],
+          "image": "images/cindaria-x-aqua-noir--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/cindaria-x-aqua-noir-100ml-%d8%b3%d9%8a%d9%86%d8%af%d8%a7%d8%b1%d9%8a%d8%a7-%d8%a7%d9%83%d9%88%d8%a7-%d9%86%d9%88%d8%a7%d8%b1-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d8%b5%d9%85%d8%a7/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "chaos-samam",
+      "name_ar": "كايوس ١٠٠ملي من صمام",
+      "name_en": "Chaos Samam &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/chaos-samam.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2400,
+              "first_seen": "2026-12-03"
+            }
+          ],
+          "image": "images/chaos-samam--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/chaos-samam-100ml-%d9%83%d8%a7%d9%8a%d9%88%d8%b3-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d8%b5%d9%85%d8%a7%d9%85/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "caramelore-samam",
+      "name_ar": "كاراميلوري ١٠٠ملي من صمام",
+      "name_en": "Caramelore Samam &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/caramelore-samam.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2400,
+              "first_seen": "2026-12-03"
+            }
+          ],
+          "image": "images/caramelore-samam--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/caramelore-samam-100ml-%d9%83%d8%a7%d8%b1%d8%a7%d9%85%d9%8a%d9%84%d9%88%d8%b1%d9%8a-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d8%b5%d9%85%d8%a7%d9%85/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
     }
   ]
 }
