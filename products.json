@@ -87394,13 +87394,13 @@
             {
               "kind": "decant",
               "ml": 5,
-              "price": 150,
+              "price": 180,
               "first_seen": "2026-08-17"
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 250,
+              "price": 280,
               "first_seen": "2026-08-17"
             }
           ],
@@ -112349,13 +112349,15 @@
               "kind": "decant",
               "ml": 5,
               "price": 530,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-04"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 860,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-04"
             }
           ],
           "image": "images/musk-07--perfuzone.jpg",
