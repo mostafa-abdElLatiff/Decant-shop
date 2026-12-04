@@ -5750,6 +5750,13 @@
               "price": 225,
               "first_seen": "2026-12-03",
               "sold_since": "2026-12-03"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 550,
+              "first_seen": "2026-12-04",
+              "sold_since": "2026-12-04"
             }
           ],
           "image": "images/al-faris-arabiyat-prestige-arabiyat-prestige--roseperfume.jpg",
@@ -111482,7 +111489,8 @@
               "kind": "decant",
               "ml": 50,
               "price": 650,
-              "first_seen": "2026-10-24"
+              "first_seen": "2026-10-24",
+              "sold_since": "2026-12-04"
             },
             {
               "kind": "full",
@@ -229746,8 +229754,7 @@
               "kind": "decant",
               "ml": 30,
               "price": 500,
-              "first_seen": "2026-11-24",
-              "sold_since": "2026-11-24"
+              "first_seen": "2026-11-24"
             },
             {
               "kind": "full",
@@ -233439,6 +233446,87 @@
         }
       ],
       "_hero_source": "og-perfume"
+    },
+    {
+      "id": "fragrance-world-monte-leone-legende-gold-100ml-eau-de-parfum",
+      "name_ar": "",
+      "name_en": "Fragrance World Monte Leone Legende Gold 100ml - Eau De Parfum",
+      "brand": "Fragrance World",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/fragrance-world-monte-leone-legende-gold-100ml-eau-de-parfum.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "roseperfume",
+          "url": "https://roseperfume.online/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 650,
+              "first_seen": "2026-12-04"
+            }
+          ],
+          "image": "images/fragrance-world-monte-leone-legende-gold-100ml-eau-de-parfum--roseperfume.jpg",
+          "product_url": "https://roseperfume.online/products/fragrance-world-monte-leone-legende-gold-100ml-eau-de-parfum"
+        }
+      ],
+      "_hero_source": "roseperfume"
+    },
+    {
+      "id": "fragrance-world-proud-of-you-absolute-100ml-eau-de-parfum",
+      "name_ar": "",
+      "name_en": "Fragrance World Proud Of You Absolute 100ml - Eau De Parfum",
+      "brand": "Fragrance World",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/fragrance-world-proud-of-you-absolute-100ml-eau-de-parfum.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "roseperfume",
+          "url": "https://roseperfume.online/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 650,
+              "first_seen": "2026-12-04"
+            }
+          ],
+          "image": "images/fragrance-world-proud-of-you-absolute-100ml-eau-de-parfum--roseperfume.jpg",
+          "product_url": "https://roseperfume.online/products/fragrance-world-proud-of-you-absolute-100ml-eau-de-parfum"
+        }
+      ],
+      "_hero_source": "roseperfume"
+    },
+    {
+      "id": "fragrance-world-night-club-green-tweed-100ml-eau-de-parfum",
+      "name_ar": "",
+      "name_en": "Fragrance World Night Club Green Tweed 100ml - Eau De Parfum",
+      "brand": "Fragrance World",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/fragrance-world-night-club-green-tweed-100ml-eau-de-parfum.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "roseperfume",
+          "url": "https://roseperfume.online/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 825,
+              "first_seen": "2026-12-04"
+            }
+          ],
+          "image": "images/fragrance-world-night-club-green-tweed-100ml-eau-de-parfum--roseperfume.jpg",
+          "product_url": "https://roseperfume.online/products/fragrance-world-night-club-green-tweed-100ml-eau-de-parfum"
+        }
+      ],
+      "_hero_source": "roseperfume"
     }
   ]
 }
