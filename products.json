@@ -163408,7 +163408,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1500,
-              "first_seen": "2026-11-21"
+              "first_seen": "2026-11-21",
+              "sold_since": "2026-12-04"
             }
           ],
           "image": "images/terra-rayhaan--dar-elarabia.jpg",
@@ -226173,8 +226174,7 @@
               "kind": "full",
               "ml": 50,
               "price": 2150,
-              "first_seen": "2026-11-15",
-              "sold_since": "2026-12-03"
+              "first_seen": "2026-11-15"
             }
           ],
           "image": "images/unknown--dar-elarabia.jpg",
@@ -229390,6 +229390,20 @@
           ],
           "image": "images/dark--emaratiscents.jpg",
           "product_url": "https://emaratiscents.com/products/dark"
+        },
+        {
+          "name": "dar.elarabia",
+          "url": "https://darelarabia.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2800,
+              "first_seen": "2026-12-04"
+            }
+          ],
+          "image": "images/dark--dar-elarabia.jpg",
+          "product_url": "https://darelarabia.com/products/dark"
         }
       ],
       "_hero_source": "emaratiscents"
