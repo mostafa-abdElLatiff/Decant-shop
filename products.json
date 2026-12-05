@@ -14804,13 +14804,6 @@
               "ml": 125,
               "price": 2450,
               "first_seen": "2026-11-28"
-            },
-            {
-              "kind": "full",
-              "ml": 150,
-              "price": 2450,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-11-28"
             }
           ],
           "image": "images/arrogate-addict-elixir--emaratiscents.jpg",
@@ -75360,8 +75353,7 @@
               "kind": "full",
               "ml": 200,
               "price": 4850,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-10-21"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/hudson-valley--emaratiscents.jpg",
@@ -77349,8 +77341,7 @@
               "kind": "full",
               "ml": 200,
               "price": 5250,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-03"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/imperial-valley--emaratiscents.jpg",
@@ -92420,8 +92411,7 @@
               "kind": "full",
               "ml": 200,
               "price": 5250,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-02"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/la-luna-valley--emaratiscents.jpg",
@@ -101657,8 +101647,7 @@
               "kind": "full",
               "ml": 100,
               "price": 975,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-04"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/lychee-musk-by-arabiyat-prestige--emaratiscents.jpg",
@@ -102811,13 +102800,19 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 60,
+              "price": 2250,
+              "first_seen": "2026-12-05"
+            },
+            {
+              "kind": "full",
               "ml": 100,
               "price": 1650,
               "first_seen": "2026-07-18"
             }
           ],
           "image": "images/mahd-al-dhahab--emaratiscents.jpg",
-          "product_url": "https://emaratiscents.com/products/mahd-al-dhahab"
+          "product_url": "https://emaratiscents.com/products/mahd-al-dhahab-extrait"
         },
         {
           "name": "og-perfume",
@@ -147581,6 +147576,20 @@
           ],
           "image": "images/sava--og-perfume.jpg",
           "product_url": "https://og-perfume.com/products/gissah-sava-200ml"
+        },
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 200,
+              "price": 5250,
+              "first_seen": "2026-12-05"
+            }
+          ],
+          "image": "images/sava--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/sava"
         }
       ],
       "_hero_source": "og-perfume",
@@ -159659,8 +159668,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1550,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-03"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/sugarcane-vanilla--emaratiscents.jpg",
@@ -200117,8 +200125,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1850,
-              "first_seen": "2026-08-17",
-              "sold_since": "2026-11-28"
+              "first_seen": "2026-08-17"
             }
           ],
           "image": "images/ramad-louban--emaratiscents.jpg",
@@ -209687,8 +209694,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1650,
-              "first_seen": "2026-09-07",
-              "sold_since": "2026-12-04"
+              "first_seen": "2026-09-07"
             }
           ],
           "image": "images/swar-seduire--emaratiscents.jpg",
@@ -222560,7 +222566,8 @@
               "kind": "full",
               "ml": 200,
               "price": 4500,
-              "first_seen": "2026-10-31"
+              "first_seen": "2026-10-31",
+              "sold_since": "2026-12-05"
             }
           ],
           "image": "images/charisma--emaratiscents.jpg",
@@ -230837,7 +230844,8 @@
               "kind": "full",
               "ml": 100,
               "price": 2950,
-              "first_seen": "2026-11-29"
+              "first_seen": "2026-11-29",
+              "sold_since": "2026-12-05"
             }
           ],
           "image": "images/andalusi--emaratiscents.jpg",
@@ -232525,6 +232533,20 @@
           ],
           "image": "images/samam-kiss-sea-red-prive-100ml-eau-de-parfum--eldesoki-fragrances.jpg",
           "product_url": "https://eldesoki-fragrances.com/product/kiss-sea-red-prive-100ml-%d9%83%d9%8a%d8%b3-%d8%a7%d9%86%d8%af-%d8%b3%d9%8a-%d8%b1%d9%8a%d8%af-%d8%a8%d8%b1%d9%8a%da%a4%d9%8a-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d8%b5%d9%85/"
+        },
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2750,
+              "first_seen": "2026-12-05"
+            }
+          ],
+          "image": "images/samam-kiss-sea-red-prive-100ml-eau-de-parfum--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/kiss-sea-red-prive"
         }
       ],
       "_hero_source": "roseperfume"
@@ -233515,6 +233537,20 @@
           ],
           "image": "images/athar-dyrose--og-perfume.jpg",
           "product_url": "https://og-perfume.com/products/athar-dyrose"
+        },
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2750,
+              "first_seen": "2026-12-05"
+            }
+          ],
+          "image": "images/athar-dyrose--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/athar"
         }
       ],
       "_hero_source": "og-perfume"
@@ -233881,6 +233917,114 @@
         }
       ],
       "_hero_source": "og-perfume"
+    },
+    {
+      "id": "cnidaria-x-honor",
+      "name_ar": "Cnidaria X Honor",
+      "name_en": "Cnidaria X Honor",
+      "brand": "SAMAM",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/cnidaria-x-honor.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2750,
+              "first_seen": "2026-12-05"
+            }
+          ],
+          "image": "images/cnidaria-x-honor--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/cnidaria-x-honor"
+        }
+      ],
+      "_hero_source": "emaratiscents"
+    },
+    {
+      "id": "sham",
+      "name_ar": "Sham",
+      "name_en": "Sham",
+      "brand": "Dyrose",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/sham.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2750,
+              "first_seen": "2026-12-05"
+            }
+          ],
+          "image": "images/sham--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/sham"
+        }
+      ],
+      "_hero_source": "emaratiscents"
+    },
+    {
+      "id": "cnidaria-x-aqua-noir",
+      "name_ar": "Cnidaria X Aqua Noir",
+      "name_en": "Cnidaria X Aqua Noir",
+      "brand": "SAMAM",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/cnidaria-x-aqua-noir.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2750,
+              "first_seen": "2026-12-05"
+            }
+          ],
+          "image": "images/cnidaria-x-aqua-noir--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/cnidaria-x-aqua-noir"
+        }
+      ],
+      "_hero_source": "emaratiscents"
+    },
+    {
+      "id": "la-dida-for-us",
+      "name_ar": "La Dida For Us",
+      "name_en": "La Dida For Us",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/la-dida-for-us.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1750,
+              "first_seen": "2026-12-05"
+            }
+          ],
+          "image": "images/la-dida-for-us--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/la-dida-for-us"
+        }
+      ],
+      "_hero_source": "emaratiscents"
     }
   ]
 }
