@@ -3883,6 +3883,14 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 50,
+              "price": 5800,
+              "first_seen": "2026-12-05",
+              "prev_price": 6700,
+              "sold_since": "2026-12-05"
+            },
+            {
+              "kind": "full",
               "ml": 75,
               "price": 6700,
               "first_seen": "2026-12-03",
@@ -75287,7 +75295,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1865,
+              "price": 2100,
               "first_seen": "2026-07-23"
             }
           ],
@@ -96692,6 +96700,13 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 60,
+              "price": 28000,
+              "first_seen": "2026-12-05",
+              "sold_since": "2026-12-05"
+            },
+            {
+              "kind": "full",
               "ml": 125,
               "price": 30400,
               "first_seen": "2026-10-19",
@@ -113993,7 +114008,8 @@
               "kind": "full",
               "ml": 100,
               "price": 9400,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-12-05"
             }
           ],
           "image": "images/myslf-le-parfum--mazaya.jpg",
@@ -130385,15 +130401,22 @@
               "kind": "full",
               "ml": 50,
               "price": 6150,
-              "first_seen": "2026-11-28",
-              "sold_since": "2026-11-28"
+              "first_seen": "2026-12-05",
+              "sold_since": "2026-12-05"
             },
             {
               "kind": "full",
               "ml": 100,
               "price": 9050,
               "first_seen": "2026-11-13",
-              "sold_since": "2026-12-02"
+              "sold_since": "2026-12-05"
+            },
+            {
+              "kind": "full",
+              "ml": 150,
+              "price": 10900,
+              "first_seen": "2026-12-05",
+              "sold_since": "2026-12-05"
             }
           ],
           "image": "images/pasha-de-cartier-parfum--mazaya.jpg",
@@ -148022,6 +148045,13 @@
               "ml": 100,
               "price": 8000,
               "first_seen": "2026-07-23"
+            },
+            {
+              "kind": "full",
+              "ml": 150,
+              "price": 9300,
+              "first_seen": "2026-12-05",
+              "sold_since": "2026-12-05"
             }
           ],
           "image": "images/scandal-intense-men--mazaya.jpg",
@@ -182526,7 +182556,8 @@
               "kind": "full",
               "ml": 60,
               "price": 7000,
-              "first_seen": "2026-08-23"
+              "first_seen": "2026-08-23",
+              "sold_since": "2026-12-05"
             },
             {
               "kind": "full",
@@ -182534,10 +182565,17 @@
               "price": 8700,
               "first_seen": "2026-12-05",
               "sold_since": "2026-12-05"
+            },
+            {
+              "kind": "full",
+              "ml": 150,
+              "price": 8700,
+              "first_seen": "2026-12-05",
+              "sold_since": "2026-12-05"
             }
           ],
           "image": "images/y-eau-de-parfum--mazaya.jpg",
-          "product_url": "https://mazaya.eg/en/yves-saint-laurent-y-edp123455-html12344"
+          "product_url": "https://mazaya.eg/en/y-edp-refill-150ml"
         },
         {
           "name": "faces",
