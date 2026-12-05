@@ -2617,7 +2617,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 190,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-05"
             },
             {
               "kind": "leftover",
@@ -26590,17 +26591,23 @@
             {
               "kind": "decant",
               "ml": 10,
-              "price": 135,
+              "price": 150,
               "first_seen": "2026-07-19",
-              "prev_price": 150
+              "sold_since": "2026-12-05"
             },
             {
               "kind": "decant",
               "ml": 30,
-              "price": 350,
+              "price": 425,
               "first_seen": "2026-07-19",
-              "prev_price": 425,
               "sold_since": "2026-07-19"
+            },
+            {
+              "kind": "leftover",
+              "ml": 80,
+              "price": 910,
+              "first_seen": "2026-12-05",
+              "sold_since": "2026-12-05"
             },
             {
               "kind": "full",
@@ -26620,11 +26627,12 @@
               "kind": "full",
               "ml": 200,
               "price": 2100,
-              "first_seen": "2026-08-05"
+              "first_seen": "2026-08-05",
+              "sold_since": "2026-12-05"
             }
           ],
           "image": "images/blue-laverne-bakhur--og-perfume.jpg",
-          "product_url": "https://og-perfume.com/products/blue-laverne-bakhur-200ml"
+          "product_url": "https://og-perfume.com/products/blue-laverne-bakhur"
         },
         {
           "name": "emaratiscents",
@@ -139629,7 +139637,8 @@
               "kind": "leftover",
               "ml": 50,
               "price": 875,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-05"
             },
             {
               "kind": "full",
@@ -161247,6 +161256,13 @@
               "price": 975,
               "first_seen": "2026-12-04",
               "sold_since": "2026-12-04"
+            },
+            {
+              "kind": "leftover",
+              "ml": 70,
+              "price": 1360,
+              "first_seen": "2026-12-05",
+              "sold_since": "2026-12-05"
             },
             {
               "kind": "full",
