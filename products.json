@@ -5617,6 +5617,12 @@
           "url": "https://eldesoki-fragrances.com/",
           "offers": [
             {
+              "kind": "leftover",
+              "ml": 50,
+              "price": 4950,
+              "first_seen": "2026-12-05"
+            },
+            {
               "kind": "full",
               "ml": 100,
               "price": 8250,
@@ -5624,7 +5630,7 @@
             }
           ],
           "image": "images/al-fareed--eldesoki-fragrances.jpg",
-          "product_url": "https://eldesoki-fragrances.com/product/al-fareed-100ml-arabian-oud-%d8%a7%d9%84%d9%81%d8%b1%d9%8a%d8%af-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%84%d9%84%d8%b9%d9%88%d8%af/"
+          "product_url": "https://eldesoki-fragrances.com/product/al-fareed-50ml-%d8%a7%d9%84%d9%81%d8%b1%d9%8a%d8%af-%d9%a5%d9%a0%d9%85%d9%84%d9%8a/"
         }
       ],
       "_hero_source": "dar.elarabia",
@@ -14014,8 +14020,7 @@
               "kind": "leftover",
               "ml": 50,
               "price": 925,
-              "first_seen": "2026-09-20",
-              "sold_since": "2026-11-17"
+              "first_seen": "2026-09-20"
             },
             {
               "kind": "full",
@@ -24002,22 +24007,13 @@
               "kind": "decant",
               "ml": 10,
               "price": 210,
-              "first_seen": "2026-08-31",
-              "sold_since": "2026-11-03"
+              "first_seen": "2026-08-31"
             },
             {
               "kind": "leftover",
               "ml": 30,
               "price": 725,
-              "first_seen": "2026-09-24",
-              "sold_since": "2026-10-13"
-            },
-            {
-              "kind": "leftover",
-              "ml": 50,
-              "price": 1100,
-              "first_seen": "2026-11-20",
-              "sold_since": "2026-11-20"
+              "first_seen": "2026-09-24"
             },
             {
               "kind": "full",
@@ -24027,7 +24023,7 @@
             }
           ],
           "image": "images/black-cavalier-vi--eldesoki-fragrances.jpg",
-          "product_url": "https://eldesoki-fragrances.com/product/black-cavalier-vi-50ml%d8%a8%d9%84%d8%a7%d9%83-%d9%83%d8%a7%d9%81%d8%a7%d9%84%d9%8a%d9%8a%d8%b1-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a/"
+          "product_url": "https://eldesoki-fragrances.com/product/black-cavalier-vi-30ml%d8%a8%d9%84%d8%a7%d9%83-%d9%83%d8%a7%d9%81%d8%a7%d9%84%d9%8a%d8%b1-%d9%a3%d9%a0%d9%85%d9%84%d9%8a/"
         },
         {
           "name": "emaratiscents",
@@ -36593,7 +36589,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1850,
-              "first_seen": "2026-11-28"
+              "first_seen": "2026-11-28",
+              "sold_since": "2026-12-05"
             }
           ],
           "image": "images/cocoa-morado--eldesoki-fragrances.jpg",
@@ -41148,7 +41145,7 @@
             {
               "kind": "full",
               "ml": 200,
-              "price": 1550,
+              "price": 1900,
               "first_seen": "2026-07-19"
             }
           ],
@@ -73460,6 +73457,20 @@
           ],
           "image": "images/hersh-rouge--og-perfume.jpg",
           "product_url": "https://og-perfume.com/products/hersh-rouge"
+        },
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "leftover",
+              "ml": 50,
+              "price": 1500,
+              "first_seen": "2026-12-05"
+            }
+          ],
+          "image": "images/hersh-rouge--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/hersh-rouge-50ml-%d9%87%d8%b1%d8%b4-%d8%b1%d9%88%da%86-%d9%a5%d9%a0%d9%85%d9%84%d9%8a/"
         }
       ],
       "_hero_source": "og-perfume",
@@ -82813,7 +82824,7 @@
             {
               "kind": "full",
               "ml": 200,
-              "price": 1650,
+              "price": 1750,
               "first_seen": "2026-07-18"
             }
           ],
@@ -88263,7 +88274,7 @@
             {
               "kind": "full",
               "ml": 200,
-              "price": 1450,
+              "price": 1600,
               "first_seen": "2026-07-18"
             }
           ],
@@ -119924,7 +119935,6 @@
               "ml": 150,
               "price": 1700,
               "first_seen": "2026-07-18",
-              "prev_price": 1750,
               "sold_since": "2026-12-05"
             }
           ],
@@ -139482,7 +139492,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1500,
+              "price": 1575,
               "first_seen": "2026-09-12"
             }
           ],
@@ -158804,6 +158814,20 @@
           ],
           "image": "images/stronger-with-you-absolutely--perfuzone.jpg",
           "product_url": "https://perfuzone-2.myshopify.com/products/emporio-armani-stronger-with-you-absolutely"
+        },
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "leftover",
+              "ml": 50,
+              "price": 3000,
+              "first_seen": "2026-12-05"
+            }
+          ],
+          "image": "images/stronger-with-you-absolutely--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/stronger-with-you-absolutely-50ml-%d8%b3%d8%aa%d8%b1%d9%88%d9%86%d8%ac%d8%b1-%d8%a7%d8%a8%d8%b3%d9%88%d9%84%d9%88%d8%aa-%d9%a5%d9%a0%d9%85%d9%84%d9%8a/"
         }
       ],
       "_hero_source": "sniffz",
@@ -159097,6 +159121,20 @@
           ],
           "image": "images/stronger-with-you-intensely--feel22.jpg",
           "product_url": "https://eg.feel22.com/products/emporio-armani-stronger-with-you-intensely-eau-de-parfum-for-men"
+        },
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "leftover",
+              "ml": 50,
+              "price": 3000,
+              "first_seen": "2026-12-05"
+            }
+          ],
+          "image": "images/stronger-with-you-intensely--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/stronger-with-you-intensely-50ml-%d8%b3%d8%aa%d8%b1%d9%88%d9%86%d8%ac%d8%b1-%d8%a7%d9%86%d8%aa%d9%86%d8%b3%d9%84%d9%8a-%d9%a5%d9%a0%d9%85%d9%84%d9%8a/"
         }
       ],
       "_hero_source": "sniffz",
@@ -176613,21 +176651,20 @@
               "kind": "decant",
               "ml": 10,
               "price": 260,
-              "first_seen": "2026-09-04",
-              "sold_since": "2026-11-15"
+              "first_seen": "2026-09-04"
             },
             {
               "kind": "leftover",
               "ml": 40,
-              "price": 1025,
-              "first_seen": "2026-11-20",
-              "sold_since": "2026-11-24"
+              "price": 1050,
+              "first_seen": "2026-11-20"
             },
             {
               "kind": "full",
               "ml": 100,
               "price": 2350,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-05"
             }
           ],
           "image": "images/vintage-tobacco--eldesoki-fragrances.jpg",
@@ -194209,7 +194246,7 @@
             {
               "kind": "full",
               "ml": 200,
-              "price": 1500,
+              "price": 1700,
               "first_seen": "2026-09-19"
             }
           ],
@@ -203830,7 +203867,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1500,
-              "first_seen": "2026-09-07"
+              "first_seen": "2026-09-07",
+              "sold_since": "2026-12-05"
             }
           ],
           "image": "images/hawas-gold-digger--eldesoki-fragrances.jpg",
@@ -224899,7 +224937,7 @@
             {
               "kind": "full",
               "ml": 200,
-              "price": 1550,
+              "price": 1900,
               "first_seen": "2026-11-11"
             }
           ],
@@ -224926,7 +224964,7 @@
             {
               "kind": "full",
               "ml": 200,
-              "price": 1550,
+              "price": 1750,
               "first_seen": "2026-11-11"
             }
           ],
@@ -233602,6 +233640,12 @@
           "url": "https://eldesoki-fragrances.com/",
           "offers": [
             {
+              "kind": "leftover",
+              "ml": 50,
+              "price": 1075,
+              "first_seen": "2026-12-05"
+            },
+            {
               "kind": "full",
               "ml": 100,
               "price": 1825,
@@ -233609,7 +233653,7 @@
             }
           ],
           "image": "images/emerald-cavalier-almas--eldesoki-fragrances.jpg",
-          "product_url": "https://eldesoki-fragrances.com/product/emerald-cavalier-100ml-almas-%d8%a7%d9%8a%d9%85%d9%8a%d8%b1%d8%a7%d9%84%d8%af-%d9%83%d8%a7%d9%81%d8%a7%d9%84%d9%8a%d9%8a%d8%b1-%d9%84%d9%8a%d9%85%d8%aa%d8%af-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a/"
+          "product_url": "https://eldesoki-fragrances.com/product/emerald-cavalier-50ml-%d8%a7%d9%8a%d9%85%d9%8a%d8%b1%d8%a7%d9%84%d8%af-%d9%83%d8%a7%d9%81%d8%a7%d9%84%d9%8a%d9%8a%d8%b1-%d9%a5%d9%a0%d9%85%d9%84%d9%8a/"
         }
       ],
       "_hero_source": "eldesoki-fragrances"
@@ -233976,6 +234020,168 @@
         }
       ],
       "_hero_source": "emaratiscents"
+    },
+    {
+      "id": "hersh-96-limited-6-2000",
+      "name_ar": "هرش ٩٦ اصدار محدود ١٠٠ملي",
+      "name_en": "Hersh 96 limited 6/2000 &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/hersh-96-limited-6-2000.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2950,
+              "first_seen": "2026-12-05"
+            }
+          ],
+          "image": "images/hersh-96-limited-6-2000--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/hersh-96-100ml-limited-6-2000-%d9%87%d8%b1%d8%b4-%d9%a9%d9%a6-%d8%a7%d8%b5%d8%af%d8%a7%d8%b1-%d9%85%d8%ad%d8%af%d9%88%d8%af-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "al-fareed-tester",
+      "name_ar": "الفريد تستر ١٠ملي",
+      "name_en": "Al Fareed tester &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/al-fareed-tester.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 875,
+              "first_seen": "2026-12-05"
+            }
+          ],
+          "image": "images/al-fareed-tester--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/al-fareed-tester-10ml-%d8%a7%d9%84%d9%81%d8%b1%d9%8a%d8%af-%d8%aa%d8%b3%d8%aa%d8%b1-%d9%a1%d9%a0%d9%85%d9%84%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "stronger-with-you-absolutely-tester",
+      "name_ar": "سترونجر ابسولوت تستر ١٠ملي",
+      "name_en": "Stronger With You Absolutely tester &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/stronger-with-you-absolutely-tester.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 575,
+              "first_seen": "2026-12-05"
+            }
+          ],
+          "image": "images/stronger-with-you-absolutely-tester--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/stronger-with-you-absolutely-tester-10ml-%d8%b3%d8%aa%d8%b1%d9%88%d9%86%d8%ac%d8%b1-%d8%a7%d8%a8%d8%b3%d9%88%d9%84%d9%88%d8%aa-%d8%aa%d8%b3%d8%aa%d8%b1-%d9%a1%d9%a0%d9%85%d9%84%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "stronger-with-you-intensely-tester",
+      "name_ar": "سترونجر انتنسلي تستر ١٠ملي",
+      "name_en": "Stronger With You Intensely tester &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/stronger-with-you-intensely-tester.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 575,
+              "first_seen": "2026-12-05"
+            }
+          ],
+          "image": "images/stronger-with-you-intensely-tester--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/stronger-with-you-intensely-tester-10ml-%d8%b3%d8%aa%d8%b1%d9%88%d9%86%d8%ac%d8%b1-%d8%a7%d9%86%d8%aa%d9%86%d8%b3%d9%84%d9%8a-%d8%aa%d8%b3%d8%aa%d8%b1-%d9%a1%d9%a0%d9%85%d9%84%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "hersh-rouge-tester",
+      "name_ar": "هرش روچ تستر ١٠ملي",
+      "name_en": "Hersh Rouge tester &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/hersh-rouge-tester.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 300,
+              "first_seen": "2026-12-05"
+            }
+          ],
+          "image": "images/hersh-rouge-tester--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/hersh-rouge-tester-10ml-%d9%87%d8%b1%d8%b4-%d8%b1%d9%88%da%86-%d8%aa%d8%b3%d8%aa%d8%b1-%d9%a1%d9%a0%d9%85%d9%84%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "emerald-cavalier-tester",
+      "name_ar": "ايميرالد كافاليير تستر ١٠ملي",
+      "name_en": "Emerald Cavalier tester &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/emerald-cavalier-tester.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 210,
+              "first_seen": "2026-12-05"
+            }
+          ],
+          "image": "images/emerald-cavalier-tester--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/emerald-cavalier-tester-10ml-%d8%a7%d9%8a%d9%85%d9%8a%d8%b1%d8%a7%d9%84%d8%af-%d9%83%d8%a7%d9%81%d8%a7%d9%84%d9%8a%d9%8a%d8%b1-%d8%aa%d8%b3%d8%aa%d8%b1-%d9%a1%d9%a0%d9%85%d9%84%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
     }
   ]
 }
