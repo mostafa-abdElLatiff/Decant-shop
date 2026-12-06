@@ -884,6 +884,13 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 100,
+              "price": 5300,
+              "first_seen": "2026-12-06",
+              "sold_since": "2026-12-06"
+            },
+            {
+              "kind": "full",
               "ml": 200,
               "price": 6000,
               "first_seen": "2026-12-06",
@@ -42398,18 +42405,21 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 6450,
-              "first_seen": "2026-07-23"
+              "price": 5350,
+              "first_seen": "2026-07-23",
+              "prev_price": 6450,
+              "sold_since": "2026-12-06"
             },
             {
               "kind": "full",
               "ml": 200,
               "price": 8100,
-              "first_seen": "2026-11-12"
+              "first_seen": "2026-11-12",
+              "sold_since": "2026-12-06"
             }
           ],
           "image": "images/defy-parfum--mazaya.jpg",
-          "product_url": "https://mazaya.eg/en/defy-parfum"
+          "product_url": "https://mazaya.eg/en/calvin-klein-ck-defy123455-html11"
         },
         {
           "name": "feel22",
@@ -78680,6 +78690,13 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 100,
+              "price": 5350,
+              "first_seen": "2026-12-06",
+              "sold_since": "2026-12-06"
+            },
+            {
+              "kind": "full",
               "ml": 120,
               "price": 4230,
               "first_seen": "2026-12-03",
@@ -84276,6 +84293,13 @@
           "name": "mazaya",
           "url": "https://mazaya.eg/",
           "offers": [
+            {
+              "kind": "full",
+              "ml": 75,
+              "price": 4200,
+              "first_seen": "2026-12-06",
+              "sold_since": "2026-12-06"
+            },
             {
               "kind": "full",
               "ml": 125,
@@ -117182,7 +117206,8 @@
               "kind": "full",
               "ml": 100,
               "price": 8250,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-12-06"
             }
           ],
           "image": "images/nightology-vivid-velvet-edp--mazaya.jpg",
@@ -121237,7 +121262,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1090,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-12-06"
             }
           ],
           "image": "images/ode--mazaya.jpg",
@@ -123500,8 +123526,9 @@
             {
               "kind": "full",
               "ml": 200,
-              "price": 4750,
+              "price": 4700,
               "first_seen": "2026-07-23",
+              "prev_price": 4750,
               "sold_since": "2026-07-23"
             }
           ],
@@ -133331,7 +133358,8 @@
               "kind": "full",
               "ml": 100,
               "price": 4350,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-12-06"
             }
           ],
           "image": "images/play-it-cool-eau-de-toilette--mazaya.jpg",
@@ -138103,8 +138131,7 @@
               "kind": "full",
               "ml": 90,
               "price": 837,
-              "first_seen": "2026-09-02",
-              "sold_since": "2026-10-31"
+              "first_seen": "2026-09-02"
             }
           ],
           "image": "images/qaed-al-fursan-untamed--mazaya.jpg",
@@ -159081,6 +159108,13 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 30,
+              "price": 3700,
+              "first_seen": "2026-12-06",
+              "sold_since": "2026-12-06"
+            },
+            {
+              "kind": "full",
               "ml": 50,
               "price": 5600,
               "first_seen": "2026-12-03",
@@ -165744,11 +165778,25 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 50,
+              "price": 4900,
+              "first_seen": "2026-12-06",
+              "sold_since": "2026-12-06"
+            },
+            {
+              "kind": "full",
               "ml": 100,
               "price": 6100,
               "first_seen": "2026-07-23",
               "prev_price": 7500,
               "sold_since": "2026-12-02"
+            },
+            {
+              "kind": "full",
+              "ml": 200,
+              "price": 9900,
+              "first_seen": "2026-12-06",
+              "sold_since": "2026-12-06"
             }
           ],
           "image": "images/the-scent-eau-de-toilette--mazaya.jpg",
@@ -182494,7 +182542,8 @@
               "kind": "full",
               "ml": 60,
               "price": 7000,
-              "first_seen": "2026-08-23"
+              "first_seen": "2026-08-23",
+              "sold_since": "2026-12-06"
             },
             {
               "kind": "full",
@@ -182512,7 +182561,7 @@
             }
           ],
           "image": "images/y-eau-de-parfum--mazaya.jpg",
-          "product_url": "https://mazaya.eg/en/yves-saint-laurent-y-edp123455-html12344"
+          "product_url": "https://mazaya.eg/en/y-edp-refill-150ml"
         },
         {
           "name": "faces",
@@ -214665,7 +214714,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1240,
-              "first_seen": "2026-09-24"
+              "first_seen": "2026-09-24",
+              "sold_since": "2026-12-06"
             }
           ],
           "image": "images/ombre-turquoise-1603-eau-de-parfum--mazaya.jpg",
@@ -214692,7 +214742,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1240,
-              "first_seen": "2026-09-24"
+              "first_seen": "2026-09-24",
+              "sold_since": "2026-12-06"
             }
           ],
           "image": "images/ombre-smoky-quartz-1603-eau-de-parfum--mazaya.jpg",
@@ -223870,8 +223921,7 @@
               "kind": "full",
               "ml": 100,
               "price": 10700,
-              "first_seen": "2026-11-04",
-              "sold_since": "2026-11-22"
+              "first_seen": "2026-11-04"
             }
           ],
           "image": "images/gaultier-divine-re25-edp--mazaya.jpg",
