@@ -13937,19 +13937,22 @@
               "kind": "decant",
               "ml": 5,
               "price": 100,
-              "first_seen": "2026-09-23"
+              "first_seen": "2026-09-23",
+              "sold_since": "2026-12-06"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 175,
-              "first_seen": "2026-09-23"
+              "first_seen": "2026-09-23",
+              "sold_since": "2026-12-06"
             },
             {
               "kind": "decant",
               "ml": 30,
               "price": 475,
-              "first_seen": "2026-09-23"
+              "first_seen": "2026-09-23",
+              "sold_since": "2026-12-06"
             },
             {
               "kind": "full",
@@ -65085,7 +65088,8 @@
               "kind": "decant",
               "ml": 5,
               "price": 150,
-              "first_seen": "2026-12-02"
+              "first_seen": "2026-12-02",
+              "sold_since": "2026-12-06"
             },
             {
               "kind": "decant",
@@ -104988,8 +104992,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1850,
-              "first_seen": "2026-07-20"
+              "price": 1750,
+              "first_seen": "2026-07-20",
+              "prev_price": 1850
             }
           ],
           "image": "images/marmara--roseperfume.jpg",
@@ -136368,7 +136373,8 @@
               "kind": "full",
               "ml": 100,
               "price": 650,
-              "first_seen": "2026-01-01"
+              "first_seen": "2026-01-01",
+              "sold_since": "2026-12-06"
             }
           ],
           "image": "images/proud-of-you-intense-fragrance-world--roseperfume.jpg",
