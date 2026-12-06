@@ -9027,8 +9027,7 @@
               "kind": "full",
               "ml": 80,
               "price": 2600,
-              "first_seen": "2026-08-04",
-              "sold_since": "2026-10-15"
+              "first_seen": "2026-08-04"
             }
           ],
           "image": "images/amber-saffron--dar-elarabia.jpg",
@@ -66954,8 +66953,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2150,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-12-02"
+              "first_seen": "2026-07-19"
             }
           ],
           "image": "images/grow--dar-elarabia.jpg",
@@ -98090,8 +98088,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 3750,
-              "first_seen": "2026-07-19"
+              "price": 3450,
+              "first_seen": "2026-07-19",
+              "prev_price": 3750
             }
           ],
           "image": "images/leather-body-oud--dar-elarabia.jpg",
@@ -101063,8 +101062,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 3750,
-              "first_seen": "2026-07-19"
+              "price": 3450,
+              "first_seen": "2026-07-19",
+              "prev_price": 3750
             }
           ],
           "image": "images/lumiere-body-oud--dar-elarabia.jpg",
@@ -102490,8 +102490,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1950,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-11-16"
+              "first_seen": "2026-07-19"
             }
           ],
           "image": "images/magnetiq--dar-elarabia.jpg",
@@ -206587,7 +206586,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1500,
-              "first_seen": "2026-11-09"
+              "first_seen": "2026-11-09",
+              "sold_since": "2026-12-06"
             }
           ],
           "image": "images/cedrus-blanc--dar-elarabia.jpg",
