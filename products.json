@@ -14695,8 +14695,9 @@
             {
               "kind": "full",
               "ml": 200,
-              "price": 2150,
-              "first_seen": "2026-07-19"
+              "price": 1975,
+              "first_seen": "2026-07-19",
+              "prev_price": 2150
             }
           ],
           "image": "images/arrogate-addict--eldesoki-fragrances.jpg",
@@ -24009,14 +24010,16 @@
             {
               "kind": "leftover",
               "ml": 30,
-              "price": 725,
-              "first_seen": "2026-09-24"
+              "price": 700,
+              "first_seen": "2026-09-24",
+              "prev_price": 725
             },
             {
               "kind": "full",
               "ml": 100,
-              "price": 1800,
-              "first_seen": "2026-07-18"
+              "price": 1775,
+              "first_seen": "2026-07-18",
+              "prev_price": 1800
             }
           ],
           "image": "images/black-cavalier-vi--eldesoki-fragrances.jpg",
@@ -158589,8 +158592,7 @@
               "kind": "decant",
               "ml": 10,
               "price": 240,
-              "first_seen": "2026-07-24",
-              "sold_since": "2026-12-06"
+              "first_seen": "2026-07-24"
             },
             {
               "kind": "leftover",
@@ -158598,6 +158600,12 @@
               "price": 675,
               "first_seen": "2026-11-28",
               "sold_since": "2026-12-04"
+            },
+            {
+              "kind": "leftover",
+              "ml": 35,
+              "price": 750,
+              "first_seen": "2026-12-07"
             },
             {
               "kind": "full",
@@ -170191,6 +170199,12 @@
           "url": "https://eldesoki-fragrances.com/",
           "offers": [
             {
+              "kind": "leftover",
+              "ml": 50,
+              "price": 600,
+              "first_seen": "2026-12-07"
+            },
+            {
               "kind": "full",
               "ml": 100,
               "price": 1000,
@@ -170198,7 +170212,7 @@
             }
           ],
           "image": "images/tuwaiq-almas--eldesoki-fragrances.jpg",
-          "product_url": "https://eldesoki-fragrances.com/product/tuwaiq-100ml-almas-%d8%b7%d9%88%d9%8a%d9%82-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d8%a7%d8%b3/"
+          "product_url": "https://eldesoki-fragrances.com/product/tuwaiq-50ml-%d8%b7%d9%88%d9%8a%d9%82-%d9%a5%d9%a0%d9%85%d9%84%d9%8a/"
         },
         {
           "name": "emaratiscents",
@@ -225102,6 +225116,12 @@
           "url": "https://eldesoki-fragrances.com/",
           "offers": [
             {
+              "kind": "leftover",
+              "ml": 100,
+              "price": 1100,
+              "first_seen": "2026-12-07"
+            },
+            {
               "kind": "full",
               "ml": 200,
               "price": 1900,
@@ -225109,7 +225129,7 @@
             }
           ],
           "image": "images/frankel-black-out-assaf--eldesoki-fragrances.jpg",
-          "product_url": "https://eldesoki-fragrances.com/product/frankel-black-out-200ml-assaf-%d9%81%d8%b1%d8%a7%d9%86%d9%83%d9%84-%d8%a8%d9%84%d8%a7%d9%83-%d8%a7%d9%88%d8%aa-%d9%a2%d9%a0%d9%a0%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d8%b9%d8%b3%d8%a7%d9%81/"
+          "product_url": "https://eldesoki-fragrances.com/product/frankel-black-out-100ml-%d9%81%d8%b1%d8%a7%d9%86%d9%83%d9%84-%d8%a8%d9%84%d8%a7%d9%83-%d8%a7%d9%88%d8%aa-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a/"
         }
       ],
       "_hero_source": "eldesoki-fragrances"
@@ -233883,8 +233903,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1075,
-              "first_seen": "2026-12-05"
+              "price": 1025,
+              "first_seen": "2026-12-05",
+              "prev_price": 1075
             },
             {
               "kind": "full",
@@ -235179,6 +235200,114 @@
         }
       ],
       "_hero_source": "sniffz"
+    },
+    {
+      "id": "titan-dkhooni",
+      "name_ar": "تيتان ١٠٠ملي من دخوني",
+      "name_en": "Titan Dkhooni &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/titan-dkhooni.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1550,
+              "first_seen": "2026-12-07"
+            }
+          ],
+          "image": "images/titan-dkhooni--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/titan-100ml-dkhooni-%d8%aa%d9%8a%d8%aa%d8%a7%d9%86-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d8%af%d8%ae%d9%88%d9%86%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "crown-black-dkhooni",
+      "name_ar": "كراون بلاك ١٠٠ملي من دخوني",
+      "name_en": "Crown Black Dkhooni &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/crown-black-dkhooni.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1550,
+              "first_seen": "2026-12-07"
+            }
+          ],
+          "image": "images/crown-black-dkhooni--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/crown-black-100ml-dkhooni-%d9%83%d8%b1%d8%a7%d9%88%d9%86-%d8%a8%d9%84%d8%a7%d9%83-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d8%af%d8%ae%d9%88%d9%86%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "tuwaiq-tester",
+      "name_ar": "طويق تستر ١٠ملي",
+      "name_en": "Tuwaiq tester &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/tuwaiq-tester.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 125,
+              "first_seen": "2026-12-07"
+            }
+          ],
+          "image": "images/tuwaiq-tester--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/tuwaiq-tester-10ml-%d8%b7%d9%88%d9%8a%d9%82-%d8%aa%d8%b3%d8%aa%d8%b1-%d9%a1%d9%a0%d9%85%d9%84%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "frankel-black-out-tester",
+      "name_ar": "فرانكل بلاك اوت تستر ١٠ملي",
+      "name_en": "Frankel Black Out tester &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/frankel-black-out-tester.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 150,
+              "first_seen": "2026-12-07"
+            }
+          ],
+          "image": "images/frankel-black-out-tester--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/frankel-black-out-tester-10ml-%d9%81%d8%b1%d8%a7%d9%86%d9%83%d9%84-%d8%a8%d9%84%d8%a7%d9%83-%d8%a7%d9%88%d8%aa-%d8%aa%d8%b3%d8%aa%d8%b1-%d9%a1%d9%a0%d9%85%d9%84%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
     }
   ]
 }
