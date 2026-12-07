@@ -2300,7 +2300,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 200,
-              "first_seen": "2026-07-20"
+              "first_seen": "2026-07-20",
+              "sold_since": "2026-12-07"
             },
             {
               "kind": "decant",
@@ -27476,6 +27477,13 @@
               "price": 125,
               "first_seen": "2026-12-01",
               "sold_since": "2026-12-01"
+            },
+            {
+              "kind": "full",
+              "ml": 20,
+              "price": 175,
+              "first_seen": "2026-12-07",
+              "sold_since": "2026-12-07"
             },
             {
               "kind": "decant",
@@ -232042,7 +232050,8 @@
               "kind": "full",
               "ml": 100,
               "price": 2500,
-              "first_seen": "2026-12-02"
+              "first_seen": "2026-12-02",
+              "sold_since": "2026-12-07"
             }
           ],
           "image": "images/iven-red-sugar-100ml-eau-de-parfum--roseperfume.jpg",
