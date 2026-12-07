@@ -3179,8 +3179,7 @@
               "kind": "full",
               "ml": 100,
               "price": 32995,
-              "first_seen": "2026-07-23",
-              "sold_since": "2026-11-07"
+              "first_seen": "2026-07-23"
             }
           ],
           "image": "images/absolu-aventus--mazaya.jpg",
@@ -3358,6 +3357,13 @@
           "name": "mazaya",
           "url": "https://mazaya.eg/",
           "offers": [
+            {
+              "kind": "full",
+              "ml": 50,
+              "price": 13300,
+              "first_seen": "2026-12-07",
+              "sold_since": "2026-12-07"
+            },
             {
               "kind": "full",
               "ml": 100,
@@ -4552,7 +4558,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2053,
+              "price": 2415,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -6250,7 +6256,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1540,
+              "price": 1925,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -9506,7 +9512,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 866,
+              "price": 1155,
               "first_seen": "2026-09-02",
               "sold_since": "2026-09-02"
             }
@@ -9730,7 +9736,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 904,
+              "price": 1205,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -10142,8 +10148,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 3450,
-              "first_seen": "2026-07-23"
+              "price": 2932,
+              "first_seen": "2026-07-23",
+              "prev_price": 3450
             }
           ],
           "image": "images/amore-capri-edt--mazaya.jpg",
@@ -10169,8 +10176,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 3450,
-              "first_seen": "2026-07-23"
+              "price": 2932,
+              "first_seen": "2026-07-23",
+              "prev_price": 3450
             }
           ],
           "image": "images/amore-roma-edt--mazaya.jpg",
@@ -10404,7 +10412,7 @@
             {
               "kind": "full",
               "ml": 60,
-              "price": 866,
+              "price": 1155,
               "first_seen": "2026-07-23"
             }
           ],
@@ -10692,7 +10700,7 @@
             {
               "kind": "full",
               "ml": 60,
-              "price": 866,
+              "price": 1155,
               "first_seen": "2026-07-23"
             }
           ],
@@ -11118,9 +11126,8 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1356,
-              "first_seen": "2026-09-02",
-              "sold_since": "2026-09-21"
+              "price": 1595,
+              "first_seen": "2026-09-02"
             }
           ],
           "image": "images/angham--mazaya.jpg",
@@ -16121,7 +16128,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2142,
+              "price": 3295,
               "first_seen": "2026-09-24"
             }
           ],
@@ -16394,7 +16401,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1069,
+              "price": 1645,
               "first_seen": "2026-07-23"
             }
           ],
@@ -16675,7 +16682,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1069,
+              "price": 1645,
               "first_seen": "2026-07-23",
               "sold_since": "2026-11-28"
             }
@@ -16982,7 +16989,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1234,
+              "price": 1645,
               "first_seen": "2026-07-23"
             }
           ],
@@ -17142,7 +17149,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1069,
+              "price": 1645,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -20815,7 +20822,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1251,
+              "price": 1925,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -20949,7 +20956,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1251,
+              "price": 1925,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -21043,7 +21050,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1348,
+              "price": 1925,
               "first_seen": "2026-07-23"
             }
           ],
@@ -21262,7 +21269,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1251,
+              "price": 1925,
               "first_seen": "2026-07-23"
             }
           ],
@@ -28869,6 +28876,13 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 50,
+              "price": 6100,
+              "first_seen": "2026-12-07",
+              "sold_since": "2026-12-07"
+            },
+            {
+              "kind": "full",
               "ml": 100,
               "price": 8200,
               "first_seen": "2026-12-05",
@@ -34159,14 +34173,16 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 6350,
-              "first_seen": "2026-07-23"
+              "price": 5398,
+              "first_seen": "2026-07-23",
+              "prev_price": 6350
             },
             {
               "kind": "full",
               "ml": 200,
-              "price": 7650,
-              "first_seen": "2026-07-26"
+              "price": 6502,
+              "first_seen": "2026-07-26",
+              "prev_price": 7650
             }
           ],
           "image": "images/ck-defy-edp--mazaya.jpg",
@@ -38584,8 +38600,9 @@
             {
               "kind": "full",
               "ml": 125,
-              "price": 6100,
-              "first_seen": "2026-07-23"
+              "price": 5185,
+              "first_seen": "2026-07-23",
+              "prev_price": 6100
             }
           ],
           "image": "images/cool-water-reborn-man-edt--mazaya.jpg",
@@ -42405,14 +42422,15 @@
               "ml": 100,
               "price": 5350,
               "first_seen": "2026-07-23",
-              "prev_price": 6450,
+              "prev_price": 5482,
               "sold_since": "2026-12-07"
             },
             {
               "kind": "full",
               "ml": 200,
-              "price": 8100,
+              "price": 6885,
               "first_seen": "2026-11-12",
+              "prev_price": 8100,
               "sold_since": "2026-12-07"
             }
           ],
@@ -49299,7 +49317,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1270,
+              "price": 1815,
               "first_seen": "2026-09-02"
             }
           ],
@@ -49957,7 +49975,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 712,
+              "price": 1095,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -55092,7 +55110,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1932,
+              "price": 2415,
               "first_seen": "2026-09-24"
             }
           ],
@@ -55402,8 +55420,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 3950,
-              "first_seen": "2026-07-23"
+              "price": 3358,
+              "first_seen": "2026-07-23",
+              "prev_price": 3950
             }
           ],
           "image": "images/euphoria-eau-de-toilette--mazaya.jpg",
@@ -57458,7 +57477,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1078,
+              "price": 1540,
               "first_seen": "2026-07-23"
             }
           ],
@@ -57649,7 +57668,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1078,
+              "price": 1540,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -67373,8 +67392,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 3450,
-              "first_seen": "2026-07-23"
+              "price": 2932,
+              "first_seen": "2026-07-23",
+              "prev_price": 3450
             }
           ],
           "image": "images/guess-amore-portofino-edt--mazaya.jpg",
@@ -74080,7 +74100,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2057,
+              "price": 2420,
               "first_seen": "2026-07-23",
               "sold_since": "2026-11-28"
             }
@@ -86813,7 +86833,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1502,
+              "price": 2145,
               "first_seen": "2026-07-23"
             }
           ],
@@ -87006,7 +87026,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1502,
+              "price": 2145,
               "first_seen": "2026-07-23"
             }
           ],
@@ -87251,7 +87271,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1502,
+              "price": 2145,
               "first_seen": "2026-07-23"
             }
           ],
@@ -87507,8 +87527,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2145,
-              "first_seen": "2026-10-11",
-              "sold_since": "2026-11-26"
+              "first_seen": "2026-10-11"
             }
           ],
           "image": "images/khamrah-waha--mazaya.jpg",
@@ -95292,7 +95311,7 @@
             {
               "kind": "full",
               "ml": 90,
-              "price": 2142,
+              "price": 3295,
               "first_seen": "2026-07-23"
             }
           ],
@@ -95319,7 +95338,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1417,
+              "price": 2180,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -95375,7 +95394,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2142,
+              "price": 3295,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -95598,7 +95617,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1536,
+              "price": 2195,
               "first_seen": "2026-07-23",
               "sold_since": "2026-11-21"
             }
@@ -95626,7 +95645,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1580,
+              "price": 1975,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -95682,7 +95701,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1526,
+              "price": 2180,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -101575,6 +101594,13 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 50,
+              "price": 14200,
+              "first_seen": "2026-12-07",
+              "sold_since": "2026-12-07"
+            },
+            {
+              "kind": "full",
               "ml": 100,
               "price": 27900,
               "first_seen": "2026-07-23",
@@ -102038,7 +102064,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1502,
+              "price": 2145,
               "first_seen": "2026-07-23",
               "sold_since": "2026-11-21"
             }
@@ -102347,7 +102373,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1502,
+              "price": 2145,
               "first_seen": "2026-07-23"
             }
           ],
@@ -103770,10 +103796,17 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 100,
+              "price": 10900,
+              "first_seen": "2026-12-07",
+              "sold_since": "2026-12-07"
+            },
+            {
+              "kind": "full",
               "ml": 150,
               "price": 13200,
-              "first_seen": "2026-11-27",
-              "sold_since": "2026-11-27"
+              "first_seen": "2026-12-07",
+              "sold_since": "2026-12-07"
             }
           ],
           "image": "images/man-in-black-eau-de-parfum--mazaya.jpg",
@@ -106303,7 +106336,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1196,
+              "price": 1595,
               "first_seen": "2026-09-02",
               "sold_since": "2026-09-02"
             }
@@ -112022,7 +112055,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1895,
+              "price": 2915,
               "first_seen": "2026-07-23",
               "sold_since": "2026-11-18"
             }
@@ -112159,7 +112192,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1895,
+              "price": 2915,
               "first_seen": "2026-07-23",
               "sold_since": "2026-11-30"
             }
@@ -112996,7 +113029,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 886,
+              "price": 1265,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -123559,8 +123592,9 @@
             {
               "kind": "full",
               "ml": 200,
-              "price": 4700,
+              "price": 3995,
               "first_seen": "2026-07-23",
+              "prev_price": 4700,
               "sold_since": "2026-07-23"
             }
           ],
@@ -127414,7 +127448,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 886,
+              "price": 1265,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -127474,7 +127508,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 886,
+              "price": 1265,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -127534,7 +127568,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 886,
+              "price": 1265,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -130438,7 +130472,7 @@
               "ml": 100,
               "price": 9050,
               "first_seen": "2026-11-13",
-              "sold_since": "2026-12-06"
+              "sold_since": "2026-12-07"
             },
             {
               "kind": "full",
@@ -138154,7 +138188,7 @@
             {
               "kind": "full",
               "ml": 90,
-              "price": 837,
+              "price": 985,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -138200,7 +138234,7 @@
             {
               "kind": "full",
               "ml": 90,
-              "price": 837,
+              "price": 985,
               "first_seen": "2026-09-02"
             }
           ],
@@ -140000,7 +140034,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 821,
+              "price": 1095,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -149380,7 +149414,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1895,
+              "price": 2915,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -157725,7 +157759,7 @@
             {
               "kind": "full",
               "ml": 60,
-              "price": 1152,
+              "price": 1645,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -157784,7 +157818,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1251,
+              "price": 1925,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -157885,7 +157919,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 876,
+              "price": 1095,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -157941,7 +157975,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 918,
+              "price": 1080,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -157969,7 +158003,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 788,
+              "price": 985,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -158024,7 +158058,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 821,
+              "price": 1095,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -158069,7 +158103,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1361,
+              "price": 1815,
               "first_seen": "2026-07-23"
             }
           ],
@@ -162934,7 +162968,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1656,
+              "price": 2365,
               "first_seen": "2026-07-23",
               "sold_since": "2026-11-19"
             }
@@ -163162,9 +163196,8 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1656,
-              "first_seen": "2026-07-23",
-              "sold_since": "2026-07-23"
+              "price": 2365,
+              "first_seen": "2026-07-23"
             }
           ],
           "image": "images/teriaq-intense--mazaya.jpg",
@@ -171388,8 +171421,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 4100,
-              "first_seen": "2026-07-23"
+              "price": 3485,
+              "first_seen": "2026-07-23",
+              "prev_price": 4100
             }
           ],
           "image": "images/uomo-eau-de-toilette-guess--mazaya.jpg",
@@ -174534,7 +174568,8 @@
               "kind": "full",
               "ml": 100,
               "price": 2250,
-              "first_seen": "2026-12-01"
+              "first_seen": "2026-12-01",
+              "sold_since": "2026-12-07"
             }
           ],
           "image": "images/vanilla-wood--mazaya.jpg",
@@ -174783,7 +174818,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 990,
+              "price": 1320,
               "first_seen": "2026-07-23",
               "sold_since": "2026-10-10"
             }
@@ -174829,7 +174864,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 990,
+              "price": 1320,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -176440,7 +176475,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1452,
+              "price": 1815,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             }
@@ -218870,14 +218905,13 @@
             {
               "kind": "full",
               "ml": 50,
-              "price": 6200,
+              "price": 6900,
               "first_seen": "2026-10-12",
-              "prev_price": 6900,
-              "sold_since": "2026-11-28"
+              "sold_since": "2026-12-07"
             }
           ],
           "image": "images/the-one-pour-homme-parfum--mazaya.jpg",
-          "product_url": "https://mazaya.eg/en/the-one-pour-homme-eau-de-parfum-50ml"
+          "product_url": "https://mazaya.eg/en/the-one-pour-homme-parfum-50ml"
         },
         {
           "name": "sniffz",
@@ -219253,8 +219287,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 5150,
-              "first_seen": "2026-10-13"
+              "price": 4378,
+              "first_seen": "2026-10-13",
+              "prev_price": 5150
             }
           ],
           "image": "images/eternity--mazaya.jpg",
@@ -219280,8 +219315,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 7050,
-              "first_seen": "2026-10-13"
+              "price": 5992,
+              "first_seen": "2026-10-13",
+              "prev_price": 7050
             }
           ],
           "image": "images/originals-type-3-edp--mazaya.jpg",
@@ -229529,7 +229565,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1800,
-              "first_seen": "2026-11-20"
+              "first_seen": "2026-11-20",
+              "sold_since": "2026-12-07"
             }
           ],
           "image": "images/tiramisu-caramel-eau-de-parfum--mazaya.jpg",
