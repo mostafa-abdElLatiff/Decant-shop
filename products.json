@@ -1685,7 +1685,7 @@
             {
               "kind": "decant",
               "ml": 10,
-              "price": 185,
+              "price": 190,
               "first_seen": "2026-08-04"
             },
             {
@@ -1889,14 +1889,14 @@
               "kind": "decant",
               "ml": 10,
               "price": 200,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-11-14"
+              "first_seen": "2026-07-18"
             },
             {
               "kind": "leftover",
               "ml": 50,
               "price": 950,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-08"
             },
             {
               "kind": "full",
@@ -2735,8 +2735,7 @@
               "kind": "decant",
               "ml": 10,
               "price": 200,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-11-24"
+              "first_seen": "2026-07-18"
             },
             {
               "kind": "full",
@@ -6566,13 +6565,6 @@
           "name": "eldesoki-fragrances",
           "url": "https://eldesoki-fragrances.com/",
           "offers": [
-            {
-              "kind": "decant",
-              "ml": 10,
-              "price": 175,
-              "first_seen": "2026-09-05",
-              "sold_since": "2026-09-05"
-            },
             {
               "kind": "leftover",
               "ml": 50,
@@ -12297,6 +12289,13 @@
           "url": "https://eldesoki-fragrances.com/",
           "offers": [
             {
+              "kind": "decant",
+              "ml": 10,
+              "price": 200,
+              "first_seen": "2026-12-08",
+              "sold_since": "2026-12-08"
+            },
+            {
               "kind": "full",
               "ml": 100,
               "price": 1700,
@@ -12304,7 +12303,7 @@
             }
           ],
           "image": "images/arabian-tobacco--eldesoki-fragrances.jpg",
-          "product_url": "https://eldesoki-fragrances.com/product/arabian-tobacco-100ml%d8%a7%d8%b1%d8%a7%d8%a8%d9%8a%d8%a7%d9%86-%d8%aa%d9%88%d8%a8%d8%a7%d9%83%d9%88-%d9%85%d9%86-%d8%a7%d9%84%d9%82%d8%b1%d8%b4%d9%8a-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a/"
+          "product_url": "https://eldesoki-fragrances.com/product/arabian-tobacco-10ml%d8%a3%d8%b1%d9%8a%d8%a8%d9%8a%d8%a7%d9%86-%d8%aa%d9%88%d8%a8%d8%a7%d9%83%d9%88-%d9%85%d9%86-%d8%a7%d9%84%d9%82%d8%b1%d8%b4%d9%8a-%d9%a1%d9%a0%d9%85%d9%84%d9%8a/"
         },
         {
           "name": "emaratiscents",
@@ -16424,15 +16423,13 @@
               "kind": "decant",
               "ml": 10,
               "price": 140,
-              "first_seen": "2026-09-05",
-              "sold_since": "2026-09-05"
+              "first_seen": "2026-09-05"
             },
             {
               "kind": "leftover",
               "ml": 50,
               "price": 675,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-11-27"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/asad-black--eldesoki-fragrances.jpg",
@@ -24017,7 +24014,8 @@
               "kind": "leftover",
               "ml": 30,
               "price": 700,
-              "first_seen": "2026-09-24"
+              "first_seen": "2026-09-24",
+              "sold_since": "2026-12-08"
             },
             {
               "kind": "full",
@@ -39909,6 +39907,20 @@
           ],
           "image": "images/crown-black--emaratiscents.jpg",
           "product_url": "https://emaratiscents.com/products/crown-black"
+        },
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "leftover",
+              "ml": 50,
+              "price": 900,
+              "first_seen": "2026-12-08"
+            }
+          ],
+          "image": "images/crown-black--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/crown-black-50ml-%d9%83%d8%b1%d8%a7%d9%88%d9%86-%d8%a8%d9%84%d8%a7%d9%83-%d9%a5%d9%a0%d9%85%d9%84%d9%8a/"
         }
       ],
       "_hero_source": "roseperfume",
@@ -41171,6 +41183,12 @@
           "url": "https://eldesoki-fragrances.com/",
           "offers": [
             {
+              "kind": "leftover",
+              "ml": 100,
+              "price": 1075,
+              "first_seen": "2026-12-08"
+            },
+            {
               "kind": "full",
               "ml": 200,
               "price": 1900,
@@ -41178,7 +41196,7 @@
             }
           ],
           "image": "images/dangerous-arrogate--eldesoki-fragrances.jpg",
-          "product_url": "https://eldesoki-fragrances.com/product/dangerous-arrogate-200ml%d8%af%d8%a7%d8%ac%d9%8a%d8%b1%d9%88%d8%b3-%d8%a7%d8%b1%d9%88%d8%ac%d9%8a%d8%aa-%d9%85%d9%86-%d8%b9%d8%b3%d8%a7%d9%81-%d9%a2%d9%a0%d9%a0%d9%85%d9%84%d9%8a/"
+          "product_url": "https://eldesoki-fragrances.com/product/arrogate-dangerous-100ml-%d8%a7%d8%b1%d9%88%d8%ac%d9%8a%d8%aa-%d8%af%d9%8a%d9%86%da%86%d9%8a%d8%b1%d9%88%d8%b3-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a/"
         },
         {
           "name": "og-perfume",
@@ -73156,6 +73174,13 @@
           "url": "https://eldesoki-fragrances.com/",
           "offers": [
             {
+              "kind": "decant",
+              "ml": 10,
+              "price": 300,
+              "first_seen": "2026-12-08",
+              "sold_since": "2026-12-08"
+            },
+            {
               "kind": "full",
               "ml": 100,
               "price": 2850,
@@ -73163,7 +73188,7 @@
             }
           ],
           "image": "images/hersh-bukhori--eldesoki-fragrances.jpg",
-          "product_url": "https://eldesoki-fragrances.com/product/hersh-bukhori-100ml-ezz-oud%d9%87%d9%8a%d8%b1%d8%b4-%d8%a8%d8%ae%d9%88%d8%b1%d9%8a-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d8%a7%d9%84%d8%b9%d8%b2-%d9%84%d9%84%d8%b9%d9%88%d8%af/"
+          "product_url": "https://eldesoki-fragrances.com/product/%d9%87%d8%b1%d8%b4-%d8%a8%d8%ae%d9%88%d8%b1%d9%8a-%d9%85%d9%86-%d8%a7%d9%84%d8%b9%d8%b2-%d9%84%d9%84%d8%b9%d9%88%d8%af-%d9%a1%d9%a0%d9%85%d9%84%d9%8a/"
         }
       ],
       "_hero_source": "og-perfume",
@@ -86568,8 +86593,7 @@
               "kind": "decant",
               "ml": 10,
               "price": 175,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-11-26"
+              "first_seen": "2026-07-18"
             },
             {
               "kind": "leftover",
@@ -102808,16 +102832,14 @@
             {
               "kind": "decant",
               "ml": 10,
-              "price": 175,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-11-02"
+              "price": 185,
+              "first_seen": "2026-07-18"
             },
             {
               "kind": "leftover",
               "ml": 50,
               "price": 900,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-11-13"
+              "first_seen": "2026-07-18"
             },
             {
               "kind": "full",
@@ -122683,6 +122705,21 @@
           ],
           "image": "images/odyssey-mega--eslam-nasser.jpg",
           "product_url": "https://www.facebook.com/groups/720783370622840/posts/901231999244642"
+        },
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 165,
+              "first_seen": "2026-12-08",
+              "sold_since": "2026-12-08"
+            }
+          ],
+          "image": "images/odyssey-mega--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/odyssey-mega-10ml%d8%a7%d9%88%d8%af%d9%8a%d8%b3%d9%8a-%d9%85%d9%8a%d8%ac%d8%a7-%d9%a1%d9%a0%d9%85%d9%84%d9%8a/"
         }
       ],
       "_hero_source": "og-perfume",
@@ -149358,6 +149395,21 @@
           ],
           "image": "images/sehr--mazaya.jpg",
           "product_url": "https://mazaya.eg/en/spray-sehr-lattafa-100-ml"
+        },
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 225,
+              "first_seen": "2026-12-08",
+              "sold_since": "2026-12-08"
+            }
+          ],
+          "image": "images/sehr--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/sehr-lattafa-10ml%d8%b3%d8%ad%d8%b1-%d9%84%d8%b7%d8%a7%d9%81%d8%a9-%d9%a1%d9%a0%d9%85%d9%84%d9%8a/"
         }
       ],
       "_hero_source": "emaratiscents",
@@ -155154,8 +155206,7 @@
               "kind": "decant",
               "ml": 10,
               "price": 225,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-11-27"
+              "first_seen": "2026-07-18"
             },
             {
               "kind": "leftover",
@@ -159274,7 +159325,8 @@
               "kind": "leftover",
               "ml": 50,
               "price": 3000,
-              "first_seen": "2026-12-05"
+              "first_seen": "2026-12-05",
+              "sold_since": "2026-12-08"
             }
           ],
           "image": "images/stronger-with-you-intensely--eldesoki-fragrances.jpg",
@@ -161938,13 +161990,6 @@
           "url": "https://eldesoki-fragrances.com/",
           "offers": [
             {
-              "kind": "decant",
-              "ml": 10,
-              "price": 525,
-              "first_seen": "2026-09-05",
-              "sold_since": "2026-09-05"
-            },
-            {
               "kind": "full",
               "ml": 100,
               "price": 5950,
@@ -161953,7 +161998,7 @@
             }
           ],
           "image": "images/swy-intensely-100ml--eldesoki-fragrances.jpg",
-          "product_url": "https://eldesoki-fragrances.com/product/swy-intensely-10ml%d8%b3%d8%aa%d8%b1%d9%88%d9%86%d8%ac%d8%b1-%d8%a7%d9%86%d8%aa%d9%86%d8%b3%d9%84%d9%8a-%d9%a1%d9%a0-%d9%85%d9%84%d9%8a/"
+          "product_url": "https://eldesoki-fragrances.com/product/swy-intensely-100ml15ml-shower-jel/"
         }
       ],
       "_hero_source": "eldesoki-fragrances",
@@ -230488,8 +230533,9 @@
             {
               "kind": "decant",
               "ml": 10,
-              "price": 170,
-              "first_seen": "2026-11-25"
+              "price": 160,
+              "first_seen": "2026-11-25",
+              "prev_price": 170
             }
           ],
           "image": "images/attacks-blue-tester--eldesoki-fragrances.jpg",
@@ -234094,8 +234140,9 @@
             {
               "kind": "decant",
               "ml": 10,
-              "price": 170,
-              "first_seen": "2026-12-04"
+              "price": 165,
+              "first_seen": "2026-12-04",
+              "prev_price": 170
             }
           ],
           "image": "images/modhesh-noble-tester--eldesoki-fragrances.jpg",
@@ -235411,6 +235458,88 @@
         }
       ],
       "_hero_source": "emaratiscents"
+    },
+    {
+      "id": "arrogate-dangerous-tester",
+      "name_ar": "اروجيت دينچيروس تستر ١٠ملي",
+      "name_en": "Arrogate Dangerous tester &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/arrogate-dangerous-tester.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 140,
+              "first_seen": "2026-12-08"
+            }
+          ],
+          "image": "images/arrogate-dangerous-tester--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/arrogate-dangerous-tester-10ml-%d8%a7%d8%b1%d9%88%d8%ac%d9%8a%d8%aa-%d8%af%d9%8a%d9%86%da%86%d9%8a%d8%b1%d9%88%d8%b3-%d8%aa%d8%b3%d8%aa%d8%b1-%d9%a1%d9%a0%d9%85%d9%84%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "crown-black-tester",
+      "name_ar": "كراون بلاك تستر ١٠ملي",
+      "name_en": "Crown Black tester &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/crown-black-tester.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 180,
+              "first_seen": "2026-12-08"
+            }
+          ],
+          "image": "images/crown-black-tester--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/crown-black-tester-10ml-%d9%83%d8%b1%d8%a7%d9%88%d9%86-%d8%a8%d9%84%d8%a7%d9%83-%d8%aa%d8%b3%d8%aa%d8%b1-%d9%a1%d9%a0%d9%85%d9%84%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "la-dida",
+      "name_ar": "لاديدا من عربيات بريستيچ (١٠ملي)",
+      "name_en": "La dida",
+      "brand": "Arabiyat Prestige",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/la-dida.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 150,
+              "first_seen": "2026-12-08",
+              "sold_since": "2026-12-08"
+            }
+          ],
+          "image": "images/la-dida--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/la-dida-10ml%d9%84%d8%a7%d8%af%d9%8a%d8%af%d8%a7-%d9%85%d9%86-%d8%b9%d8%b1%d8%a8%d9%8a%d8%a7%d8%aa-%d8%a8%d8%b1%d9%8a%d8%b3%d8%aa%d9%8a%da%86-%d9%a1%d9%a0%d9%85%d9%84%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
     }
   ]
 }
