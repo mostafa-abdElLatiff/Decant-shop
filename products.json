@@ -30773,7 +30773,8 @@
               "kind": "full",
               "ml": 200,
               "price": 4850,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-08"
             }
           ],
           "image": "images/capri--emaratiscents.jpg",
@@ -65025,8 +65026,7 @@
               "kind": "full",
               "ml": 50,
               "price": 1550,
-              "first_seen": "2026-08-01",
-              "sold_since": "2026-08-11"
+              "first_seen": "2026-08-01"
             }
           ],
           "image": "images/glitch-mykonos--emaratiscents.jpg",
@@ -67076,8 +67076,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2100,
-              "first_seen": "2026-08-11",
-              "sold_since": "2026-12-07"
+              "first_seen": "2026-08-11"
             }
           ],
           "image": "images/grow--emaratiscents.jpg",
@@ -176851,8 +176850,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2500,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-04"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/vintage-tobacco--emaratiscents.jpg",
@@ -180463,7 +180461,8 @@
               "kind": "full",
               "ml": 150,
               "price": 2450,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-08"
             }
           ],
           "image": "images/wild-colt-bakhur--emaratiscents.jpg",
@@ -194451,7 +194450,7 @@
             {
               "kind": "full",
               "ml": 200,
-              "price": 1500,
+              "price": 1950,
               "first_seen": "2026-08-11"
             }
           ],
@@ -196302,8 +196301,7 @@
               "kind": "full",
               "ml": 105,
               "price": 3750,
-              "first_seen": "2026-08-14",
-              "sold_since": "2026-11-28"
+              "first_seen": "2026-08-14"
             }
           ],
           "image": "images/d-or-tresor-twilight-secrets-set--emaratiscents.jpg",
@@ -209680,8 +209678,7 @@
               "kind": "full",
               "ml": 100,
               "price": 3800,
-              "first_seen": "2026-09-13",
-              "sold_since": "2026-11-18"
+              "first_seen": "2026-09-13"
             }
           ],
           "image": "images/hersh-saytara--emaratiscents.jpg",
@@ -222734,7 +222731,8 @@
               "kind": "full",
               "ml": 60,
               "price": 4350,
-              "first_seen": "2026-10-30"
+              "first_seen": "2026-10-30",
+              "sold_since": "2026-12-08"
             }
           ],
           "image": "images/the-new-king-s-bundle--emaratiscents.jpg",
@@ -235426,6 +235424,60 @@
         }
       ],
       "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "on-the-rocks",
+      "name_ar": "On The Rocks",
+      "name_en": "On The Rocks",
+      "brand": "Mykonos",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/on-the-rocks.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 3000,
+              "first_seen": "2026-12-08"
+            }
+          ],
+          "image": "images/on-the-rocks--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/on-the-rocks"
+        }
+      ],
+      "_hero_source": "emaratiscents"
+    },
+    {
+      "id": "luminos",
+      "name_ar": "Luminos",
+      "name_en": "Luminos",
+      "brand": "Mykonos",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/luminos.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 50,
+              "price": 1550,
+              "first_seen": "2026-12-08"
+            }
+          ],
+          "image": "images/luminos--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/luminos"
+        }
+      ],
+      "_hero_source": "emaratiscents"
     }
   ]
 }
