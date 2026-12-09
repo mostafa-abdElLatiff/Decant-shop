@@ -11010,6 +11010,13 @@
             },
             {
               "kind": "leftover",
+              "ml": 30,
+              "price": 375,
+              "first_seen": "2026-12-09",
+              "sold_since": "2026-12-09"
+            },
+            {
+              "kind": "leftover",
               "ml": 40,
               "price": 480,
               "first_seen": "2026-09-03",
@@ -26618,7 +26625,7 @@
               "ml": 10,
               "price": 150,
               "first_seen": "2026-07-19",
-              "sold_since": "2026-12-08"
+              "sold_since": "2026-12-09"
             },
             {
               "kind": "decant",
@@ -26642,18 +26649,11 @@
               "sold_since": "2026-12-08"
             },
             {
-              "kind": "leftover",
-              "ml": 160,
-              "price": 1700,
-              "first_seen": "2026-12-02",
-              "sold_since": "2026-12-02"
-            },
-            {
               "kind": "full",
               "ml": 200,
               "price": 2100,
               "first_seen": "2026-08-05",
-              "sold_since": "2026-12-08"
+              "sold_since": "2026-12-09"
             }
           ],
           "image": "images/blue-laverne-bakhur--og-perfume.jpg",
@@ -47360,10 +47360,15 @@
             },
             {
               "kind": "leftover",
+              "ml": 30,
+              "price": 270,
+              "first_seen": "2026-12-09"
+            },
+            {
+              "kind": "leftover",
               "ml": 50,
               "price": 450,
-              "first_seen": "2026-09-03",
-              "sold_since": "2026-09-03"
+              "first_seen": "2026-09-03"
             },
             {
               "kind": "full",
@@ -54479,7 +54484,8 @@
               "kind": "decant",
               "ml": 30,
               "price": 450,
-              "first_seen": "2026-11-10"
+              "first_seen": "2026-11-10",
+              "sold_since": "2026-12-09"
             },
             {
               "kind": "leftover",
@@ -65179,7 +65185,8 @@
               "kind": "full",
               "ml": 100,
               "price": 2500,
-              "first_seen": "2026-12-03"
+              "first_seen": "2026-12-03",
+              "sold_since": "2026-12-09"
             }
           ],
           "image": "images/gnawa--og-perfume.jpg",
@@ -105592,27 +105599,6 @@
               "first_seen": "2026-07-19"
             },
             {
-              "kind": "decant",
-              "ml": 30,
-              "price": 525,
-              "first_seen": "2026-12-02",
-              "sold_since": "2026-12-02"
-            },
-            {
-              "kind": "leftover",
-              "ml": 40,
-              "price": 650,
-              "first_seen": "2026-12-02",
-              "sold_since": "2026-12-02"
-            },
-            {
-              "kind": "leftover",
-              "ml": 50,
-              "price": 800,
-              "first_seen": "2026-12-02",
-              "sold_since": "2026-12-02"
-            },
-            {
               "kind": "full",
               "ml": 60,
               "price": 2000,
@@ -105623,7 +105609,7 @@
               "ml": 100,
               "price": 1600,
               "first_seen": "2026-07-19",
-              "sold_since": "2026-12-08"
+              "sold_since": "2026-12-09"
             }
           ],
           "image": "images/marwa--og-perfume.jpg",
@@ -161537,13 +161523,6 @@
               "prev_price": 225
             },
             {
-              "kind": "decant",
-              "ml": 30,
-              "price": 625,
-              "first_seen": "2026-12-02",
-              "sold_since": "2026-12-02"
-            },
-            {
               "kind": "leftover",
               "ml": 50,
               "price": 975,
@@ -161569,7 +161548,7 @@
               "ml": 150,
               "price": 2900,
               "first_seen": "2026-07-31",
-              "sold_since": "2026-12-08"
+              "sold_since": "2026-12-09"
             }
           ],
           "image": "images/supremacy-not-only-intense--og-perfume.jpg",
@@ -224395,7 +224374,8 @@
               "kind": "decant",
               "ml": 30,
               "price": 570,
-              "first_seen": "2026-11-06"
+              "first_seen": "2026-11-06",
+              "sold_since": "2026-12-09"
             },
             {
               "kind": "leftover",
@@ -224408,8 +224388,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1750,
-              "first_seen": "2026-11-06",
-              "sold_since": "2026-11-06"
+              "first_seen": "2026-11-06"
             }
           ],
           "image": "images/cloud-9-gulf-orchid--og-perfume.jpg",
@@ -235439,7 +235418,8 @@
               "kind": "leftover",
               "ml": 40,
               "price": 660,
-              "first_seen": "2026-12-08"
+              "first_seen": "2026-12-08",
+              "sold_since": "2026-12-09"
             },
             {
               "kind": "full",
