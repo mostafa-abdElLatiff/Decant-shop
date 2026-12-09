@@ -49664,11 +49664,11 @@
               "ml": 75,
               "price": 20000,
               "first_seen": "2026-07-23",
-              "sold_since": "2026-12-08"
+              "sold_since": "2026-12-09"
             }
           ],
           "image": "images/edp-palais-bourbon--mazaya.jpg",
-          "product_url": "https://mazaya.eg/en/edp-palais-bourbon-75ml"
+          "product_url": "https://mazaya.eg/en/edp-palais-bourbon-30ml"
         }
       ],
       "_hero_source": "mazaya",
@@ -91813,7 +91813,8 @@
               "kind": "full",
               "ml": 50,
               "price": 8105,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-12-09"
             },
             {
               "kind": "full",
@@ -122402,8 +122403,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1915,
-              "first_seen": "2026-07-23",
-              "sold_since": "2026-12-02"
+              "first_seen": "2026-07-23"
             }
           ],
           "image": "images/odyssey-mandarin-sky--mazaya.jpg",
@@ -138377,7 +138377,8 @@
               "kind": "full",
               "ml": 90,
               "price": 837,
-              "first_seen": "2026-09-02"
+              "first_seen": "2026-09-02",
+              "sold_since": "2026-12-09"
             }
           ],
           "image": "images/qaed-al-fursan-untamed--mazaya.jpg",
@@ -207528,9 +207529,8 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 11200,
-              "first_seen": "2026-09-03",
-              "sold_since": "2026-10-18"
+              "price": 11850,
+              "first_seen": "2026-09-03"
             }
           ],
           "image": "images/my-devotion-edpi--mazaya.jpg",
@@ -212041,9 +212041,8 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 9200,
-              "first_seen": "2026-09-15",
-              "sold_since": "2026-09-15"
+              "price": 10100,
+              "first_seen": "2026-09-15"
             }
           ],
           "image": "images/k-parfum--mazaya.jpg",
@@ -219098,7 +219097,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 7800,
+              "price": 8050,
               "first_seen": "2026-10-12",
               "sold_since": "2026-10-12"
             },
@@ -236605,6 +236604,34 @@
         }
       ],
       "_hero_source": "emaratiscents"
+    },
+    {
+      "id": "spray-falsafat",
+      "name_ar": "Spray Falsafat",
+      "name_en": "Spray Falsafat",
+      "brand": "Lattafa",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/spray-falsafat.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "mazaya",
+          "url": "https://mazaya.eg/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2350,
+              "first_seen": "2026-12-09",
+              "sold_since": "2026-12-09"
+            }
+          ],
+          "image": "images/spray-falsafat--mazaya.jpg",
+          "product_url": "https://mazaya.eg/en/spray-falsafat-lattafa-100-ml"
+        }
+      ],
+      "_hero_source": "mazaya"
     }
   ]
 }
