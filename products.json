@@ -15551,7 +15551,7 @@
             {
               "kind": "leftover",
               "ml": 100,
-              "price": 1100,
+              "price": 1150,
               "first_seen": "2026-09-02"
             }
           ],
@@ -53947,7 +53947,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 4275,
+              "price": 4350,
               "first_seen": "2026-09-27"
             },
             {
@@ -61853,7 +61853,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1525,
+              "price": 1700,
               "first_seen": "2026-07-18"
             }
           ],
@@ -68041,7 +68041,7 @@
             {
               "kind": "full",
               "ml": 75,
-              "price": 1450,
+              "price": 1550,
               "first_seen": "2026-07-19"
             }
           ],
@@ -113002,7 +113002,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1500,
+              "price": 1600,
               "first_seen": "2026-11-01"
             }
           ],
@@ -138891,8 +138891,9 @@
             {
               "kind": "full",
               "ml": 75,
-              "price": 1600,
-              "first_seen": "2026-07-19"
+              "price": 1550,
+              "first_seen": "2026-07-19",
+              "prev_price": 1600
             }
           ],
           "image": "images/r2t-rose-tobacco--eldesoki-fragrances.jpg",
@@ -167904,7 +167905,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1850,
+              "price": 1975,
               "first_seen": "2026-07-19"
             }
           ],
@@ -170409,14 +170410,16 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 600,
-              "first_seen": "2026-12-07"
+              "price": 575,
+              "first_seen": "2026-12-07",
+              "prev_price": 600
             },
             {
               "kind": "full",
               "ml": 100,
-              "price": 1000,
-              "first_seen": "2026-07-18"
+              "price": 950,
+              "first_seen": "2026-07-18",
+              "prev_price": 1000
             }
           ],
           "image": "images/tuwaiq-almas--eldesoki-fragrances.jpg",
@@ -196213,7 +196216,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1600,
+              "price": 1700,
               "first_seen": "2026-09-19"
             }
           ],
@@ -218016,7 +218019,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 3250,
+              "price": 3600,
               "first_seen": "2026-10-04"
             }
           ],
@@ -220972,8 +220975,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1275,
-              "first_seen": "2026-11-11"
+              "price": 1225,
+              "first_seen": "2026-11-11",
+              "prev_price": 1275
             }
           ],
           "image": "images/ultra-extrait-50--eldesoki-fragrances.jpg",
@@ -230689,8 +230693,7 @@
               "kind": "decant",
               "ml": 10,
               "price": 160,
-              "first_seen": "2026-11-25",
-              "prev_price": 170
+              "first_seen": "2026-11-25"
             }
           ],
           "image": "images/attacks-blue-tester--eldesoki-fragrances.jpg",
@@ -234161,7 +234164,7 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1025,
+              "price": 1050,
               "first_seen": "2026-12-05"
             },
             {
@@ -234303,8 +234306,7 @@
               "kind": "decant",
               "ml": 10,
               "price": 165,
-              "first_seen": "2026-12-04",
-              "prev_price": 170
+              "first_seen": "2026-12-04"
             }
           ],
           "image": "images/modhesh-noble-tester--eldesoki-fragrances.jpg",
@@ -235537,8 +235539,9 @@
             {
               "kind": "decant",
               "ml": 10,
-              "price": 125,
-              "first_seen": "2026-12-07"
+              "price": 115,
+              "first_seen": "2026-12-07",
+              "prev_price": 125
             }
           ],
           "image": "images/tuwaiq-tester--eldesoki-fragrances.jpg",
