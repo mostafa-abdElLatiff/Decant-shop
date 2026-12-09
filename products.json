@@ -23902,8 +23902,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1900,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-09"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/black-cavalier-seductive--emaratiscents.jpg",
@@ -65047,8 +65046,7 @@
               "kind": "full",
               "ml": 50,
               "price": 1550,
-              "first_seen": "2026-08-01",
-              "sold_since": "2026-12-08"
+              "first_seen": "2026-08-01"
             }
           ],
           "image": "images/glitch-mykonos--emaratiscents.jpg",
@@ -71913,8 +71911,7 @@
               "kind": "full",
               "ml": 100,
               "price": 950,
-              "first_seen": "2026-10-06",
-              "sold_since": "2026-12-09"
+              "first_seen": "2026-10-06"
             }
           ],
           "image": "images/hayaati-gold-elixir--emaratiscents.jpg",
@@ -77822,8 +77819,7 @@
               "kind": "full",
               "ml": 50,
               "price": 1550,
-              "first_seen": "2026-08-01",
-              "sold_since": "2026-09-30"
+              "first_seen": "2026-08-01"
             }
           ],
           "image": "images/inception--emaratiscents.jpg",
@@ -111686,7 +111682,8 @@
               "kind": "full",
               "ml": 100,
               "price": 2250,
-              "first_seen": "2026-08-30"
+              "first_seen": "2026-08-30",
+              "sold_since": "2026-12-09"
             }
           ],
           "image": "images/muharib-le-falcone--emaratiscents.jpg",
@@ -112110,7 +112107,8 @@
               "kind": "full",
               "ml": 100,
               "price": 2150,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-09"
             }
           ],
           "image": "images/musamam-black-intense--emaratiscents.jpg",
@@ -156555,8 +156553,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2300,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-09"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/spanish-tobacco--emaratiscents.jpg",
@@ -185029,8 +185026,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2550,
-              "first_seen": "2026-08-01",
-              "sold_since": "2026-10-24"
+              "first_seen": "2026-08-01"
             }
           ],
           "image": "images/golden-amber--emaratiscents.jpg",
@@ -229988,8 +229984,7 @@
               "kind": "full",
               "ml": 12,
               "price": 1850,
-              "first_seen": "2026-11-23",
-              "sold_since": "2026-12-04"
+              "first_seen": "2026-11-23"
             }
           ],
           "image": "images/musk-07-concentrated-oil--emaratiscents.jpg",
@@ -230016,8 +230011,7 @@
               "kind": "full",
               "ml": 12,
               "price": 1700,
-              "first_seen": "2026-11-23",
-              "sold_since": "2026-12-09"
+              "first_seen": "2026-11-23"
             }
           ],
           "image": "images/secret-musk-concentrated-oil--emaratiscents.jpg",
@@ -230044,8 +230038,7 @@
               "kind": "full",
               "ml": 12,
               "price": 1850,
-              "first_seen": "2026-11-23",
-              "sold_since": "2026-12-07"
+              "first_seen": "2026-11-23"
             }
           ],
           "image": "images/rose-01-concentrated-oil--emaratiscents.jpg",
@@ -230072,8 +230065,7 @@
               "kind": "full",
               "ml": 12,
               "price": 1700,
-              "first_seen": "2026-11-23",
-              "sold_since": "2026-12-02"
+              "first_seen": "2026-11-23"
             }
           ],
           "image": "images/private-oud-concentrated-oil--emaratiscents.jpg",
@@ -230738,8 +230730,7 @@
               "kind": "full",
               "ml": 12,
               "price": 1700,
-              "first_seen": "2026-11-26",
-              "sold_since": "2026-12-05"
+              "first_seen": "2026-11-26"
             }
           ],
           "image": "images/secret-oud-concentrated-oil--emaratiscents.jpg",
@@ -235615,8 +235606,7 @@
               "kind": "full",
               "ml": 50,
               "price": 1550,
-              "first_seen": "2026-12-08",
-              "sold_since": "2026-12-08"
+              "first_seen": "2026-12-08"
             }
           ],
           "image": "images/luminos--emaratiscents.jpg",
@@ -236315,6 +236305,168 @@
         }
       ],
       "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "dark-lavender",
+      "name_ar": "Dark Lavender",
+      "name_en": "Dark Lavender",
+      "brand": "Ibraq",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/dark-lavender.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2550,
+              "first_seen": "2026-12-09"
+            }
+          ],
+          "image": "images/dark-lavender--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/dark-lavender"
+        }
+      ],
+      "_hero_source": "emaratiscents"
+    },
+    {
+      "id": "bonsoir-by-osma",
+      "name_ar": "Bonsoir By Osma",
+      "name_en": "Bonsoir By Osma",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/bonsoir-by-osma.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 150,
+              "price": 2650,
+              "first_seen": "2026-12-09"
+            }
+          ],
+          "image": "images/bonsoir-by-osma--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/bonsoir-by-osma-150-ml"
+        }
+      ],
+      "_hero_source": "emaratiscents"
+    },
+    {
+      "id": "bonjour-by-osma",
+      "name_ar": "Bonjour By Osma",
+      "name_en": "Bonjour By Osma",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/bonjour-by-osma.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 150,
+              "price": 2650,
+              "first_seen": "2026-12-09"
+            }
+          ],
+          "image": "images/bonjour-by-osma--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/bonjour-by-osma-150-ml"
+        }
+      ],
+      "_hero_source": "emaratiscents"
+    },
+    {
+      "id": "al-asalah",
+      "name_ar": "Al Asalah",
+      "name_en": "Al Asalah",
+      "brand": "Ibraq",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/al-asalah.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2750,
+              "first_seen": "2026-12-09"
+            }
+          ],
+          "image": "images/al-asalah--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/al-asalah"
+        }
+      ],
+      "_hero_source": "emaratiscents"
+    },
+    {
+      "id": "toq-ward-mahrooq",
+      "name_ar": "Toq Ward Mahrooq",
+      "name_en": "Toq Ward Mahrooq",
+      "brand": "Ibraq",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/toq-ward-mahrooq.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 50,
+              "price": 2550,
+              "first_seen": "2026-12-09"
+            }
+          ],
+          "image": "images/toq-ward-mahrooq--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/toq-ward-mahrooq"
+        }
+      ],
+      "_hero_source": "emaratiscents"
+    },
+    {
+      "id": "al-wafia-amber-oud",
+      "name_ar": "Al Wafia Amber Oud",
+      "name_en": "Al Wafia Amber Oud",
+      "brand": "Ibraq",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/al-wafia-amber-oud.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2550,
+              "first_seen": "2026-12-09"
+            }
+          ],
+          "image": "images/al-wafia-amber-oud--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/al-wafia-amber-oud"
+        }
+      ],
+      "_hero_source": "emaratiscents"
     }
   ]
 }
