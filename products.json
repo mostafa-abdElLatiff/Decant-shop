@@ -204768,8 +204768,8 @@
               "kind": "decant",
               "ml": 3,
               "price": 500,
-              "first_seen": "2026-12-03",
-              "sold_since": "2026-12-03"
+              "first_seen": "2026-12-10",
+              "sold_since": "2026-12-10"
             },
             {
               "kind": "decant",
@@ -236668,6 +236668,39 @@
         }
       ],
       "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "badee-al-oud-amethyst-fusion-eau-de-parfum",
+      "name_ar": "Badee Al Oud Amethyst Fusion Eau de Parfum",
+      "name_en": "Badee Al Oud Amethyst Fusion Eau de Parfum",
+      "brand": "Lattafa",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/badee-al-oud-amethyst-fusion-eau-de-parfum.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "perfuzone",
+          "url": "https://perfuzone-2.myshopify.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 150,
+              "first_seen": "2026-12-10"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 250,
+              "first_seen": "2026-12-10"
+            }
+          ],
+          "image": "images/badee-al-oud-amethyst-fusion-eau-de-parfum--perfuzone.jpg",
+          "product_url": "https://perfuzone-2.myshopify.com/products/lattafa-badee-al-oud-amethyst-fusion"
+        }
+      ],
+      "_hero_source": "perfuzone"
     }
   ]
 }
