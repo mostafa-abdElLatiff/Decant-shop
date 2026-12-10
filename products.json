@@ -34076,13 +34076,6 @@
               "ml": 30,
               "price": 725,
               "first_seen": "2026-09-24"
-            },
-            {
-              "kind": "leftover",
-              "ml": 70,
-              "price": 1200,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-03"
             }
           ],
           "image": "images/citrus-amber-ibraq--eldesoki-fragrances.jpg",
@@ -100066,9 +100059,8 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1825,
-              "first_seen": "2026-07-18",
-              "prev_price": 1850
+              "price": 1850,
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/liquid-brun--eldesoki-fragrances.jpg",
@@ -100270,9 +100262,8 @@
             {
               "kind": "full",
               "ml": 150,
-              "price": 2275,
-              "first_seen": "2026-07-18",
-              "prev_price": 2300
+              "price": 2300,
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/liquid-brun-limited-edition--eldesoki-fragrances.jpg",
@@ -161394,8 +161385,7 @@
               "kind": "leftover",
               "ml": 50,
               "price": 950,
-              "first_seen": "2026-07-18",
-              "prev_price": 975
+              "first_seen": "2026-07-18"
             },
             {
               "kind": "full",
@@ -170507,13 +170497,13 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 575,
+              "price": 600,
               "first_seen": "2026-12-07"
             },
             {
               "kind": "full",
               "ml": 100,
-              "price": 950,
+              "price": 1000,
               "first_seen": "2026-07-18"
             }
           ],
@@ -222037,9 +222027,8 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1725,
-              "first_seen": "2026-10-25",
-              "sold_since": "2026-12-06"
+              "price": 1750,
+              "first_seen": "2026-10-25"
             }
           ],
           "image": "images/encre-noir-a-l-extreme-lalique--eldesoki-fragrances.jpg",
@@ -234334,8 +234323,7 @@
               "kind": "decant",
               "ml": 10,
               "price": 200,
-              "first_seen": "2026-12-04",
-              "prev_price": 210
+              "first_seen": "2026-12-04"
             }
           ],
           "image": "images/liquid-brun-limited-edition-tester--eldesoki-fragrances.jpg",
@@ -234389,8 +234377,7 @@
               "kind": "decant",
               "ml": 10,
               "price": 200,
-              "first_seen": "2026-12-04",
-              "prev_price": 210
+              "first_seen": "2026-12-04"
             }
           ],
           "image": "images/liquid-brun-tester--eldesoki-fragrances.jpg",
@@ -235677,7 +235664,7 @@
             {
               "kind": "decant",
               "ml": 10,
-              "price": 115,
+              "price": 125,
               "first_seen": "2026-12-07"
             }
           ],
@@ -236648,6 +236635,33 @@
         }
       ],
       "_hero_source": "mazaya"
+    },
+    {
+      "id": "clinique-happy-edt",
+      "name_ar": "كلينك هابي للرجال ١٠٠ملي",
+      "name_en": "Clinique Happy Edt &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/clinique-happy-edt.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2600,
+              "first_seen": "2026-12-10"
+            }
+          ],
+          "image": "images/clinique-happy-edt--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/clinique-happy-100ml-edt-%d9%83%d9%84%d9%8a%d9%86%d9%83-%d9%87%d8%a7%d8%a8%d9%8a-%d9%84%d9%84%d8%b1%d8%ac%d8%a7%d9%84-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
     }
   ]
 }
