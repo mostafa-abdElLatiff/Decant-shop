@@ -352,8 +352,7 @@
               "kind": "decant",
               "ml": 5,
               "price": 200,
-              "first_seen": "2026-09-05",
-              "prev_price": 240
+              "first_seen": "2026-09-05"
             }
           ],
           "image": "images/1000-miglia--mo-shawky.jpg",
@@ -48569,13 +48568,15 @@
               "kind": "decant",
               "ml": 5,
               "price": 215,
-              "first_seen": "2026-07-17"
+              "first_seen": "2026-07-17",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 350,
-              "first_seen": "2026-12-10"
+              "first_seen": "2026-12-10",
+              "sold_since": "2026-12-11"
             }
           ],
           "image": "images/eau-de-vintage--mo-shawky.jpg",
@@ -85947,7 +85948,7 @@
             }
           ],
           "image": "images/kenzo-homme-eau-de-parfum--mo-shawky.jpg",
-          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/kenzo-homme-edp-3ml-155"
+          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/kenzo-homme-edp-5ml-412"
         },
         {
           "name": "eldesoki-fragrances",
@@ -108626,7 +108627,7 @@
             }
           ],
           "image": "images/million-gold-for-her-edp--mo-shawky.jpg",
-          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/rabanne-million-gold-for-her-edp-3ml-448"
+          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/rabanne-million-gold-for-her-edp-5ml-388"
         },
         {
           "name": "Ahmed Abdel Kareem",
@@ -189582,7 +189583,7 @@
             }
           ],
           "image": "images/mon-vetiver-by-bruno-jovanovic--mo-shawky.jpg",
-          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/essential-parfums-mon-vetiver-5ml-497"
+          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/essential-parfums-mon-vetiver-3ml-496"
         }
       ],
       "aliases": [
@@ -213522,7 +213523,7 @@
             }
           ],
           "image": "images/man-bright--mo-shawky.jpg",
-          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/mercedes-benz-man-bright-3ml-571"
+          "product_url": "https://z-original-perfumes-decant.odoo.com/shop/mercedes-benz-man-bright-5ml-570"
         }
       ],
       "_hero_source": "MO Shawky"
