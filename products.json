@@ -69795,7 +69795,7 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 800,
+              "price": 875,
               "first_seen": "2026-11-24"
             },
             {
@@ -88667,14 +88667,8 @@
               "kind": "full",
               "ml": 200,
               "price": 2450,
-              "first_seen": "2026-07-18"
-            },
-            {
-              "kind": "leftover",
-              "ml": 200,
-              "price": 2200,
-              "first_seen": "2026-08-31",
-              "sold_since": "2026-09-11"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-11"
             }
           ],
           "image": "images/king-tobacco-laverne--eldesoki-fragrances.jpg",
@@ -100005,13 +99999,6 @@
           "name": "eldesoki-fragrances",
           "url": "https://eldesoki-fragrances.com/",
           "offers": [
-            {
-              "kind": "decant",
-              "ml": 10,
-              "price": 215,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-04"
-            },
             {
               "kind": "leftover",
               "ml": 50,
@@ -155338,7 +155325,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 225,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "leftover",
@@ -158805,13 +158793,6 @@
               "ml": 10,
               "price": 240,
               "first_seen": "2026-07-24"
-            },
-            {
-              "kind": "leftover",
-              "ml": 30,
-              "price": 675,
-              "first_seen": "2026-11-28",
-              "sold_since": "2026-12-04"
             },
             {
               "kind": "leftover",
@@ -170431,8 +170412,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1000,
-              "first_seen": "2026-07-18"
+              "price": 975,
+              "first_seen": "2026-07-18",
+              "prev_price": 1000
             }
           ],
           "image": "images/tuwaiq-almas--eldesoki-fragrances.jpg",
@@ -175511,8 +175493,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 725,
-              "first_seen": "2026-07-18"
+              "price": 675,
+              "first_seen": "2026-07-18",
+              "prev_price": 725
             }
           ],
           "image": "images/venti-absolu--eldesoki-fragrances.jpg",
@@ -230376,7 +230359,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 175,
-              "first_seen": "2026-11-24"
+              "first_seen": "2026-11-24",
+              "sold_since": "2026-12-11"
             }
           ],
           "image": "images/lador-bakhur-classic-tester--eldesoki-fragrances.jpg",
@@ -235591,8 +235575,9 @@
             {
               "kind": "decant",
               "ml": 10,
-              "price": 125,
-              "first_seen": "2026-12-07"
+              "price": 120,
+              "first_seen": "2026-12-07",
+              "prev_price": 125
             }
           ],
           "image": "images/tuwaiq-tester--eldesoki-fragrances.jpg",
