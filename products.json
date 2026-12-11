@@ -63759,22 +63759,19 @@
               "kind": "decant",
               "ml": 3,
               "price": 250,
-              "first_seen": "2026-12-02",
-              "sold_since": "2026-12-10"
+              "first_seen": "2026-12-02"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 345,
-              "first_seen": "2026-12-02",
-              "sold_since": "2026-12-09"
+              "first_seen": "2026-12-02"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 550,
-              "first_seen": "2026-12-02",
-              "sold_since": "2026-12-09"
+              "first_seen": "2026-12-02"
             },
             {
               "kind": "full",
@@ -74731,19 +74728,22 @@
               "kind": "decant",
               "ml": 3,
               "price": 410,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 540,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 900,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "full",
@@ -86728,7 +86728,8 @@
               "kind": "decant",
               "ml": 3,
               "price": 115,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "decant",
@@ -87415,7 +87416,8 @@
               "kind": "decant",
               "ml": 3,
               "price": 140,
-              "first_seen": "2026-01-01"
+              "first_seen": "2026-01-01",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "decant",
@@ -158785,7 +158787,8 @@
               "kind": "decant",
               "ml": 5,
               "price": 185,
-              "first_seen": "2026-01-01"
+              "first_seen": "2026-01-01",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "decant",
@@ -159308,13 +159311,15 @@
               "kind": "decant",
               "ml": 3,
               "price": 270,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 375,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "decant",
@@ -165304,22 +165309,19 @@
               "kind": "decant",
               "ml": 3,
               "price": 295,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-12-11"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 390,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-12-11"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 600,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-12-11"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "full",
@@ -179219,13 +179221,15 @@
               "kind": "decant",
               "ml": 3,
               "price": 355,
-              "first_seen": "2026-01-01"
+              "first_seen": "2026-01-01",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 510,
-              "first_seen": "2026-01-01"
+              "first_seen": "2026-01-01",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "decant",
@@ -196045,13 +196049,15 @@
               "kind": "decant",
               "ml": 3,
               "price": 300,
-              "first_seen": "2026-10-15"
+              "first_seen": "2026-10-15",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 410,
-              "first_seen": "2026-10-15"
+              "first_seen": "2026-10-15",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "decant",
@@ -233836,6 +233842,32 @@
           ],
           "image": "images/punto-paris--og-perfume.jpg",
           "product_url": "https://og-perfume.com/products/punto-paris"
+        },
+        {
+          "name": "sniffz",
+          "url": "https://sniffz-eg.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 3,
+              "price": 110,
+              "first_seen": "2026-12-11"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 145,
+              "first_seen": "2026-12-11"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 220,
+              "first_seen": "2026-12-11"
+            }
+          ],
+          "image": "images/punto-paris--sniffz.jpg",
+          "product_url": "https://sniffz-eg.com/products/punto-paris"
         }
       ],
       "_hero_source": "og-perfume"
