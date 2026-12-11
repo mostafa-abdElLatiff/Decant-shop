@@ -42784,8 +42784,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2150,
-              "first_seen": "2026-07-18",
-              "prev_price": 2250
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/desert--emaratiscents.jpg",
@@ -65031,8 +65030,7 @@
               "kind": "full",
               "ml": 50,
               "price": 1550,
-              "first_seen": "2026-08-01",
-              "sold_since": "2026-12-10"
+              "first_seen": "2026-08-01"
             }
           ],
           "image": "images/glitch-mykonos--emaratiscents.jpg",
@@ -77810,8 +77808,7 @@
               "kind": "full",
               "ml": 50,
               "price": 1550,
-              "first_seen": "2026-08-01",
-              "sold_since": "2026-12-10"
+              "first_seen": "2026-08-01"
             }
           ],
           "image": "images/inception--emaratiscents.jpg",
@@ -80114,12 +80111,13 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 3750,
-              "first_seen": "2026-07-18"
+              "price": 3200,
+              "first_seen": "2026-07-18",
+              "prev_price": 3750
             }
           ],
           "image": "images/irth-collection--emaratiscents.jpg",
-          "product_url": "https://emaratiscents.com/products/new-irth-collection"
+          "product_url": "https://emaratiscents.com/products/irth-collection-mini-diamond-set"
         }
       ],
       "_hero_source": "emaratiscents",
@@ -92192,7 +92190,8 @@
               "kind": "full",
               "ml": 200,
               "price": 2650,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-11"
             }
           ],
           "image": "images/la-dor-bakhur--emaratiscents.jpg",
@@ -104953,8 +104952,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2000,
-              "first_seen": "2026-07-19",
-              "prev_price": 2250
+              "first_seen": "2026-07-19"
             }
           ],
           "image": "images/marmara--emaratiscents.jpg",
@@ -142394,8 +142392,7 @@
               "kind": "full",
               "ml": 50,
               "price": 1550,
-              "first_seen": "2026-08-01",
-              "sold_since": "2026-09-02"
+              "first_seen": "2026-08-01"
             }
           ],
           "image": "images/reflection-elixir--emaratiscents.jpg",
@@ -236674,7 +236671,7 @@
       "brand": "",
       "category": "",
       "dupe_of": [],
-      "image": "",
+      "image": "images/choco-overdose.jpg",
       "accords": [],
       "stores": [
         {
@@ -236691,7 +236688,8 @@
           "image": "images/choco-overdose--emaratiscents.jpg",
           "product_url": "https://emaratiscents.com/products/choco-overdose"
         }
-      ]
+      ],
+      "_hero_source": "emaratiscents"
     },
     {
       "id": "dust-of-empire-tobacco-collection",
