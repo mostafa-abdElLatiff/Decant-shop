@@ -26605,7 +26605,7 @@
               "ml": 10,
               "price": 150,
               "first_seen": "2026-07-19",
-              "sold_since": "2026-12-10"
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "decant",
@@ -26640,7 +26640,7 @@
               "ml": 200,
               "price": 2100,
               "first_seen": "2026-08-05",
-              "sold_since": "2026-12-10"
+              "sold_since": "2026-12-11"
             }
           ],
           "image": "images/blue-laverne-bakhur--og-perfume.jpg",
@@ -40697,13 +40697,6 @@
             },
             {
               "kind": "leftover",
-              "ml": 30,
-              "price": 375,
-              "first_seen": "2026-12-04",
-              "sold_since": "2026-12-04"
-            },
-            {
-              "kind": "leftover",
               "ml": 50,
               "price": 625,
               "first_seen": "2026-12-08",
@@ -41315,23 +41308,21 @@
             {
               "kind": "decant",
               "ml": 10,
-              "price": 185,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-08-17"
+              "price": 190,
+              "first_seen": "2026-07-19"
             },
             {
-              "kind": "leftover",
-              "ml": 40,
-              "price": 660,
-              "first_seen": "2026-09-29",
-              "sold_since": "2026-09-30"
+              "kind": "decant",
+              "ml": 30,
+              "price": 525,
+              "first_seen": "2026-12-11"
             },
             {
               "kind": "full",
               "ml": 100,
-              "price": 1650,
+              "price": 1600,
               "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
+              "prev_price": 1650
             }
           ],
           "image": "images/dare-7am--og-perfume.jpg",
@@ -47334,7 +47325,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 120,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "decant",
@@ -88855,13 +88847,6 @@
             },
             {
               "kind": "leftover",
-              "ml": 25,
-              "price": 345,
-              "first_seen": "2026-12-04",
-              "sold_since": "2026-12-04"
-            },
-            {
-              "kind": "leftover",
               "ml": 30,
               "price": 360,
               "first_seen": "2026-12-06",
@@ -88871,8 +88856,8 @@
               "kind": "leftover",
               "ml": 45,
               "price": 550,
-              "first_seen": "2026-12-04",
-              "sold_since": "2026-12-04"
+              "first_seen": "2026-12-11",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "leftover",
@@ -88880,13 +88865,6 @@
               "price": 600,
               "first_seen": "2026-10-22",
               "sold_since": "2026-10-29"
-            },
-            {
-              "kind": "leftover",
-              "ml": 70,
-              "price": 805,
-              "first_seen": "2026-12-04",
-              "sold_since": "2026-12-04"
             },
             {
               "kind": "full",
@@ -101963,8 +101941,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1250,
+              "price": 1200,
               "first_seen": "2026-07-19",
+              "prev_price": 1250,
               "sold_since": "2026-07-19"
             },
             {
@@ -102947,10 +102926,45 @@
               "first_seen": "2026-07-19"
             },
             {
+              "kind": "leftover",
+              "ml": 30,
+              "price": 1025,
+              "first_seen": "2026-12-11",
+              "sold_since": "2026-12-11"
+            },
+            {
+              "kind": "decant",
+              "ml": 30,
+              "price": 525,
+              "first_seen": "2026-12-11",
+              "sold_since": "2026-12-11"
+            },
+            {
+              "kind": "leftover",
+              "ml": 50,
+              "price": 775,
+              "first_seen": "2026-12-11",
+              "sold_since": "2026-12-11"
+            },
+            {
               "kind": "full",
               "ml": 60,
               "price": 2050,
               "first_seen": "2026-12-10"
+            },
+            {
+              "kind": "leftover",
+              "ml": 70,
+              "price": 1100,
+              "first_seen": "2026-12-11",
+              "sold_since": "2026-12-11"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1550,
+              "first_seen": "2026-12-11",
+              "sold_since": "2026-12-11"
             }
           ],
           "image": "images/mahd-al-dhahab--og-perfume.jpg",
@@ -105606,7 +105620,7 @@
               "ml": 100,
               "price": 1600,
               "first_seen": "2026-07-19",
-              "sold_since": "2026-12-10"
+              "sold_since": "2026-12-11"
             }
           ],
           "image": "images/marwa--og-perfume.jpg",
@@ -109622,6 +109636,12 @@
               "price": 850,
               "first_seen": "2026-12-08",
               "sold_since": "2026-12-09"
+            },
+            {
+              "kind": "leftover",
+              "ml": 100,
+              "price": 1050,
+              "first_seen": "2026-12-11"
             },
             {
               "kind": "full",
@@ -122851,6 +122871,13 @@
               "ml": 30,
               "price": 450,
               "first_seen": "2026-07-19"
+            },
+            {
+              "kind": "leftover",
+              "ml": 50,
+              "price": 700,
+              "first_seen": "2026-12-11",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "full",
@@ -161538,8 +161565,8 @@
               "kind": "leftover",
               "ml": 50,
               "price": 975,
-              "first_seen": "2026-12-04",
-              "sold_since": "2026-12-04"
+              "first_seen": "2026-12-11",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "leftover",
@@ -161552,15 +161579,15 @@
               "kind": "full",
               "ml": 100,
               "price": 2200,
-              "first_seen": "2026-12-04",
-              "sold_since": "2026-12-04"
+              "first_seen": "2026-12-11",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "full",
               "ml": 150,
               "price": 2900,
               "first_seen": "2026-07-31",
-              "sold_since": "2026-12-10"
+              "sold_since": "2026-12-11"
             }
           ],
           "image": "images/supremacy-not-only-intense--og-perfume.jpg",
@@ -175598,7 +175625,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 100,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "leftover",
@@ -201243,7 +201271,8 @@
               "kind": "leftover",
               "ml": 50,
               "price": 1150,
-              "first_seen": "2026-10-29"
+              "first_seen": "2026-10-29",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "full",
@@ -206407,7 +206436,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 130,
-              "first_seen": "2026-08-31"
+              "first_seen": "2026-08-31",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "decant",
@@ -206765,7 +206795,8 @@
               "kind": "decant",
               "ml": 30,
               "price": 500,
-              "first_seen": "2026-09-01"
+              "first_seen": "2026-09-01",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "leftover",
@@ -223370,7 +223401,8 @@
               "kind": "decant",
               "ml": 30,
               "price": 930,
-              "first_seen": "2026-11-01"
+              "first_seen": "2026-11-01",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "full",
@@ -225315,6 +225347,13 @@
             },
             {
               "kind": "leftover",
+              "ml": 40,
+              "price": 540,
+              "first_seen": "2026-12-11",
+              "sold_since": "2026-12-11"
+            },
+            {
+              "kind": "leftover",
               "ml": 50,
               "price": 675,
               "first_seen": "2026-12-01",
@@ -226085,10 +226124,21 @@
             },
             {
               "kind": "leftover",
+              "ml": 30,
+              "price": 675,
+              "first_seen": "2026-12-11"
+            },
+            {
+              "kind": "leftover",
+              "ml": 35,
+              "price": 800,
+              "first_seen": "2026-12-11"
+            },
+            {
+              "kind": "leftover",
               "ml": 40,
               "price": 900,
-              "first_seen": "2026-11-29",
-              "sold_since": "2026-11-29"
+              "first_seen": "2026-11-29"
             },
             {
               "kind": "leftover",
@@ -227523,7 +227573,8 @@
               "kind": "leftover",
               "ml": 50,
               "price": 825,
-              "first_seen": "2026-11-24"
+              "first_seen": "2026-11-24",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "full",
@@ -236767,6 +236818,45 @@
         }
       ],
       "_hero_source": "emaratiscents"
+    },
+    {
+      "id": "last-chance",
+      "name_ar": "Last Chance",
+      "name_en": "Last Chance",
+      "brand": "Laverne",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/last-chance.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "og-perfume",
+          "url": "https://og-perfume.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 190,
+              "first_seen": "2026-12-11"
+            },
+            {
+              "kind": "decant",
+              "ml": 30,
+              "price": 525,
+              "first_seen": "2026-12-11"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1600,
+              "first_seen": "2026-12-11"
+            }
+          ],
+          "image": "images/last-chance--og-perfume.jpg",
+          "product_url": "https://og-perfume.com/products/last-chance-laverne"
+        }
+      ],
+      "_hero_source": "og-perfume"
     }
   ]
 }
