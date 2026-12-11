@@ -2200,15 +2200,16 @@
             {
               "kind": "decant",
               "ml": 10,
-              "price": 215,
-              "first_seen": "2026-08-01"
+              "price": 210,
+              "first_seen": "2026-08-01",
+              "prev_price": 215
             },
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1100,
+              "price": 1075,
               "first_seen": "2026-07-27",
-              "sold_since": "2026-09-05"
+              "prev_price": 1100
             },
             {
               "kind": "full",
@@ -16599,9 +16600,8 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1100,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-10-15"
+              "price": 1200,
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/asad-bourbon--eldesoki-fragrances.jpg",
@@ -69768,7 +69768,8 @@
               "kind": "leftover",
               "ml": 50,
               "price": 875,
-              "first_seen": "2026-11-24"
+              "first_seen": "2026-11-24",
+              "sold_since": "2026-12-11"
             },
             {
               "kind": "full",
@@ -112165,9 +112166,8 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1875,
-              "first_seen": "2026-08-18",
-              "sold_since": "2026-10-10"
+              "price": 1950,
+              "first_seen": "2026-08-18"
             }
           ],
           "image": "images/musamam-black-intense--eldesoki-fragrances.jpg",
@@ -156560,8 +156560,7 @@
               "kind": "decant",
               "ml": 10,
               "price": 200,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-09-19"
+              "first_seen": "2026-07-18"
             },
             {
               "kind": "leftover",
@@ -163258,9 +163257,8 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1650,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-10-23"
+              "price": 1750,
+              "first_seen": "2026-07-19"
             }
           ],
           "image": "images/teriaq-intense--eldesoki-fragrances.jpg",
@@ -170431,8 +170429,7 @@
               "kind": "full",
               "ml": 100,
               "price": 975,
-              "first_seen": "2026-07-18",
-              "prev_price": 1000
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/tuwaiq-almas--eldesoki-fragrances.jpg",
@@ -175518,8 +175515,7 @@
               "kind": "full",
               "ml": 100,
               "price": 675,
-              "first_seen": "2026-07-18",
-              "prev_price": 725
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/venti-absolu--eldesoki-fragrances.jpg",
@@ -207961,7 +207957,8 @@
               "kind": "leftover",
               "ml": 30,
               "price": 750,
-              "first_seen": "2026-12-03"
+              "first_seen": "2026-12-03",
+              "sold_since": "2026-12-11"
             }
           ],
           "image": "images/faris-al-arab-1788463286--eldesoki-fragrances.jpg",
@@ -224252,7 +224249,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1475,
-              "first_seen": "2026-11-04"
+              "first_seen": "2026-11-04",
+              "sold_since": "2026-12-11"
             }
           ],
           "image": "images/rare-reef-tester-box-authentic--eldesoki-fragrances.jpg",
@@ -235637,8 +235635,7 @@
               "kind": "decant",
               "ml": 10,
               "price": 120,
-              "first_seen": "2026-12-07",
-              "prev_price": 125
+              "first_seen": "2026-12-07"
             }
           ],
           "image": "images/tuwaiq-tester--eldesoki-fragrances.jpg",
