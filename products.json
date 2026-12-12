@@ -2201,15 +2201,13 @@
               "kind": "decant",
               "ml": 10,
               "price": 210,
-              "first_seen": "2026-08-01",
-              "prev_price": 215
+              "first_seen": "2026-08-01"
             },
             {
               "kind": "leftover",
               "ml": 50,
               "price": 1075,
-              "first_seen": "2026-07-27",
-              "prev_price": 1100
+              "first_seen": "2026-07-27"
             },
             {
               "kind": "full",
@@ -16592,16 +16590,14 @@
             {
               "kind": "decant",
               "ml": 10,
-              "price": 140,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-11-03"
+              "price": 150,
+              "first_seen": "2026-07-18"
             },
             {
               "kind": "leftover",
-              "ml": 30,
-              "price": 450,
-              "first_seen": "2026-09-05",
-              "sold_since": "2026-09-27"
+              "ml": 50,
+              "price": 750,
+              "first_seen": "2026-12-12"
             },
             {
               "kind": "full",
@@ -39946,7 +39942,8 @@
               "kind": "leftover",
               "ml": 50,
               "price": 900,
-              "first_seen": "2026-12-08"
+              "first_seen": "2026-12-08",
+              "sold_since": "2026-12-12"
             }
           ],
           "image": "images/crown-black--eldesoki-fragrances.jpg",
@@ -73618,7 +73615,8 @@
               "kind": "leftover",
               "ml": 50,
               "price": 1500,
-              "first_seen": "2026-12-05"
+              "first_seen": "2026-12-05",
+              "sold_since": "2026-12-12"
             }
           ],
           "image": "images/hersh-rouge--eldesoki-fragrances.jpg",
@@ -88690,8 +88688,9 @@
             {
               "kind": "leftover",
               "ml": 100,
-              "price": 1400,
-              "first_seen": "2026-09-05"
+              "price": 1375,
+              "first_seen": "2026-09-05",
+              "prev_price": 1400
             },
             {
               "kind": "full",
@@ -163304,16 +163303,14 @@
             {
               "kind": "decant",
               "ml": 10,
-              "price": 200,
-              "first_seen": "2026-09-20",
-              "sold_since": "2026-10-11"
+              "price": 205,
+              "first_seen": "2026-09-20"
             },
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 975,
-              "first_seen": "2026-09-05",
-              "sold_since": "2026-09-28"
+              "price": 1025,
+              "first_seen": "2026-09-05"
             },
             {
               "kind": "full",
@@ -204348,13 +204345,13 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 900,
+              "price": 925,
               "first_seen": "2026-11-20"
             },
             {
               "kind": "full",
               "ml": 100,
-              "price": 1500,
+              "price": 1700,
               "first_seen": "2026-09-07"
             }
           ],
@@ -212907,15 +212904,13 @@
               "kind": "decant",
               "ml": 10,
               "price": 225,
-              "first_seen": "2026-09-20",
-              "sold_since": "2026-10-09"
+              "first_seen": "2026-09-20"
             },
             {
               "kind": "leftover",
               "ml": 50,
               "price": 1125,
-              "first_seen": "2026-09-20",
-              "sold_since": "2026-10-07"
+              "first_seen": "2026-09-20"
             }
           ],
           "image": "images/musamam-black--eldesoki-fragrances.jpg",
@@ -218408,6 +218403,20 @@
           ],
           "image": "images/hersh-96--dar-elarabia.jpg",
           "product_url": "https://darelarabia.com/products/hersh-96"
+        },
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "leftover",
+              "ml": 50,
+              "price": 1675,
+              "first_seen": "2026-12-12"
+            }
+          ],
+          "image": "images/hersh-96--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/hersh-96-50ml-%d9%87%d8%b1%d8%b4-%d9%a9%d9%a6-%d8%a7%d9%84%d9%85%d8%ad%d8%af%d9%88%d8%af-%d9%a5%d9%a0%d9%85%d9%84%d9%8a/"
         }
       ],
       "_hero_source": "emaratiscents"
@@ -233284,6 +233293,12 @@
           "url": "https://eldesoki-fragrances.com/",
           "offers": [
             {
+              "kind": "leftover",
+              "ml": 50,
+              "price": 1450,
+              "first_seen": "2026-12-12"
+            },
+            {
               "kind": "full",
               "ml": 100,
               "price": 2575,
@@ -233291,7 +233306,7 @@
             }
           ],
           "image": "images/iven-badge--eldesoki-fragrances.jpg",
-          "product_url": "https://eldesoki-fragrances.com/product/iven-badge-100ml-%d8%a8%d8%a7%d8%af%da%86-%d9%85%d9%86-%d8%a7%d9%8a%da%a4%d9%86-%d9%a1%d9%a0%d9%a0%d9%85%d9%84%d9%8a/"
+          "product_url": "https://eldesoki-fragrances.com/product/iven-badge-50ml-%d8%a7%d9%8a%da%a4%d9%86-%d8%a8%d8%a7%d8%af%da%86-%d9%a5%d9%a0%d9%85%d9%84%d9%8a/"
         },
         {
           "name": "emaratiscents",
@@ -236925,6 +236940,60 @@
         }
       ],
       "_hero_source": "og-perfume"
+    },
+    {
+      "id": "hersh-96-tester",
+      "name_ar": "هرش ٩٦ المحدود تستر ١٠ملي",
+      "name_en": "Hersh 96 tester &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/hersh-96-tester.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 325,
+              "first_seen": "2026-12-12"
+            }
+          ],
+          "image": "images/hersh-96-tester--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/hersh-96-tester-10ml-%d9%87%d8%b1%d8%b4-%d9%a9%d9%a6-%d8%a7%d9%84%d9%85%d8%ad%d8%af%d9%88%d8%af-%d8%aa%d8%b3%d8%aa%d8%b1-%d9%a1%d9%a0%d9%85%d9%84%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "iven-badge-tester",
+      "name_ar": "ايڤن بادچ تستر ١٠ملي",
+      "name_en": "Iven Badge tester &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/iven-badge-tester.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 280,
+              "first_seen": "2026-12-12"
+            }
+          ],
+          "image": "images/iven-badge-tester--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/iven-badge-tester-10ml-%d8%a7%d9%8a%da%a4%d9%86-%d8%a8%d8%a7%d8%af%da%86-%d8%aa%d8%b3%d8%aa%d8%b1-%d9%a1%d9%a0%d9%85%d9%84%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
     }
   ]
 }
