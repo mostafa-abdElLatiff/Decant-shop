@@ -898,6 +898,13 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 100,
+              "price": 5300,
+              "first_seen": "2026-12-13",
+              "sold_since": "2026-12-13"
+            },
+            {
+              "kind": "full",
               "ml": 200,
               "price": 6000,
               "first_seen": "2026-12-13",
@@ -4579,8 +4586,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2415,
+              "price": 2053,
               "first_seen": "2026-07-23",
+              "prev_price": 2415,
               "sold_since": "2026-07-23"
             }
           ],
@@ -6283,8 +6291,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1925,
+              "price": 1636,
               "first_seen": "2026-07-23",
+              "prev_price": 1925,
               "sold_since": "2026-07-23"
             }
           ],
@@ -9544,8 +9553,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1155,
+              "price": 982,
               "first_seen": "2026-09-02",
+              "prev_price": 1155,
               "sold_since": "2026-09-02"
             }
           ],
@@ -9771,8 +9781,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1205,
+              "price": 1024,
               "first_seen": "2026-07-23",
+              "prev_price": 1205,
               "sold_since": "2026-07-23"
             }
           ],
@@ -10445,8 +10456,9 @@
             {
               "kind": "full",
               "ml": 60,
-              "price": 1155,
-              "first_seen": "2026-07-23"
+              "price": 982,
+              "first_seen": "2026-07-23",
+              "prev_price": 1155
             }
           ],
           "image": "images/ana-abiyedh--mazaya.jpg",
@@ -10735,8 +10747,9 @@
             {
               "kind": "full",
               "ml": 60,
-              "price": 1155,
-              "first_seen": "2026-07-23"
+              "price": 982,
+              "first_seen": "2026-07-23",
+              "prev_price": 1155
             }
           ],
           "image": "images/ana-abiyedh-rouge--mazaya.jpg",
@@ -11171,8 +11184,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1595,
-              "first_seen": "2026-09-02"
+              "price": 1356,
+              "first_seen": "2026-09-02",
+              "prev_price": 1595
             }
           ],
           "image": "images/angham--mazaya.jpg",
@@ -16194,8 +16208,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 3295,
-              "first_seen": "2026-09-24"
+              "price": 2636,
+              "first_seen": "2026-09-24",
+              "prev_price": 3295
             }
           ],
           "image": "images/art-of-universe--mazaya.jpg",
@@ -16468,8 +16483,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1645,
-              "first_seen": "2026-07-23"
+              "price": 1316,
+              "first_seen": "2026-07-23",
+              "prev_price": 1645
             }
           ],
           "image": "images/asad--mazaya.jpg",
@@ -16748,8 +16764,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1645,
+              "price": 1316,
               "first_seen": "2026-07-23",
+              "prev_price": 1645,
               "sold_since": "2026-11-28"
             }
           ],
@@ -17058,8 +17075,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1645,
+              "price": 1398,
               "first_seen": "2026-07-23",
+              "prev_price": 1645,
               "sold_since": "2026-12-11"
             }
           ],
@@ -17220,8 +17238,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1645,
+              "price": 1316,
               "first_seen": "2026-07-23",
+              "prev_price": 1645,
               "sold_since": "2026-07-23"
             }
           ],
@@ -20905,8 +20924,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1925,
+              "price": 1540,
               "first_seen": "2026-07-23",
+              "prev_price": 1925,
               "sold_since": "2026-07-23"
             }
           ],
@@ -21040,8 +21060,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1925,
+              "price": 1540,
               "first_seen": "2026-07-23",
+              "prev_price": 1925,
               "sold_since": "2026-07-23"
             }
           ],
@@ -21135,8 +21156,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1925,
-              "first_seen": "2026-07-23"
+              "price": 1540,
+              "first_seen": "2026-07-23",
+              "prev_price": 1925
             }
           ],
           "image": "images/badee-al-oud-noble-blush--mazaya.jpg",
@@ -21354,8 +21376,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1925,
-              "first_seen": "2026-07-23"
+              "price": 1540,
+              "first_seen": "2026-07-23",
+              "prev_price": 1925
             }
           ],
           "image": "images/badee-al-oud-sublime--mazaya.jpg",
@@ -48158,8 +48181,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1650,
-              "first_seen": "2026-10-11"
+              "price": 1402,
+              "first_seen": "2026-10-11",
+              "prev_price": 1650
             }
           ],
           "image": "images/dynasty--mazaya.jpg",
@@ -49416,8 +49440,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1815,
-              "first_seen": "2026-10-11"
+              "price": 1543,
+              "first_seen": "2026-10-11",
+              "prev_price": 1815
             }
           ],
           "image": "images/eclaire-banoffi--mazaya.jpg",
@@ -49541,8 +49566,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1815,
-              "first_seen": "2026-09-02"
+              "price": 1452,
+              "first_seen": "2026-09-02",
+              "prev_price": 1815
             }
           ],
           "image": "images/eclaire-pistache--mazaya.jpg",
@@ -50199,8 +50225,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1095,
+              "price": 876,
               "first_seen": "2026-07-23",
+              "prev_price": 1095,
               "sold_since": "2026-07-23"
             }
           ],
@@ -54369,7 +54396,8 @@
               "kind": "full",
               "ml": 100,
               "price": 9200,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-12-13"
             },
             {
               "kind": "full",
@@ -55350,8 +55378,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2415,
+              "price": 2053,
               "first_seen": "2026-09-24",
+              "prev_price": 2415,
               "sold_since": "2026-12-11"
             }
           ],
@@ -57726,8 +57755,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1540,
-              "first_seen": "2026-07-23"
+              "price": 1232,
+              "first_seen": "2026-07-23",
+              "prev_price": 1540
             }
           ],
           "image": "images/fakhar-black--mazaya.jpg",
@@ -57918,8 +57948,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1540,
+              "price": 1232,
               "first_seen": "2026-07-23",
+              "prev_price": 1540,
               "sold_since": "2026-07-23"
             }
           ],
@@ -58093,8 +58124,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1540,
-              "first_seen": "2026-10-11"
+              "price": 1309,
+              "first_seen": "2026-10-11",
+              "prev_price": 1540
             }
           ],
           "image": "images/fakhar-platin--mazaya.jpg",
@@ -59300,8 +59332,9 @@
             {
               "kind": "full",
               "ml": 110,
-              "price": 2035,
-              "first_seen": "2026-10-11"
+              "price": 1730,
+              "first_seen": "2026-10-11",
+              "prev_price": 2035
             }
           ],
           "image": "images/fire-on-ice--mazaya.jpg",
@@ -72120,8 +72153,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1095,
+              "price": 931,
               "first_seen": "2026-07-23",
+              "prev_price": 1095,
               "sold_since": "2026-07-23"
             }
           ],
@@ -72171,8 +72205,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1095,
+              "price": 931,
               "first_seen": "2026-07-23",
+              "prev_price": 1095,
               "sold_since": "2026-07-23"
             }
           ],
@@ -74418,8 +74453,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2420,
+              "price": 2057,
               "first_seen": "2026-07-23",
+              "prev_price": 2420,
               "sold_since": "2026-11-28"
             }
           ],
@@ -79093,6 +79129,13 @@
           "name": "mazaya",
           "url": "https://mazaya.eg/",
           "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 5350,
+              "first_seen": "2026-12-13",
+              "sold_since": "2026-12-13"
+            },
             {
               "kind": "full",
               "ml": 120,
@@ -84708,6 +84751,13 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 75,
+              "price": 4200,
+              "first_seen": "2026-12-13",
+              "sold_since": "2026-12-13"
+            },
+            {
+              "kind": "full",
               "ml": 125,
               "price": 4800,
               "first_seen": "2026-12-13",
@@ -87191,8 +87241,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2145,
-              "first_seen": "2026-07-23"
+              "price": 1716,
+              "first_seen": "2026-07-23",
+              "prev_price": 2145
             }
           ],
           "image": "images/khamrah--mazaya.jpg",
@@ -87384,8 +87435,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2145,
-              "first_seen": "2026-07-23"
+              "price": 1716,
+              "first_seen": "2026-07-23",
+              "prev_price": 2145
             }
           ],
           "image": "images/khamrah-dukhan--mazaya.jpg",
@@ -87638,8 +87690,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2145,
-              "first_seen": "2026-07-23"
+              "price": 1716,
+              "first_seen": "2026-07-23",
+              "prev_price": 2145
             }
           ],
           "image": "images/khamrah-qahwa--mazaya.jpg",
@@ -87895,8 +87948,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2145,
-              "first_seen": "2026-10-11"
+              "price": 1823,
+              "first_seen": "2026-10-11",
+              "prev_price": 2145
             }
           ],
           "image": "images/khamrah-waha--mazaya.jpg",
@@ -95679,8 +95733,9 @@
             {
               "kind": "full",
               "ml": 90,
-              "price": 3295,
-              "first_seen": "2026-07-23"
+              "price": 2636,
+              "first_seen": "2026-07-23",
+              "prev_price": 3295
             }
           ],
           "image": "images/lattafa-pride-spray-ajwaa--mazaya.jpg",
@@ -95706,8 +95761,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2180,
+              "price": 1744,
               "first_seen": "2026-07-23",
+              "prev_price": 2180,
               "sold_since": "2026-07-23"
             }
           ],
@@ -95734,8 +95790,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2180,
+              "price": 1853,
               "first_seen": "2026-07-23",
+              "prev_price": 2180,
               "sold_since": "2026-07-23"
             }
           ],
@@ -95762,8 +95819,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 3295,
+              "price": 2636,
               "first_seen": "2026-07-23",
+              "prev_price": 3295,
               "sold_since": "2026-07-23"
             }
           ],
@@ -95790,8 +95848,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2180,
+              "price": 1853,
               "first_seen": "2026-07-23",
+              "prev_price": 2180,
               "sold_since": "2026-07-23"
             }
           ],
@@ -95818,8 +95877,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 3295,
+              "price": 2801,
               "first_seen": "2026-07-23",
+              "prev_price": 3295,
               "sold_since": "2026-07-23"
             }
           ],
@@ -95846,8 +95906,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2180,
+              "price": 1853,
               "first_seen": "2026-07-23",
+              "prev_price": 2180,
               "sold_since": "2026-07-23"
             }
           ],
@@ -95874,8 +95935,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2180,
+              "price": 1853,
               "first_seen": "2026-07-23",
+              "prev_price": 2180,
               "sold_since": "2026-11-01"
             }
           ],
@@ -95902,8 +95964,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 3295,
-              "first_seen": "2026-07-23"
+              "price": 2801,
+              "first_seen": "2026-07-23",
+              "prev_price": 3295
             }
           ],
           "image": "images/lattafa-pride-spray-la-collection-d-antiquites-1505-watch--mazaya.jpg",
@@ -95929,8 +95992,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 3295,
+              "price": 2801,
               "first_seen": "2026-07-23",
+              "prev_price": 3295,
               "sold_since": "2026-07-23"
             }
           ],
@@ -95957,8 +96021,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2180,
+              "price": 1853,
               "first_seen": "2026-07-23",
+              "prev_price": 2180,
               "sold_since": "2026-07-23"
             }
           ],
@@ -95985,8 +96050,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2195,
+              "price": 1756,
               "first_seen": "2026-07-23",
+              "prev_price": 2195,
               "sold_since": "2026-11-21"
             }
           ],
@@ -96013,8 +96079,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1975,
+              "price": 1679,
               "first_seen": "2026-07-23",
+              "prev_price": 1975,
               "sold_since": "2026-07-23"
             }
           ],
@@ -96041,8 +96108,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2145,
+              "price": 1823,
               "first_seen": "2026-07-23",
+              "prev_price": 2145,
               "sold_since": "2026-07-23"
             }
           ],
@@ -96069,8 +96137,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2180,
+              "price": 1744,
               "first_seen": "2026-07-23",
+              "prev_price": 2180,
               "sold_since": "2026-07-23"
             }
           ],
@@ -96097,8 +96166,9 @@
             {
               "kind": "full",
               "ml": 80,
-              "price": 2725,
+              "price": 2316,
               "first_seen": "2026-07-23",
+              "prev_price": 2725,
               "sold_since": "2026-07-23"
             }
           ],
@@ -96125,8 +96195,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2180,
+              "price": 1853,
               "first_seen": "2026-07-23",
+              "prev_price": 2180,
               "sold_since": "2026-10-23"
             }
           ],
@@ -102464,8 +102535,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2145,
+              "price": 1716,
               "first_seen": "2026-07-23",
+              "prev_price": 2145,
               "sold_since": "2026-11-21"
             }
           ],
@@ -102666,8 +102738,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2145,
-              "first_seen": "2026-10-11"
+              "price": 1823,
+              "first_seen": "2026-10-11",
+              "prev_price": 2145
             }
           ],
           "image": "images/maahir-honor--mazaya.jpg",
@@ -102789,8 +102862,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2145,
-              "first_seen": "2026-07-23"
+              "price": 1716,
+              "first_seen": "2026-07-23",
+              "prev_price": 2145
             }
           ],
           "image": "images/maahir-legacy--mazaya.jpg",
@@ -106814,8 +106888,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1595,
+              "price": 1356,
               "first_seen": "2026-09-02",
+              "prev_price": 1595,
               "sold_since": "2026-09-02"
             }
           ],
@@ -112569,8 +112644,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2915,
+              "price": 2332,
               "first_seen": "2026-07-23",
+              "prev_price": 2915,
               "sold_since": "2026-11-18"
             }
           ],
@@ -112707,8 +112783,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2915,
+              "price": 2332,
               "first_seen": "2026-07-23",
+              "prev_price": 2915,
               "sold_since": "2026-11-30"
             }
           ],
@@ -113542,8 +113619,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1265,
+              "price": 1012,
               "first_seen": "2026-07-23",
+              "prev_price": 1265,
               "sold_since": "2026-07-23"
             }
           ],
@@ -116678,8 +116756,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2195,
-              "first_seen": "2026-10-11"
+              "price": 1866,
+              "first_seen": "2026-10-11",
+              "prev_price": 2195
             }
           ],
           "image": "images/nebras-elixir--mazaya.jpg",
@@ -117400,8 +117479,9 @@
             {
               "kind": "full",
               "ml": 80,
-              "price": 3295,
+              "price": 2801,
               "first_seen": "2026-07-23",
+              "prev_price": 3295,
               "sold_since": "2026-11-21"
             }
           ],
@@ -117428,8 +117508,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 3295,
+              "price": 2801,
               "first_seen": "2026-07-23",
+              "prev_price": 3295,
               "sold_since": "2026-07-23"
             }
           ],
@@ -117456,8 +117537,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 3295,
+              "price": 2801,
               "first_seen": "2026-07-23",
+              "prev_price": 3295,
               "sold_since": "2026-07-23"
             }
           ],
@@ -117484,8 +117566,9 @@
             {
               "kind": "full",
               "ml": 80,
-              "price": 3295,
+              "price": 2801,
               "first_seen": "2026-07-23",
+              "prev_price": 3295,
               "sold_since": "2026-09-06"
             }
           ],
@@ -117512,8 +117595,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 3295,
-              "first_seen": "2026-07-23"
+              "price": 2801,
+              "first_seen": "2026-07-23",
+              "prev_price": 3295
             }
           ],
           "image": "images/niche-emarati-spray-vintage-castle--mazaya.jpg",
@@ -125555,8 +125639,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1095,
-              "first_seen": "2026-10-11"
+              "price": 931,
+              "first_seen": "2026-10-11",
+              "prev_price": 1095
             }
           ],
           "image": "images/opulent-dubai--mazaya.jpg",
@@ -128022,8 +128107,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1265,
+              "price": 1012,
               "first_seen": "2026-07-23",
+              "prev_price": 1265,
               "sold_since": "2026-07-23"
             }
           ],
@@ -128083,8 +128169,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1265,
+              "price": 1012,
               "first_seen": "2026-07-23",
+              "prev_price": 1265,
               "sold_since": "2026-07-23"
             }
           ],
@@ -128144,8 +128231,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1265,
+              "price": 1012,
               "first_seen": "2026-07-23",
+              "prev_price": 1265,
               "sold_since": "2026-07-23"
             }
           ],
@@ -137768,8 +137856,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2420,
-              "first_seen": "2026-11-20"
+              "price": 2057,
+              "first_seen": "2026-11-20",
+              "prev_price": 2420
             }
           ],
           "image": "images/pure-crystal--mazaya.jpg",
@@ -138787,8 +138876,9 @@
             {
               "kind": "full",
               "ml": 90,
-              "price": 985,
+              "price": 837,
               "first_seen": "2026-07-23",
+              "prev_price": 985,
               "sold_since": "2026-07-23"
             }
           ],
@@ -138833,8 +138923,9 @@
             {
               "kind": "full",
               "ml": 90,
-              "price": 985,
+              "price": 837,
               "first_seen": "2026-09-02",
+              "prev_price": 985,
               "sold_since": "2026-12-09"
             }
           ],
@@ -140677,8 +140768,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1095,
+              "price": 931,
               "first_seen": "2026-07-23",
+              "prev_price": 1095,
               "sold_since": "2026-07-23"
             }
           ],
@@ -150091,8 +150183,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2915,
+              "price": 2332,
               "first_seen": "2026-07-23",
+              "prev_price": 2915,
               "sold_since": "2026-07-23"
             }
           ],
@@ -158382,8 +158475,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1320,
+              "price": 1122,
               "first_seen": "2026-07-23",
+              "prev_price": 1320,
               "sold_since": "2026-07-23"
             }
           ],
@@ -158428,8 +158522,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1320,
+              "price": 1122,
               "first_seen": "2026-07-23",
+              "prev_price": 1320,
               "sold_since": "2026-07-23"
             }
           ],
@@ -158474,8 +158569,9 @@
             {
               "kind": "full",
               "ml": 60,
-              "price": 1645,
+              "price": 1316,
               "first_seen": "2026-07-23",
+              "prev_price": 1645,
               "sold_since": "2026-07-23"
             }
           ],
@@ -158534,8 +158630,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1925,
+              "price": 1540,
               "first_seen": "2026-07-23",
+              "prev_price": 1925,
               "sold_since": "2026-07-23"
             }
           ],
@@ -158580,8 +158677,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1870,
+              "price": 1590,
               "first_seen": "2026-07-23",
+              "prev_price": 1870,
               "sold_since": "2026-07-23"
             }
           ],
@@ -158608,8 +158706,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1925,
+              "price": 1636,
               "first_seen": "2026-07-23",
+              "prev_price": 1925,
               "sold_since": "2026-07-23"
             }
           ],
@@ -158636,8 +158735,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1095,
+              "price": 931,
               "first_seen": "2026-07-23",
+              "prev_price": 1095,
               "sold_since": "2026-07-23"
             }
           ],
@@ -158664,8 +158764,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 875,
+              "price": 744,
               "first_seen": "2026-07-23",
+              "prev_price": 875,
               "sold_since": "2026-07-23"
             }
           ],
@@ -158692,8 +158793,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1080,
+              "price": 918,
               "first_seen": "2026-07-23",
+              "prev_price": 1080,
               "sold_since": "2026-07-23"
             }
           ],
@@ -158720,8 +158822,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 985,
+              "price": 837,
               "first_seen": "2026-07-23",
+              "prev_price": 985,
               "sold_since": "2026-07-23"
             }
           ],
@@ -158748,8 +158851,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1815,
-              "first_seen": "2026-07-23"
+              "price": 1543,
+              "first_seen": "2026-07-23",
+              "prev_price": 1815
             }
           ],
           "image": "images/spray-sakeena--mazaya.jpg",
@@ -158775,8 +158879,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1095,
+              "price": 931,
               "first_seen": "2026-07-23",
+              "prev_price": 1095,
               "sold_since": "2026-07-23"
             }
           ],
@@ -158820,8 +158925,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1815,
+              "price": 1543,
               "first_seen": "2026-07-23",
+              "prev_price": 1815,
               "sold_since": "2026-12-10"
             }
           ],
@@ -159973,6 +160079,13 @@
           "name": "mazaya",
           "url": "https://mazaya.eg/",
           "offers": [
+            {
+              "kind": "full",
+              "ml": 30,
+              "price": 3700,
+              "first_seen": "2026-12-13",
+              "sold_since": "2026-12-13"
+            },
             {
               "kind": "full",
               "ml": 50,
@@ -163703,8 +163816,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2365,
+              "price": 1892,
               "first_seen": "2026-07-23",
+              "prev_price": 2365,
               "sold_since": "2026-11-19"
             }
           ],
@@ -163928,8 +164042,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2365,
-              "first_seen": "2026-07-23"
+              "price": 1892,
+              "first_seen": "2026-07-23",
+              "prev_price": 2365
             }
           ],
           "image": "images/teriaq-intense--mazaya.jpg",
@@ -166668,10 +166783,24 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 50,
+              "price": 4900,
+              "first_seen": "2026-12-13",
+              "sold_since": "2026-12-13"
+            },
+            {
+              "kind": "full",
               "ml": 100,
               "price": 6100,
               "first_seen": "2026-07-23",
               "prev_price": 7500,
+              "sold_since": "2026-12-13"
+            },
+            {
+              "kind": "full",
+              "ml": 200,
+              "price": 9900,
+              "first_seen": "2026-12-13",
               "sold_since": "2026-12-13"
             }
           ],
@@ -175592,8 +175721,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1320,
+              "price": 1122,
               "first_seen": "2026-07-23",
+              "prev_price": 1320,
               "sold_since": "2026-10-10"
             }
           ],
@@ -175638,8 +175768,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1320,
+              "price": 1122,
               "first_seen": "2026-07-23",
+              "prev_price": 1320,
               "sold_since": "2026-07-23"
             }
           ],
@@ -177249,8 +177380,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1815,
+              "price": 1543,
               "first_seen": "2026-07-23",
+              "prev_price": 1815,
               "sold_since": "2026-07-23"
             }
           ],
@@ -187593,8 +187725,9 @@
             {
               "kind": "full",
               "ml": 55,
-              "price": 2420,
-              "first_seen": "2026-10-11"
+              "price": 2057,
+              "first_seen": "2026-10-11",
+              "prev_price": 2420
             }
           ],
           "image": "images/atlas-glacial-valley--mazaya.jpg",
@@ -215947,8 +216080,9 @@
             {
               "kind": "full",
               "ml": 75,
-              "price": 910,
+              "price": 774,
               "first_seen": "2026-09-24",
+              "prev_price": 910,
               "sold_since": "2026-11-22"
             }
           ],
@@ -217934,8 +218068,9 @@
             {
               "kind": "full",
               "ml": 55,
-              "price": 2420,
-              "first_seen": "2026-10-11"
+              "price": 2057,
+              "first_seen": "2026-10-11",
+              "prev_price": 2420
             }
           ],
           "image": "images/atlas-canyon--mazaya.jpg",
