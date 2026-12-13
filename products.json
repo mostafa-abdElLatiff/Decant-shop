@@ -30371,7 +30371,8 @@
               "kind": "full",
               "ml": 100,
               "price": 12200,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-13"
             }
           ],
           "image": "images/caden--emaratiscents.jpg",
@@ -42192,8 +42193,7 @@
               "kind": "full",
               "ml": 100,
               "price": 19500,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-01"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/decision--emaratiscents.jpg",
@@ -45221,7 +45221,8 @@
               "kind": "full",
               "ml": 100,
               "price": 2150,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-13"
             }
           ],
           "image": "images/dkhoon-oud--emaratiscents.jpg",
@@ -50421,8 +50422,7 @@
               "kind": "full",
               "ml": 100,
               "price": 27500,
-              "first_seen": "2026-09-12",
-              "sold_since": "2026-12-05"
+              "first_seen": "2026-09-12"
             }
           ],
           "image": "images/elsewhere--emaratiscents.jpg",
@@ -53135,8 +53135,7 @@
               "kind": "full",
               "ml": 100,
               "price": 20000,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-12-02"
+              "first_seen": "2026-07-19"
             }
           ],
           "image": "images/epic-man--emaratiscents.jpg",
@@ -65809,8 +65808,7 @@
               "kind": "full",
               "ml": 100,
               "price": 18000,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-03"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/gold-man--emaratiscents.jpg",
@@ -77709,7 +77707,8 @@
               "kind": "full",
               "ml": 200,
               "price": 5050,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-13"
             }
           ],
           "image": "images/imperial-valley--emaratiscents.jpg",
@@ -128887,8 +128886,7 @@
               "kind": "full",
               "ml": 100,
               "price": 24500,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-08"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/outlands--emaratiscents.jpg",
@@ -131416,8 +131414,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2750,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-02"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/pearl-musk--emaratiscents.jpg",
@@ -136326,9 +136323,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2250,
+              "price": 2150,
               "first_seen": "2026-07-18",
-              "sold_since": "2026-09-25"
+              "prev_price": 2250
             }
           ],
           "image": "images/private-velvet-rose--emaratiscents.jpg",
@@ -140368,8 +140365,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1850,
-              "first_seen": "2026-09-05",
-              "sold_since": "2026-12-07"
+              "first_seen": "2026-09-05"
             }
           ],
           "image": "images/ramad-oriental--emaratiscents.jpg",
@@ -142829,8 +142825,7 @@
               "kind": "full",
               "ml": 50,
               "price": 1550,
-              "first_seen": "2026-08-01",
-              "sold_since": "2026-12-12"
+              "first_seen": "2026-08-01"
             }
           ],
           "image": "images/reflection-elixir--emaratiscents.jpg",
@@ -157332,8 +157327,9 @@
             {
               "kind": "full",
               "ml": 75,
-              "price": 1700,
-              "first_seen": "2026-07-18"
+              "price": 1500,
+              "first_seen": "2026-07-18",
+              "prev_price": 1700
             }
           ],
           "image": "images/special-musk--emaratiscents.jpg",
@@ -160923,7 +160919,8 @@
               "kind": "full",
               "ml": 75,
               "price": 4500,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-13"
             }
           ],
           "image": "images/summer-musk-bundle--emaratiscents.jpg",
@@ -221542,8 +221539,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1450,
-              "first_seen": "2026-10-21",
-              "sold_since": "2026-12-09"
+              "first_seen": "2026-10-21"
             }
           ],
           "image": "images/very-vanilla--emaratiscents.jpg",
@@ -223587,7 +223583,8 @@
               "kind": "full",
               "ml": 100,
               "price": 2750,
-              "first_seen": "2026-10-31"
+              "first_seen": "2026-10-31",
+              "sold_since": "2026-12-13"
             }
           ],
           "image": "images/reef-31--emaratiscents.jpg",
@@ -237661,6 +237658,33 @@
         }
       ],
       "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "club-de-nuit-lite",
+      "name_ar": "Club De Nuit Élite",
+      "name_en": "Club De Nuit Élite",
+      "brand": "Armaf",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/club-de-nuit-lite.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 105,
+              "price": 2550,
+              "first_seen": "2026-12-13"
+            }
+          ],
+          "image": "images/club-de-nuit-lite--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/club-de-nuit-elite"
+        }
+      ],
+      "_hero_source": "emaratiscents"
     }
   ]
 }
