@@ -12380,7 +12380,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 195,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-13"
             },
             {
               "kind": "decant",
@@ -23073,8 +23074,9 @@
             {
               "kind": "leftover",
               "ml": 100,
-              "price": 2675,
+              "price": 2475,
               "first_seen": "2026-07-19",
+              "prev_price": 2675,
               "sold_since": "2026-07-19"
             },
             {
@@ -26671,7 +26673,7 @@
               "ml": 10,
               "price": 150,
               "first_seen": "2026-07-19",
-              "sold_since": "2026-12-12"
+              "sold_since": "2026-12-13"
             },
             {
               "kind": "decant",
@@ -26706,7 +26708,7 @@
               "ml": 200,
               "price": 2100,
               "first_seen": "2026-08-05",
-              "sold_since": "2026-12-12"
+              "sold_since": "2026-12-13"
             }
           ],
           "image": "images/blue-laverne-bakhur--og-perfume.jpg",
@@ -30757,8 +30759,7 @@
               "kind": "decant",
               "ml": 10,
               "price": 190,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-12-01"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "decant",
@@ -30766,6 +30767,12 @@
               "price": 550,
               "first_seen": "2026-07-19",
               "sold_since": "2026-11-20"
+            },
+            {
+              "kind": "leftover",
+              "ml": 50,
+              "price": 820,
+              "first_seen": "2026-12-13"
             },
             {
               "kind": "leftover",
@@ -36948,9 +36955,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 700,
+              "price": 675,
               "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
+              "prev_price": 700
             },
             {
               "kind": "full",
@@ -47473,8 +47480,7 @@
               "kind": "decant",
               "ml": 10,
               "price": 120,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-12-11"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "decant",
@@ -52266,7 +52272,8 @@
               "kind": "leftover",
               "ml": 50,
               "price": 825,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-13"
             },
             {
               "kind": "full",
@@ -57434,8 +57441,7 @@
               "kind": "decant",
               "ml": 10,
               "price": 170,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-12-06"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "leftover",
@@ -70429,7 +70435,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 175,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-13"
             },
             {
               "kind": "leftover",
@@ -70463,7 +70470,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1550,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-13"
             }
           ],
           "image": "images/hawas-for-him-black--og-perfume.jpg",
@@ -71447,7 +71455,8 @@
               "kind": "leftover",
               "ml": 45,
               "price": 875,
-              "first_seen": "2026-10-25"
+              "first_seen": "2026-10-25",
+              "sold_since": "2026-12-13"
             },
             {
               "kind": "leftover",
@@ -77750,8 +77759,7 @@
               "kind": "full",
               "ml": 200,
               "price": 4950,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-10-30"
+              "first_seen": "2026-07-19"
             }
           ],
           "image": "images/imperial-valley--og-perfume.jpg",
@@ -89119,8 +89127,8 @@
               "kind": "leftover",
               "ml": 30,
               "price": 360,
-              "first_seen": "2026-12-06",
-              "sold_since": "2026-12-06"
+              "first_seen": "2026-12-13",
+              "sold_since": "2026-12-13"
             },
             {
               "kind": "leftover",
@@ -92745,6 +92753,13 @@
               "sold_since": "2026-07-28"
             },
             {
+              "kind": "leftover",
+              "ml": 130,
+              "price": 3220,
+              "first_seen": "2026-12-13",
+              "sold_since": "2026-12-13"
+            },
+            {
               "kind": "full",
               "ml": 200,
               "price": 4950,
@@ -96149,6 +96164,12 @@
               "ml": 10,
               "price": 225,
               "first_seen": "2026-07-19"
+            },
+            {
+              "kind": "leftover",
+              "ml": 25,
+              "price": 485,
+              "first_seen": "2026-12-13"
             },
             {
               "kind": "full",
@@ -102235,6 +102256,13 @@
             },
             {
               "kind": "leftover",
+              "ml": 40,
+              "price": 960,
+              "first_seen": "2026-12-13",
+              "sold_since": "2026-12-13"
+            },
+            {
+              "kind": "leftover",
               "ml": 45,
               "price": 1058,
               "first_seen": "2026-11-26",
@@ -102258,7 +102286,8 @@
               "kind": "full",
               "ml": 100,
               "price": 2400,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-13"
             }
           ],
           "image": "images/lynked-freedom--og-perfume.jpg",
@@ -103233,8 +103262,7 @@
               "kind": "leftover",
               "ml": 30,
               "price": 1025,
-              "first_seen": "2026-12-11",
-              "sold_since": "2026-12-11"
+              "first_seen": "2026-12-11"
             },
             {
               "kind": "decant",
@@ -105904,6 +105932,20 @@
               "first_seen": "2026-07-19"
             },
             {
+              "kind": "leftover",
+              "ml": 20,
+              "price": 670,
+              "first_seen": "2026-12-13",
+              "sold_since": "2026-12-13"
+            },
+            {
+              "kind": "leftover",
+              "ml": 30,
+              "price": 2000,
+              "first_seen": "2026-12-13",
+              "sold_since": "2026-12-13"
+            },
+            {
               "kind": "decant",
               "ml": 30,
               "price": 525,
@@ -105935,7 +105977,7 @@
               "ml": 100,
               "price": 1600,
               "first_seen": "2026-07-19",
-              "sold_since": "2026-12-12"
+              "sold_since": "2026-12-13"
             }
           ],
           "image": "images/marwa--og-perfume.jpg",
@@ -111434,8 +111476,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1500,
+              "price": 1375,
               "first_seen": "2026-07-19",
+              "prev_price": 1500,
               "sold_since": "2026-07-19"
             },
             {
@@ -129737,7 +129780,8 @@
               "kind": "decant",
               "ml": 30,
               "price": 575,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-13"
             },
             {
               "kind": "leftover",
@@ -148360,7 +148404,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1650,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-13"
             }
           ],
           "image": "images/sawaar-vanille-blanc--og-perfume.jpg",
@@ -152950,8 +152995,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 950,
-              "first_seen": "2026-07-19"
+              "price": 925,
+              "first_seen": "2026-07-19",
+              "prev_price": 950
             },
             {
               "kind": "full",
@@ -162043,6 +162089,13 @@
               "sold_since": "2026-12-11"
             },
             {
+              "kind": "leftover",
+              "ml": 70,
+              "price": 1360,
+              "first_seen": "2026-12-13",
+              "sold_since": "2026-12-13"
+            },
+            {
               "kind": "full",
               "ml": 100,
               "price": 2200,
@@ -162054,7 +162107,7 @@
               "ml": 150,
               "price": 2900,
               "first_seen": "2026-07-31",
-              "sold_since": "2026-12-12"
+              "sold_since": "2026-12-13"
             }
           ],
           "image": "images/supremacy-not-only-intense--og-perfume.jpg",
@@ -174110,6 +174163,13 @@
               "sold_since": "2026-11-06"
             },
             {
+              "kind": "leftover",
+              "ml": 90,
+              "price": 1125,
+              "first_seen": "2026-12-13",
+              "sold_since": "2026-12-13"
+            },
+            {
               "kind": "full",
               "ml": 100,
               "price": 1250,
@@ -174366,7 +174426,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 200,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-13"
             },
             {
               "kind": "leftover",
@@ -226744,7 +226805,8 @@
               "kind": "leftover",
               "ml": 30,
               "price": 675,
-              "first_seen": "2026-12-11"
+              "first_seen": "2026-12-11",
+              "sold_since": "2026-12-13"
             },
             {
               "kind": "leftover",
@@ -234540,7 +234602,8 @@
               "kind": "full",
               "ml": 200,
               "price": 2000,
-              "first_seen": "2026-12-03"
+              "first_seen": "2026-12-03",
+              "sold_since": "2026-12-13"
             }
           ],
           "image": "images/punto-paris--og-perfume.jpg",
