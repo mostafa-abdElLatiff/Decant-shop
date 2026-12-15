@@ -3366,6 +3366,13 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 50,
+              "price": 13300,
+              "first_seen": "2026-12-15",
+              "sold_since": "2026-12-15"
+            },
+            {
+              "kind": "full",
               "ml": 100,
               "price": 20100,
               "first_seen": "2026-12-12",
@@ -3900,7 +3907,7 @@
               "price": 7800,
               "first_seen": "2026-10-14",
               "prev_price": 9100,
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             },
             {
               "kind": "full",
@@ -20397,7 +20404,7 @@
               "ml": 50,
               "price": 6700,
               "first_seen": "2026-10-12",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             },
             {
               "kind": "full",
@@ -20468,7 +20475,7 @@
               "price": 8800,
               "first_seen": "2026-10-18",
               "prev_price": 9300,
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             }
           ],
           "image": "images/bad-boy-cobalt-elixir--mazaya.jpg",
@@ -20689,7 +20696,7 @@
               "price": 6600,
               "first_seen": "2026-07-23",
               "prev_price": 7600,
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             }
           ],
           "image": "images/bad-boy-le-parfum-edp--mazaya.jpg",
@@ -28917,6 +28924,13 @@
           "name": "mazaya",
           "url": "https://mazaya.eg/",
           "offers": [
+            {
+              "kind": "full",
+              "ml": 50,
+              "price": 6100,
+              "first_seen": "2026-12-15",
+              "sold_since": "2026-12-15"
+            },
             {
               "kind": "full",
               "ml": 100,
@@ -39495,7 +39509,7 @@
               "ml": 100,
               "price": 29995,
               "first_seen": "2026-07-23",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             }
           ],
           "image": "images/creed--mazaya.jpg",
@@ -42489,14 +42503,14 @@
               "price": 5350,
               "first_seen": "2026-07-23",
               "prev_price": 6450,
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             },
             {
               "kind": "full",
               "ml": 200,
               "price": 8100,
               "first_seen": "2026-11-12",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             }
           ],
           "image": "images/defy-parfum--mazaya.jpg",
@@ -49702,7 +49716,7 @@
               "ml": 75,
               "price": 20000,
               "first_seen": "2026-07-23",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             }
           ],
           "image": "images/edp-palais-bourbon--mazaya.jpg",
@@ -54051,7 +54065,7 @@
               "ml": 50,
               "price": 5700,
               "first_seen": "2026-12-03",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             },
             {
               "kind": "full",
@@ -54209,8 +54223,7 @@
               "kind": "full",
               "ml": 100,
               "price": 9200,
-              "first_seen": "2026-07-23",
-              "sold_since": "2026-12-13"
+              "first_seen": "2026-07-23"
             },
             {
               "kind": "full",
@@ -62692,7 +62705,7 @@
               "ml": 100,
               "price": 15800,
               "first_seen": "2026-09-21",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             }
           ],
           "image": "images/ganymede--mazaya.jpg",
@@ -63888,7 +63901,7 @@
               "ml": 60,
               "price": 5955,
               "first_seen": "2026-12-11",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             },
             {
               "kind": "full",
@@ -64227,7 +64240,7 @@
               "ml": 100,
               "price": 8535,
               "first_seen": "2026-07-23",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             },
             {
               "kind": "full",
@@ -65622,7 +65635,7 @@
               "ml": 100,
               "price": 25500,
               "first_seen": "2026-07-23",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             }
           ],
           "image": "images/gold-immortals--mazaya.jpg",
@@ -79521,11 +79534,11 @@
               "ml": 100,
               "price": 8600,
               "first_seen": "2026-12-11",
-              "sold_since": "2026-12-11"
+              "sold_since": "2026-12-15"
             }
           ],
           "image": "images/invictus-elixir--mazaya.jpg",
-          "product_url": "https://mazaya.eg/en/invictus-elixir-men-perfume-100-ml"
+          "product_url": "https://mazaya.eg/en/invictus-elixir-50ml"
         }
       ],
       "_hero_source": "mazaya",
@@ -96873,7 +96886,7 @@
               "price": 30400,
               "first_seen": "2026-10-19",
               "prev_price": 39700,
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             }
           ],
           "image": "images/le-gemme-tygar--mazaya.jpg",
@@ -101710,10 +101723,17 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 50,
+              "price": 14200,
+              "first_seen": "2026-12-15",
+              "sold_since": "2026-12-15"
+            },
+            {
+              "kind": "full",
               "ml": 100,
               "price": 27900,
               "first_seen": "2026-07-23",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             }
           ],
           "image": "images/lust-in-paradise--mazaya.jpg",
@@ -103954,7 +103974,7 @@
               "ml": 100,
               "price": 10900,
               "first_seen": "2026-12-07",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             },
             {
               "kind": "full",
@@ -104003,7 +104023,7 @@
               "ml": 60,
               "price": 9450,
               "first_seen": "2026-10-19",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             },
             {
               "kind": "full",
@@ -104016,7 +104036,7 @@
               "ml": 150,
               "price": 15100,
               "first_seen": "2026-10-19",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             }
           ],
           "image": "images/man-in-black-le-parfum--mazaya.jpg",
@@ -104138,7 +104158,7 @@
               "ml": 100,
               "price": 10900,
               "first_seen": "2026-07-23",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             }
           ],
           "image": "images/man-rain-essence-edp--mazaya.jpg",
@@ -104306,7 +104326,7 @@
               "ml": 60,
               "price": 9450,
               "first_seen": "2026-10-19",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             },
             {
               "kind": "full",
@@ -104314,7 +104334,7 @@
               "price": 10900,
               "first_seen": "2026-07-23",
               "prev_price": 11100,
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             },
             {
               "kind": "full",
@@ -104322,7 +104342,7 @@
               "price": 13000,
               "first_seen": "2026-07-23",
               "prev_price": 15100,
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             }
           ],
           "image": "images/man-wood-essence--mazaya.jpg",
@@ -106888,7 +106908,8 @@
               "kind": "full",
               "ml": 100,
               "price": 23800,
-              "first_seen": "2026-07-29"
+              "first_seen": "2026-07-29",
+              "sold_since": "2026-12-15"
             }
           ],
           "image": "images/meant-to-be-seen--mazaya.jpg",
@@ -112396,8 +112417,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2332,
-              "first_seen": "2026-07-23",
-              "sold_since": "2026-11-30"
+              "first_seen": "2026-07-23"
             }
           ],
           "image": "images/musamam-white-intense-edp--mazaya.jpg",
@@ -123390,7 +123410,7 @@
               "ml": 88,
               "price": 22200,
               "first_seen": "2026-07-23",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             }
           ],
           "image": "images/oj-parfum--mazaya.jpg",
@@ -124735,7 +124755,7 @@
               "ml": 50,
               "price": 15100,
               "first_seen": "2026-11-05",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             },
             {
               "kind": "full",
@@ -128706,7 +128726,7 @@
               "ml": 100,
               "price": 30100,
               "first_seen": "2026-07-29",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             }
           ],
           "image": "images/outlands-essence-de-parfum--mazaya.jpg",
@@ -129913,14 +129933,14 @@
               "ml": 50,
               "price": 6500,
               "first_seen": "2026-12-04",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             },
             {
               "kind": "full",
               "ml": 100,
               "price": 8900,
               "first_seen": "2026-07-23",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             },
             {
               "kind": "full",
@@ -130746,7 +130766,7 @@
               "ml": 100,
               "price": 9050,
               "first_seen": "2026-11-13",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             },
             {
               "kind": "full",
@@ -134897,7 +134917,7 @@
               "ml": 50,
               "price": 7400,
               "first_seen": "2026-10-19",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             },
             {
               "kind": "full",
@@ -148489,7 +148509,7 @@
               "ml": 150,
               "price": 9300,
               "first_seen": "2026-12-05",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             }
           ],
           "image": "images/scandal-intense-men--mazaya.jpg",
@@ -157959,8 +157979,7 @@
               "kind": "full",
               "ml": 100,
               "price": 6460,
-              "first_seen": "2026-07-23",
-              "sold_since": "2026-12-08"
+              "first_seen": "2026-07-23"
             }
           ],
           "image": "images/spirit-of-valencia-1404--mazaya.jpg",
@@ -159946,8 +159965,7 @@
               "kind": "full",
               "ml": 100,
               "price": 7200,
-              "first_seen": "2026-07-23",
-              "sold_since": "2026-12-13"
+              "first_seen": "2026-07-23"
             }
           ],
           "image": "images/stronger-with-you-powerfully--mazaya.jpg",
@@ -166284,7 +166302,7 @@
               "price": 6100,
               "first_seen": "2026-07-23",
               "prev_price": 7500,
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             },
             {
               "kind": "full",
@@ -171630,14 +171648,14 @@
               "ml": 50,
               "price": 6700,
               "first_seen": "2026-07-23",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             },
             {
               "kind": "full",
               "ml": 100,
               "price": 7900,
-              "first_seen": "2026-08-27",
-              "sold_since": "2026-12-08"
+              "first_seen": "2026-12-15",
+              "sold_since": "2026-12-15"
             }
           ],
           "image": "images/uomo-born-in-roma-yellow-dream--mazaya.jpg",
@@ -174947,8 +174965,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2250,
-              "first_seen": "2026-12-01",
-              "sold_since": "2026-12-11"
+              "first_seen": "2026-12-01"
             }
           ],
           "image": "images/vanilla-wood--mazaya.jpg",
@@ -183115,14 +183132,14 @@
               "ml": 60,
               "price": 7000,
               "first_seen": "2026-08-23",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             },
             {
               "kind": "full",
               "ml": 100,
               "price": 8700,
               "first_seen": "2026-12-05",
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             },
             {
               "kind": "full",
@@ -183590,7 +183607,7 @@
               "price": 7800,
               "first_seen": "2026-07-23",
               "prev_price": 8200,
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             },
             {
               "kind": "full",
@@ -183598,7 +183615,7 @@
               "price": 8800,
               "first_seen": "2026-12-04",
               "prev_price": 9800,
-              "sold_since": "2026-12-14"
+              "sold_since": "2026-12-15"
             },
             {
               "kind": "full",
@@ -215466,8 +215483,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1150,
-              "first_seen": "2026-09-24",
-              "sold_since": "2026-11-05"
+              "first_seen": "2026-09-24"
             }
           ],
           "image": "images/elixir-intense-1605-eau-de-parfum--mazaya.jpg",
@@ -219407,14 +219423,13 @@
             {
               "kind": "full",
               "ml": 50,
-              "price": 6200,
+              "price": 6900,
               "first_seen": "2026-10-12",
-              "prev_price": 6900,
-              "sold_since": "2026-12-08"
+              "sold_since": "2026-12-15"
             }
           ],
           "image": "images/the-one-pour-homme-parfum--mazaya.jpg",
-          "product_url": "https://mazaya.eg/en/the-one-pour-homme-eau-de-parfum-50ml"
+          "product_url": "https://mazaya.eg/en/the-one-pour-homme-parfum-50ml"
         },
         {
           "name": "sniffz",
@@ -236978,8 +236993,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2350,
-              "first_seen": "2026-12-09",
-              "sold_since": "2026-12-09"
+              "first_seen": "2026-12-09"
             }
           ],
           "image": "images/spray-falsafat--mazaya.jpg",
@@ -237595,6 +237609,33 @@
         }
       ],
       "_hero_source": "sniffz"
+    },
+    {
+      "id": "contemporary-extreme-eau-de-toilette",
+      "name_ar": "CONTEMPORARY EXTREME EAU DE TOILETTE",
+      "name_en": "CONTEMPORARY EXTREME EAU DE TOILETTE",
+      "brand": "Police",
+      "category": "designer",
+      "dupe_of": [],
+      "image": "images/contemporary-extreme-eau-de-toilette.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "mazaya",
+          "url": "https://mazaya.eg/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1450,
+              "first_seen": "2026-12-15"
+            }
+          ],
+          "image": "images/contemporary-extreme-eau-de-toilette--mazaya.jpg",
+          "product_url": "https://mazaya.eg/en/contemporary-extreme-eau-de-toilette-100-ml"
+        }
+      ],
+      "_hero_source": "mazaya"
     }
   ]
 }
