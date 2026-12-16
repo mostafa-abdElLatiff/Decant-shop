@@ -5700,8 +5700,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 8250,
-              "first_seen": "2026-10-12"
+              "price": 7400,
+              "first_seen": "2026-10-12",
+              "prev_price": 8250
             }
           ],
           "image": "images/al-fareed--eldesoki-fragrances.jpg",
@@ -15630,7 +15631,8 @@
               "kind": "leftover",
               "ml": 100,
               "price": 1150,
-              "first_seen": "2026-09-02"
+              "first_seen": "2026-09-02",
+              "sold_since": "2026-12-16"
             }
           ],
           "image": "images/arrogate-pink-diva--eldesoki-fragrances.jpg",
@@ -16682,8 +16684,7 @@
               "kind": "decant",
               "ml": 10,
               "price": 145,
-              "first_seen": "2026-07-18",
-              "prev_price": 150
+              "first_seen": "2026-07-18"
             },
             {
               "kind": "leftover",
@@ -16695,8 +16696,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1175,
-              "first_seen": "2026-07-18",
-              "prev_price": 1200
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/asad-bourbon--eldesoki-fragrances.jpg",
@@ -16993,7 +16993,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 150,
-              "first_seen": "2026-09-05"
+              "first_seen": "2026-09-05",
+              "sold_since": "2026-12-16"
             },
             {
               "kind": "leftover",
@@ -18875,8 +18876,7 @@
               "kind": "full",
               "ml": 150,
               "price": 1500,
-              "first_seen": "2026-07-18",
-              "prev_price": 1900
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/aura-35-assaf--eldesoki-fragrances.jpg",
@@ -35355,13 +35355,6 @@
           "url": "https://eldesoki-fragrances.com/",
           "offers": [
             {
-              "kind": "decant",
-              "ml": 10,
-              "price": 200,
-              "first_seen": "2026-07-26",
-              "sold_since": "2026-12-09"
-            },
-            {
               "kind": "leftover",
               "ml": 50,
               "price": 1225,
@@ -39503,8 +39496,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1450,
-              "first_seen": "2026-07-18"
+              "price": 1325,
+              "first_seen": "2026-07-18",
+              "prev_price": 1450
             }
           ],
           "image": "images/cream-velvet-khadlaj--eldesoki-fragrances.jpg",
@@ -41524,8 +41518,7 @@
               "kind": "full",
               "ml": 200,
               "price": 1550,
-              "first_seen": "2026-07-19",
-              "prev_price": 1575
+              "first_seen": "2026-07-19"
             }
           ],
           "image": "images/dangerous-arrogate--eldesoki-fragrances.jpg",
@@ -46242,8 +46235,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1550,
-              "first_seen": "2026-07-19",
-              "prev_price": 1750
+              "first_seen": "2026-07-19"
             }
           ],
           "image": "images/dominican-tobacco--eldesoki-fragrances.jpg",
@@ -61222,8 +61214,9 @@
             {
               "kind": "full",
               "ml": 200,
-              "price": 1900,
-              "first_seen": "2026-11-18"
+              "price": 1775,
+              "first_seen": "2026-11-18",
+              "prev_price": 1900
             }
           ],
           "image": "images/frankel-blue-elixir--eldesoki-fragrances.jpg",
@@ -62226,8 +62219,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1550,
-              "first_seen": "2026-07-18",
-              "prev_price": 1700
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/french-tobacco--eldesoki-fragrances.jpg",
@@ -66656,8 +66648,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1550,
-              "first_seen": "2026-11-11",
-              "prev_price": 1700
+              "first_seen": "2026-11-11"
             }
           ],
           "image": "images/greek-tobacco--eldesoki-fragrances.jpg",
@@ -70855,12 +70846,13 @@
               "kind": "leftover",
               "ml": 50,
               "price": 875,
-              "first_seen": "2026-09-05"
+              "first_seen": "2026-09-05",
+              "sold_since": "2026-12-16"
             },
             {
               "kind": "full",
               "ml": 100,
-              "price": 1500,
+              "price": 1675,
               "first_seen": "2026-07-18"
             }
           ],
@@ -71443,7 +71435,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1600,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-16"
             }
           ],
           "image": "images/hawas-kobra-rasasi--eldesoki-fragrances.jpg",
@@ -108476,8 +108469,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1750,
-              "first_seen": "2026-07-18"
+              "price": 1700,
+              "first_seen": "2026-07-18",
+              "prev_price": 1750
             }
           ],
           "image": "images/mexican-tobacco--eldesoki-fragrances.jpg",
@@ -136637,7 +136631,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1725,
+              "price": 1800,
               "first_seen": "2026-07-18"
             }
           ],
@@ -139828,7 +139822,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 150,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-16"
             }
           ],
           "image": "images/queen-rose--eldesoki-fragrances.jpg",
@@ -155115,8 +155110,7 @@
               "kind": "full",
               "ml": 100,
               "price": 650,
-              "first_seen": "2026-07-18",
-              "prev_price": 725
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/silk-musk--eldesoki-fragrances.jpg",
@@ -176090,8 +176084,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1650,
-              "first_seen": "2026-09-02"
+              "price": 1575,
+              "first_seen": "2026-09-02",
+              "prev_price": 1650
             }
           ],
           "image": "images/vanilla-voyage-maison-asrar--eldesoki-fragrances.jpg",
@@ -176987,8 +176982,7 @@
               "kind": "full",
               "ml": 100,
               "price": 675,
-              "first_seen": "2026-07-18",
-              "prev_price": 725
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/venti-absolu--eldesoki-fragrances.jpg",
@@ -181705,8 +181699,7 @@
               "kind": "full",
               "ml": 150,
               "price": 1600,
-              "first_seen": "2026-07-18",
-              "prev_price": 1700
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/white-regent-diamond--eldesoki-fragrances.jpg",
@@ -182330,8 +182323,7 @@
               "kind": "full",
               "ml": 200,
               "price": 1675,
-              "first_seen": "2026-09-30",
-              "prev_price": 1975
+              "first_seen": "2026-09-30"
             }
           ],
           "image": "images/wild-colt-boss--eldesoki-fragrances.jpg",
@@ -196197,8 +196189,7 @@
               "kind": "full",
               "ml": 200,
               "price": 1475,
-              "first_seen": "2026-09-19",
-              "prev_price": 1700
+              "first_seen": "2026-09-19"
             }
           ],
           "image": "images/hook-blue--eldesoki-fragrances.jpg",
@@ -211698,13 +211689,6 @@
           "url": "https://eldesoki-fragrances.com/",
           "offers": [
             {
-              "kind": "decant",
-              "ml": 10,
-              "price": 180,
-              "first_seen": "2026-10-27",
-              "sold_since": "2026-12-09"
-            },
-            {
               "kind": "leftover",
               "ml": 50,
               "price": 950,
@@ -227077,8 +227061,7 @@
               "kind": "full",
               "ml": 200,
               "price": 1550,
-              "first_seen": "2026-11-11",
-              "prev_price": 1575
+              "first_seen": "2026-11-11"
             }
           ],
           "image": "images/frankel-black-out-assaf--eldesoki-fragrances.jpg",
