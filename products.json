@@ -105948,8 +105948,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1900,
-              "first_seen": "2026-07-25",
-              "prev_price": 2000
+              "first_seen": "2026-07-25"
             }
           ],
           "image": "images/marmara--dar-elarabia.jpg",
@@ -208554,8 +208553,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1500,
-              "first_seen": "2026-11-09",
-              "sold_since": "2026-12-06"
+              "first_seen": "2026-11-09"
             }
           ],
           "image": "images/cedrus-blanc--dar-elarabia.jpg",
@@ -223872,8 +223870,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1950,
-              "first_seen": "2026-10-26"
+              "price": 1900,
+              "first_seen": "2026-10-26",
+              "prev_price": 1950
             }
           ],
           "image": "images/spirito-ignite--dar-elarabia.jpg",
@@ -232516,7 +232515,8 @@
               "kind": "full",
               "ml": 100,
               "price": 3200,
-              "first_seen": "2026-11-24"
+              "first_seen": "2026-11-24",
+              "sold_since": "2026-12-16"
             }
           ],
           "image": "images/hersh-luxury--dar-elarabia.jpg",
@@ -234647,7 +234647,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1900,
-              "first_seen": "2026-12-02"
+              "first_seen": "2026-12-02",
+              "sold_since": "2026-12-16"
             }
           ],
           "image": "images/ainaak--dar-elarabia.jpg",
@@ -234701,7 +234702,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1950,
-              "first_seen": "2026-12-02"
+              "first_seen": "2026-12-02",
+              "sold_since": "2026-12-16"
             }
           ],
           "image": "images/ighraa--dar-elarabia.jpg",
