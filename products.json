@@ -5592,7 +5592,8 @@
               "kind": "full",
               "ml": 75,
               "price": 1700,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-16"
             }
           ],
           "image": "images/al-fajr-musk--emaratiscents.jpg",
@@ -6132,8 +6133,7 @@
               "kind": "full",
               "ml": 75,
               "price": 1450,
-              "first_seen": "2026-07-18",
-              "prev_price": 1700
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/al-lail-musk--emaratiscents.jpg",
@@ -6855,9 +6855,9 @@
             {
               "kind": "full",
               "ml": 75,
-              "price": 2250,
+              "price": 2150,
               "first_seen": "2026-07-18",
-              "sold_since": "2026-10-09"
+              "prev_price": 2250
             }
           ],
           "image": "images/al-rumaan-musk--emaratiscents.jpg",
@@ -18629,13 +18629,6 @@
               "price": 2250,
               "first_seen": "2026-12-09",
               "sold_since": "2026-12-14"
-            },
-            {
-              "kind": "full",
-              "ml": 150,
-              "price": 2250,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-09"
             }
           ],
           "image": "images/attacks--emaratiscents.jpg",
@@ -26734,7 +26727,8 @@
               "kind": "full",
               "ml": 100,
               "price": 2000,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-16"
             }
           ],
           "image": "images/blue-laverne--emaratiscents.jpg",
@@ -35838,11 +35832,18 @@
               "kind": "full",
               "ml": 150,
               "price": 2850,
-              "first_seen": "2026-10-26"
+              "first_seen": "2026-10-26",
+              "sold_since": "2026-12-16"
+            },
+            {
+              "kind": "full",
+              "ml": 200,
+              "price": 3250,
+              "first_seen": "2026-12-16"
             }
           ],
           "image": "images/club-de-nuit-intense-man-edp--emaratiscents.jpg",
-          "product_url": "https://emaratiscents.com/products/club-de-nuit-intense-man-edp-150-ml"
+          "product_url": "https://emaratiscents.com/products/club-de-nuit-intense-man-edp-200-ml"
         },
         {
           "name": "feel22",
@@ -35879,8 +35880,7 @@
               "kind": "full",
               "ml": 105,
               "price": 3850,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-15"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/club-de-nuit-intense-man-limited-edition--emaratiscents.jpg",
@@ -35981,7 +35981,8 @@
               "kind": "full",
               "ml": 100,
               "price": 2300,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-16"
             }
           ],
           "image": "images/club-de-nuit-lion-heart--emaratiscents.jpg",
@@ -36712,8 +36713,7 @@
               "kind": "full",
               "ml": 105,
               "price": 1950,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-02"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/club-de-nuit-urban-man-elixir--emaratiscents.jpg",
@@ -53314,7 +53314,8 @@
               "kind": "full",
               "ml": 100,
               "price": 20000,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-16"
             }
           ],
           "image": "images/epic-man--emaratiscents.jpg",
@@ -55348,9 +55349,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1950,
+              "price": 1850,
               "first_seen": "2026-07-18",
-              "sold_since": "2026-10-26"
+              "prev_price": 1950
             }
           ],
           "image": "images/eternal-vanille--emaratiscents.jpg",
@@ -87687,8 +87688,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2350,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-10-09"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/khamrah-gift-set--emaratiscents.jpg",
@@ -112984,8 +112984,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2150,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-15"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/musamam-black-intense--emaratiscents.jpg",
@@ -122455,8 +122454,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1550,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-10-06"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/odyssey-aqua--emaratiscents.jpg",
@@ -123916,8 +123914,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1550,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-15"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/odyssey-toffee-coffee--emaratiscents.jpg",
@@ -146860,8 +146857,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1750,
-              "first_seen": "2026-08-11",
-              "sold_since": "2026-12-14"
+              "first_seen": "2026-08-11"
             }
           ],
           "image": "images/royal-blend-sequoia--emaratiscents.jpg",
@@ -151492,7 +151488,8 @@
               "kind": "full",
               "ml": 75,
               "price": 2800,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-16"
             }
           ],
           "image": "images/shaghaf-amber-infusion--emaratiscents.jpg",
@@ -167767,8 +167764,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1700,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-10-27"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/the-story-sport-le-bonheur--emaratiscents.jpg",
@@ -179941,7 +179937,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1850,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-16"
             }
           ],
           "image": "images/vulcan-feu--emaratiscents.jpg",
@@ -208414,7 +208411,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1650,
+              "price": 1750,
               "first_seen": "2026-11-04"
             }
           ],
@@ -219919,8 +219916,7 @@
               "kind": "full",
               "ml": 100,
               "price": 3200,
-              "first_seen": "2026-12-03",
-              "sold_since": "2026-12-15"
+              "first_seen": "2026-12-03"
             }
           ],
           "image": "images/wasm-al-oud--emaratiscents.jpg",
@@ -242299,6 +242295,61 @@
         }
       ],
       "_hero_source": "sniffz"
+    },
+    {
+      "id": "amazonica",
+      "name_ar": "Amazonica",
+      "name_en": "Amazonica",
+      "brand": "Rayhaan",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/amazonica.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1750,
+              "first_seen": "2026-12-16"
+            }
+          ],
+          "image": "images/amazonica--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/amazonica"
+        }
+      ],
+      "_hero_source": "emaratiscents"
+    },
+    {
+      "id": "sparta-legend",
+      "name_ar": "Sparta Legend",
+      "name_en": "Sparta Legend",
+      "brand": "Le Falcone",
+      "category": "niche",
+      "dupe_of": [],
+      "image": "images/sparta-legend.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1450,
+              "first_seen": "2026-12-16",
+              "sold_since": "2026-12-16"
+            }
+          ],
+          "image": "images/sparta-legend--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/sparta-legend"
+        }
+      ],
+      "_hero_source": "emaratiscents"
     }
   ]
 }
