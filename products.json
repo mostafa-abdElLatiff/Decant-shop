@@ -114068,7 +114068,8 @@
               "kind": "leftover",
               "ml": 45,
               "price": 365,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-16"
             },
             {
               "kind": "full",
@@ -123785,7 +123786,8 @@
               "kind": "leftover",
               "ml": 50,
               "price": 690,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-16"
             },
             {
               "kind": "full",
@@ -139958,7 +139960,8 @@
               "kind": "leftover",
               "ml": 100,
               "price": 1025,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-16"
             },
             {
               "kind": "full",
@@ -158437,10 +158440,16 @@
             },
             {
               "kind": "leftover",
+              "ml": 35,
+              "price": 835,
+              "first_seen": "2026-12-16",
+              "sold_since": "2026-12-16"
+            },
+            {
+              "kind": "leftover",
               "ml": 40,
-              "price": 875,
-              "first_seen": "2026-07-20",
-              "sold_since": "2026-10-11"
+              "price": 950,
+              "first_seen": "2026-07-20"
             },
             {
               "kind": "full",
@@ -183837,8 +183846,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1110,
+              "price": 1040,
               "first_seen": "2026-07-19",
+              "prev_price": 1110,
               "sold_since": "2026-10-22"
             },
             {
@@ -186055,7 +186065,8 @@
               "kind": "leftover",
               "ml": 40,
               "price": 720,
-              "first_seen": "2026-11-24"
+              "first_seen": "2026-11-24",
+              "sold_since": "2026-12-16"
             },
             {
               "kind": "leftover",
@@ -208489,7 +208500,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1500,
-              "first_seen": "2026-09-01"
+              "first_seen": "2026-09-01",
+              "sold_since": "2026-12-16"
             }
           ],
           "image": "images/cedrus-blanc--og-perfume.jpg",
@@ -227972,7 +227984,8 @@
               "kind": "leftover",
               "ml": 40,
               "price": 900,
-              "first_seen": "2026-11-29"
+              "first_seen": "2026-11-29",
+              "sold_since": "2026-12-16"
             },
             {
               "kind": "leftover",
@@ -231700,7 +231713,8 @@
               "kind": "leftover",
               "ml": 50,
               "price": 825,
-              "first_seen": "2026-12-08"
+              "first_seen": "2026-12-08",
+              "sold_since": "2026-12-16"
             },
             {
               "kind": "full",
