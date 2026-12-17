@@ -100954,22 +100954,19 @@
               "kind": "decant",
               "ml": 3,
               "price": 160,
-              "first_seen": "2026-01-01",
-              "prev_price": 175
+              "first_seen": "2026-01-01"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 210,
-              "first_seen": "2026-01-01",
-              "prev_price": 230
+              "first_seen": "2026-01-01"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 320,
-              "first_seen": "2026-01-01",
-              "prev_price": 350
+              "first_seen": "2026-01-01"
             }
           ],
           "image": "images/liquid-brun-limited-edition--sniffz.jpg",
@@ -178622,7 +178619,8 @@
               "kind": "decant",
               "ml": 3,
               "price": 165,
-              "first_seen": "2026-09-30"
+              "first_seen": "2026-09-30",
+              "sold_since": "2026-12-17"
             },
             {
               "kind": "decant",
