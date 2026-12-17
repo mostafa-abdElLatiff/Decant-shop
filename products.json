@@ -32982,6 +32982,32 @@
           ],
           "image": "images/champion-turquoise--emaratiscents.jpg",
           "product_url": "https://emaratiscents.com/products/champion-200-ml"
+        },
+        {
+          "name": "og-perfume",
+          "url": "https://og-perfume.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 160,
+              "first_seen": "2026-12-17"
+            },
+            {
+              "kind": "decant",
+              "ml": 30,
+              "price": 425,
+              "first_seen": "2026-12-17"
+            },
+            {
+              "kind": "full",
+              "ml": 150,
+              "price": 1950,
+              "first_seen": "2026-12-17"
+            }
+          ],
+          "image": "images/champion-turquoise--og-perfume.jpg",
+          "product_url": "https://og-perfume.com/products/champion-turquoise"
         }
       ],
       "_hero_source": "emaratiscents",
@@ -100531,7 +100557,8 @@
               "kind": "leftover",
               "ml": 40,
               "price": 520,
-              "first_seen": "2026-12-15"
+              "first_seen": "2026-12-15",
+              "sold_since": "2026-12-17"
             },
             {
               "kind": "leftover",
@@ -149210,7 +149237,8 @@
               "kind": "leftover",
               "ml": 40,
               "price": 660,
-              "first_seen": "2026-12-15"
+              "first_seen": "2026-12-15",
+              "sold_since": "2026-12-17"
             },
             {
               "kind": "leftover",
@@ -226360,7 +226388,8 @@
               "kind": "leftover",
               "ml": 40,
               "price": 700,
-              "first_seen": "2026-12-16"
+              "first_seen": "2026-12-16",
+              "sold_since": "2026-12-17"
             },
             {
               "kind": "leftover",
@@ -235690,6 +235719,13 @@
               "price": 900,
               "first_seen": "2026-12-13",
               "sold_since": "2026-12-13"
+            },
+            {
+              "kind": "leftover",
+              "ml": 110,
+              "price": 1100,
+              "first_seen": "2026-12-17",
+              "sold_since": "2026-12-17"
             },
             {
               "kind": "full",
