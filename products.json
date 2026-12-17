@@ -9709,22 +9709,19 @@
               "kind": "decant",
               "ml": 3,
               "price": 100,
-              "first_seen": "2026-01-01",
-              "sold_since": "2026-11-28"
+              "first_seen": "2026-01-01"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 135,
-              "first_seen": "2026-01-01",
-              "sold_since": "2026-11-28"
+              "first_seen": "2026-01-01"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 210,
-              "first_seen": "2026-01-01",
-              "sold_since": "2026-11-27"
+              "first_seen": "2026-01-01"
             }
           ],
           "image": "images/ameer-al-oudh-intense-oud--sniffz.jpg",
@@ -19341,7 +19338,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 230,
-              "first_seen": "2026-01-01"
+              "first_seen": "2026-01-01",
+              "sold_since": "2026-12-17"
             }
           ],
           "image": "images/aura-pegasus--sniffz.jpg",
@@ -24417,22 +24415,19 @@
               "kind": "decant",
               "ml": 3,
               "price": 110,
-              "first_seen": "2026-08-05",
-              "sold_since": "2026-12-14"
+              "first_seen": "2026-08-05"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 145,
-              "first_seen": "2026-08-05",
-              "sold_since": "2026-12-14"
+              "first_seen": "2026-08-05"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 220,
-              "first_seen": "2026-08-05",
-              "sold_since": "2026-12-13"
+              "first_seen": "2026-08-05"
             },
             {
               "kind": "full",
@@ -56509,6 +56504,32 @@
           ],
           "image": "images/exotic-rose--og-perfume.jpg",
           "product_url": "https://og-perfume.com/products/exotic-rose-french-avenue"
+        },
+        {
+          "name": "sniffz",
+          "url": "https://sniffz-eg.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 3,
+              "price": 115,
+              "first_seen": "2026-12-17"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 150,
+              "first_seen": "2026-12-17"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 230,
+              "first_seen": "2026-12-17"
+            }
+          ],
+          "image": "images/exotic-rose--sniffz.jpg",
+          "product_url": "https://sniffz-eg.com/products/french-avenue-exotic-rose"
         }
       ],
       "_hero_source": "og-perfume",
@@ -86130,8 +86151,7 @@
               "kind": "decant",
               "ml": 10,
               "price": 250,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-12-12"
+              "first_seen": "2026-07-19"
             }
           ],
           "image": "images/kayaan-classic--sniffz.jpg",
@@ -89438,8 +89458,7 @@
               "kind": "decant",
               "ml": 5,
               "price": 140,
-              "first_seen": "2026-08-05",
-              "sold_since": "2026-12-17"
+              "first_seen": "2026-08-05"
             },
             {
               "kind": "decant",
@@ -100748,8 +100767,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1850,
-              "first_seen": "2026-01-01",
-              "sold_since": "2026-12-16"
+              "first_seen": "2026-01-01"
             }
           ],
           "image": "images/liquid-brun--sniffz.jpg",
@@ -100932,27 +100950,23 @@
             {
               "kind": "decant",
               "ml": 3,
-              "price": 175,
-              "first_seen": "2026-01-01"
+              "price": 160,
+              "first_seen": "2026-01-01",
+              "prev_price": 175
             },
             {
               "kind": "decant",
               "ml": 5,
-              "price": 230,
-              "first_seen": "2026-01-01"
+              "price": 210,
+              "first_seen": "2026-01-01",
+              "prev_price": 230
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 350,
-              "first_seen": "2026-01-01"
-            },
-            {
-              "kind": "full",
-              "ml": 150,
-              "price": 2900,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
+              "price": 320,
+              "first_seen": "2026-01-01",
+              "prev_price": 350
             }
           ],
           "image": "images/liquid-brun-limited-edition--sniffz.jpg",
@@ -121238,7 +121252,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 180,
-              "first_seen": "2026-08-17"
+              "first_seen": "2026-08-17",
+              "sold_since": "2026-12-17"
             },
             {
               "kind": "full",
@@ -160955,8 +160970,7 @@
               "kind": "decant",
               "ml": 10,
               "price": 600,
-              "first_seen": "2026-12-02",
-              "sold_since": "2026-12-17"
+              "first_seen": "2026-12-02"
             },
             {
               "kind": "full",
@@ -165170,22 +165184,19 @@
               "kind": "decant",
               "ml": 3,
               "price": 130,
-              "first_seen": "2026-09-05",
-              "sold_since": "2026-12-10"
+              "first_seen": "2026-09-05"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 170,
-              "first_seen": "2026-09-05",
-              "sold_since": "2026-12-10"
+              "first_seen": "2026-09-05"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 260,
-              "first_seen": "2026-09-05",
-              "sold_since": "2026-12-10"
+              "first_seen": "2026-09-05"
             }
           ],
           "image": "images/terra-rayhaan--sniffz.jpg",
@@ -168141,22 +168152,19 @@
               "kind": "decant",
               "ml": 3,
               "price": 150,
-              "first_seen": "2026-08-23",
-              "sold_since": "2026-12-09"
+              "first_seen": "2026-08-23"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 195,
-              "first_seen": "2026-08-23",
-              "sold_since": "2026-12-08"
+              "first_seen": "2026-08-23"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 300,
-              "first_seen": "2026-08-23",
-              "sold_since": "2026-12-07"
+              "first_seen": "2026-08-23"
             }
           ],
           "image": "images/thriller--sniffz.jpg",
@@ -205994,6 +206002,32 @@
           ],
           "image": "images/hawas-gold-digger--roseperfume.jpg",
           "product_url": "https://roseperfume.online/products/hawas-gold-digger-100ml-eau-de-parfum-rasasi"
+        },
+        {
+          "name": "sniffz",
+          "url": "https://sniffz-eg.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 3,
+              "price": 140,
+              "first_seen": "2026-12-17"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 185,
+              "first_seen": "2026-12-17"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 280,
+              "first_seen": "2026-12-17"
+            }
+          ],
+          "image": "images/hawas-gold-digger--sniffz.jpg",
+          "product_url": "https://sniffz-eg.com/products/rasasi-hawas-gold-digger"
         }
       ],
       "_hero_source": "emaratiscents"
@@ -209087,6 +209121,32 @@
           ],
           "image": "images/qasida-sahm--dar-elarabia.jpg",
           "product_url": "https://darelarabia.com/products/qasida-sahm"
+        },
+        {
+          "name": "sniffz",
+          "url": "https://sniffz-eg.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 3,
+              "price": 125,
+              "first_seen": "2026-12-17"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 165,
+              "first_seen": "2026-12-17"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 250,
+              "first_seen": "2026-12-17"
+            }
+          ],
+          "image": "images/qasida-sahm--sniffz.jpg",
+          "product_url": "https://sniffz-eg.com/products/fann-qasida-sahm-195ml-with-box"
         }
       ],
       "_hero_source": "dar.elarabia"
