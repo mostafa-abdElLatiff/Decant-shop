@@ -21533,7 +21533,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1150,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-17"
             }
           ],
           "image": "images/bahar-al-arab-almas--eldesoki-fragrances.jpg",
@@ -131364,8 +131365,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1200,
-              "first_seen": "2026-07-18"
+              "price": 975,
+              "first_seen": "2026-07-18",
+              "prev_price": 1200
             }
           ],
           "image": "images/parma--eldesoki-fragrances.jpg",
@@ -140920,7 +140922,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 200,
-              "first_seen": "2026-09-20"
+              "first_seen": "2026-09-20",
+              "sold_since": "2026-12-17"
             },
             {
               "kind": "leftover",
