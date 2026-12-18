@@ -15772,7 +15772,8 @@
               "kind": "decant",
               "ml": 5,
               "price": 140,
-              "first_seen": "2026-07-20"
+              "first_seen": "2026-07-20",
+              "sold_since": "2026-12-18"
             },
             {
               "kind": "decant",
@@ -103462,7 +103463,8 @@
               "kind": "decant",
               "ml": 5,
               "price": 130,
-              "first_seen": "2026-07-20"
+              "first_seen": "2026-07-20",
+              "sold_since": "2026-12-18"
             },
             {
               "kind": "decant",
@@ -242908,6 +242910,61 @@
         }
       ],
       "_hero_source": "feel22"
+    },
+    {
+      "id": "uomo-intense-stallion-53-by-emper-100ml-20ml",
+      "name_ar": "",
+      "name_en": "Uomo Intense Stallion 53 by Emper (100ml + 20ml)",
+      "brand": "Emper",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/uomo-intense-stallion-53-by-emper-100ml-20ml.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "roseperfume",
+          "url": "https://roseperfume.online/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 900,
+              "first_seen": "2026-12-18",
+              "sold_since": "2026-12-18"
+            }
+          ],
+          "image": "images/uomo-intense-stallion-53-by-emper-100ml-20ml--roseperfume.jpg",
+          "product_url": "https://roseperfume.online/products/uomo-intense-stallion-53-by-emper-100ml-20ml"
+        }
+      ],
+      "_hero_source": "roseperfume"
+    },
+    {
+      "id": "emper-club-09-by-stallion-53-edp-100ml-20ml",
+      "name_ar": "",
+      "name_en": "Emper Club 09 by Stallion 53 EDP (100ml + 20ml)",
+      "brand": "Emper",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/emper-club-09-by-stallion-53-edp-100ml-20ml.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "roseperfume",
+          "url": "https://roseperfume.online/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 900,
+              "first_seen": "2026-12-18"
+            }
+          ],
+          "image": "images/emper-club-09-by-stallion-53-edp-100ml-20ml--roseperfume.jpg",
+          "product_url": "https://roseperfume.online/products/emper-club-09-by-stallion-53-edp-100ml-20ml"
+        }
+      ],
+      "_hero_source": "roseperfume"
     }
   ]
 }
