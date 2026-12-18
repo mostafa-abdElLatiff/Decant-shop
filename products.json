@@ -57818,7 +57818,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 200,
-              "first_seen": "2026-11-11"
+              "first_seen": "2026-11-11",
+              "sold_since": "2026-12-18"
             },
             {
               "kind": "full",
@@ -89432,13 +89433,15 @@
               "kind": "decant",
               "ml": 3,
               "price": 105,
-              "first_seen": "2026-08-05"
+              "first_seen": "2026-08-05",
+              "sold_since": "2026-12-18"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 140,
-              "first_seen": "2026-08-05"
+              "first_seen": "2026-08-05",
+              "sold_since": "2026-12-18"
             },
             {
               "kind": "decant",
@@ -160513,6 +160516,24 @@
           "url": "https://sniffz-eg.com/",
           "offers": [
             {
+              "kind": "decant",
+              "ml": 3,
+              "price": 300,
+              "first_seen": "2026-12-18"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 410,
+              "first_seen": "2026-12-18"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 650,
+              "first_seen": "2026-12-18"
+            },
+            {
               "kind": "full",
               "ml": 100,
               "price": 5500,
@@ -160520,7 +160541,7 @@
             }
           ],
           "image": "images/stronger-with-you-absolutely--sniffz.jpg",
-          "product_url": "https://sniffz-eg.com/products/armani-stronger-with-you-absolutely-copy"
+          "product_url": "https://sniffz-eg.com/products/armani-stronger-with-you-absolutely"
         },
         {
           "name": "Ahmed Abdel Kareem",
@@ -242676,7 +242697,8 @@
               "kind": "decant",
               "ml": 5,
               "price": 260,
-              "first_seen": "2026-12-16"
+              "first_seen": "2026-12-16",
+              "sold_since": "2026-12-18"
             },
             {
               "kind": "decant",
@@ -243397,6 +243419,45 @@
           "product_url": "https://roseperfume.online/products/intenso-stallion-53-by-emper-edp-100ml-20ml"
         }
       ]
+    },
+    {
+      "id": "pendora-boozy-cherry",
+      "name_ar": "",
+      "name_en": "Pendora Boozy Cherry",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/pendora-boozy-cherry.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "sniffz",
+          "url": "https://sniffz-eg.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 3,
+              "price": 75,
+              "first_seen": "2026-12-18"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 97,
+              "first_seen": "2026-12-18"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 150,
+              "first_seen": "2026-12-18"
+            }
+          ],
+          "image": "images/pendora-boozy-cherry--sniffz.jpg",
+          "product_url": "https://sniffz-eg.com/products/pendora-boozy-cherry"
+        }
+      ],
+      "_hero_source": "sniffz"
     }
   ]
 }
