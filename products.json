@@ -24234,7 +24234,8 @@
               "kind": "decant",
               "ml": 30,
               "price": 575,
-              "first_seen": "2026-12-14"
+              "first_seen": "2026-12-14",
+              "sold_since": "2026-12-19"
             },
             {
               "kind": "full",
@@ -138866,6 +138867,12 @@
               "first_seen": "2026-07-19"
             },
             {
+              "kind": "leftover",
+              "ml": 70,
+              "price": 770,
+              "first_seen": "2026-12-19"
+            },
+            {
               "kind": "full",
               "ml": 150,
               "price": 1650,
@@ -149260,7 +149267,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 200,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-19"
             },
             {
               "kind": "decant",
@@ -158486,7 +158494,8 @@
               "kind": "leftover",
               "ml": 40,
               "price": 950,
-              "first_seen": "2026-07-20"
+              "first_seen": "2026-07-20",
+              "sold_since": "2026-12-19"
             },
             {
               "kind": "full",
@@ -237617,6 +237626,13 @@
               "price": 660,
               "first_seen": "2026-12-08",
               "sold_since": "2026-12-09"
+            },
+            {
+              "kind": "leftover",
+              "ml": 50,
+              "price": 825,
+              "first_seen": "2026-12-19",
+              "sold_since": "2026-12-19"
             },
             {
               "kind": "full",
