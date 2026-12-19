@@ -9989,8 +9989,7 @@
               "kind": "full",
               "ml": 75,
               "price": 2230,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-06"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/amethyst-khozam--emaratiscents.jpg",
@@ -12331,8 +12330,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2550,
-              "first_seen": "2026-09-29",
-              "sold_since": "2026-11-24"
+              "first_seen": "2026-09-29"
             }
           ],
           "image": "images/arabian-knight-silver--emaratiscents.jpg",
@@ -100992,7 +100990,8 @@
               "kind": "full",
               "ml": 150,
               "price": 2550,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-19"
             }
           ],
           "image": "images/liquid-brun-limited-edition--emaratiscents.jpg",
@@ -152804,9 +152803,8 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1400,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-11-05"
+              "price": 1500,
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/sharaf-divine--emaratiscents.jpg",
@@ -176263,8 +176261,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2150,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-03"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/vanilla-wood--emaratiscents.jpg",
@@ -218666,8 +218663,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2450,
-              "first_seen": "2026-09-29",
-              "sold_since": "2026-12-08"
+              "first_seen": "2026-09-29"
             }
           ],
           "image": "images/asrar--emaratiscents.jpg",
@@ -243764,6 +243760,33 @@
         }
       ],
       "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "prestige-ruby-collection-gift-box",
+      "name_ar": "Prestige Ruby Collection Gift Box",
+      "name_en": "Prestige Ruby Collection Gift Box",
+      "brand": "Al Majed Oud",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/prestige-ruby-collection-gift-box.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 3150,
+              "first_seen": "2026-12-19"
+            }
+          ],
+          "image": "images/prestige-ruby-collection-gift-box--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/prestige-ruby-collection-gift-box"
+        }
+      ],
+      "_hero_source": "emaratiscents"
     }
   ]
 }
