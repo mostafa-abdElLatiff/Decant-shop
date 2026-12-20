@@ -25077,6 +25077,20 @@
           ],
           "image": "images/blanc-nomad-reef--og-perfume.jpg",
           "product_url": "https://og-perfume.com/products/blanc-nomad-reef"
+        },
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2750,
+              "first_seen": "2026-12-20"
+            }
+          ],
+          "image": "images/blanc-nomad-reef--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/blanc-nomad"
         }
       ],
       "_hero_source": "og-perfume",
@@ -43177,8 +43191,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2150,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-13"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/desert--emaratiscents.jpg",
@@ -78041,8 +78054,7 @@
               "kind": "full",
               "ml": 200,
               "price": 5050,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-20"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/imperial-valley--emaratiscents.jpg",
@@ -78398,7 +78410,8 @@
               "kind": "full",
               "ml": 50,
               "price": 1550,
-              "first_seen": "2026-08-01"
+              "first_seen": "2026-08-01",
+              "sold_since": "2026-12-20"
             }
           ],
           "image": "images/inception--emaratiscents.jpg",
@@ -80695,13 +80708,12 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 3200,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-18"
+              "price": 3750,
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/irth-collection--emaratiscents.jpg",
-          "product_url": "https://emaratiscents.com/products/irth-collection-mini-diamond-set"
+          "product_url": "https://emaratiscents.com/products/new-irth-collection"
         }
       ],
       "_hero_source": "emaratiscents",
@@ -101005,8 +101017,7 @@
               "kind": "full",
               "ml": 150,
               "price": 2550,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-19"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/liquid-brun-limited-edition--emaratiscents.jpg",
@@ -119743,7 +119754,8 @@
               "kind": "full",
               "ml": 150,
               "price": 2950,
-              "first_seen": "2026-09-15"
+              "first_seen": "2026-09-15",
+              "sold_since": "2026-12-20"
             }
           ],
           "image": "images/noir-1784457946--emaratiscents.jpg",
@@ -142402,8 +142414,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1650,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-12-15"
+              "first_seen": "2026-07-19"
             }
           ],
           "image": "images/rayhaan-elixir--emaratiscents.jpg",
@@ -176290,7 +176301,8 @@
               "kind": "full",
               "ml": 100,
               "price": 2150,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-20"
             }
           ],
           "image": "images/vanilla-wood--emaratiscents.jpg",
@@ -178635,8 +178647,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2500,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-12"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/vintage-tobacco--emaratiscents.jpg",
@@ -228042,7 +228053,8 @@
               "kind": "full",
               "ml": 100,
               "price": 890,
-              "first_seen": "2026-11-14"
+              "first_seen": "2026-11-14",
+              "sold_since": "2026-12-20"
             }
           ],
           "image": "images/safeer-al-oud--emaratiscents.jpg",
@@ -243962,6 +243974,60 @@
         }
       ],
       "_hero_source": "roseperfume"
+    },
+    {
+      "id": "hawas-blanche",
+      "name_ar": "Hawas Blanche",
+      "name_en": "Hawas Blanche",
+      "brand": "Rasasi",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/hawas-blanche.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1950,
+              "first_seen": "2026-12-20"
+            }
+          ],
+          "image": "images/hawas-blanche--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/hawas-blanche"
+        }
+      ],
+      "_hero_source": "emaratiscents"
+    },
+    {
+      "id": "hawas-crystelle",
+      "name_ar": "Hawas Crystelle",
+      "name_en": "Hawas Crystelle",
+      "brand": "Rasasi",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/hawas-crystelle.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1950,
+              "first_seen": "2026-12-20"
+            }
+          ],
+          "image": "images/hawas-crystelle--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/hawas-crystelle"
+        }
+      ],
+      "_hero_source": "emaratiscents"
     }
   ]
 }
