@@ -103895,7 +103895,8 @@
               "kind": "full",
               "ml": 100,
               "price": 780,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-20"
             }
           ],
           "image": "images/maitre-de-blue--emaratiscents.jpg",
@@ -137922,7 +137923,8 @@
               "kind": "full",
               "ml": 100,
               "price": 850,
-              "first_seen": "2026-08-15"
+              "first_seen": "2026-08-15",
+              "sold_since": "2026-12-20"
             }
           ],
           "image": "images/proud-of-you-tobacco-fragrance-world--emaratiscents.jpg",
@@ -158529,7 +158531,8 @@
               "kind": "full",
               "ml": 80,
               "price": 1950,
-              "first_seen": "2026-11-25"
+              "first_seen": "2026-11-25",
+              "sold_since": "2026-12-20"
             }
           ],
           "image": "images/spectre-ghost--emaratiscents.jpg",
@@ -178534,7 +178537,8 @@
               "kind": "full",
               "ml": 100,
               "price": 2500,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-20"
             }
           ],
           "image": "images/vintage-tobacco--emaratiscents.jpg",
@@ -198086,7 +198090,8 @@
               "kind": "full",
               "ml": 105,
               "price": 3750,
-              "first_seen": "2026-08-14"
+              "first_seen": "2026-08-14",
+              "sold_since": "2026-12-20"
             }
           ],
           "image": "images/d-or-tresor-twilight-secrets-set--emaratiscents.jpg",
@@ -243890,6 +243895,33 @@
           ],
           "image": "images/hawas-crystelle--emaratiscents.jpg",
           "product_url": "https://emaratiscents.com/products/hawas-crystelle"
+        }
+      ],
+      "_hero_source": "emaratiscents"
+    },
+    {
+      "id": "glow",
+      "name_ar": "Glow",
+      "name_en": "Glow",
+      "brand": "Al Majed Oud",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/glow.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1950,
+              "first_seen": "2026-12-20"
+            }
+          ],
+          "image": "images/glow--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/glow-by-al-majed-oud"
         }
       ],
       "_hero_source": "emaratiscents"
