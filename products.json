@@ -883,6 +883,13 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 100,
+              "price": 5300,
+              "first_seen": "2026-12-20",
+              "sold_since": "2026-12-20"
+            },
+            {
+              "kind": "full",
               "ml": 200,
               "price": 6000,
               "first_seen": "2026-12-20",
@@ -79334,6 +79341,13 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 100,
+              "price": 5350,
+              "first_seen": "2026-12-20",
+              "sold_since": "2026-12-20"
+            },
+            {
+              "kind": "full",
               "ml": 120,
               "price": 4230,
               "first_seen": "2026-12-17",
@@ -84993,6 +85007,13 @@
           "name": "mazaya",
           "url": "https://mazaya.eg/",
           "offers": [
+            {
+              "kind": "full",
+              "ml": 75,
+              "price": 4200,
+              "first_seen": "2026-12-20",
+              "sold_since": "2026-12-20"
+            },
             {
               "kind": "full",
               "ml": 125,
@@ -97526,6 +97547,13 @@
           "name": "mazaya",
           "url": "https://mazaya.eg/",
           "offers": [
+            {
+              "kind": "full",
+              "ml": 60,
+              "price": 28000,
+              "first_seen": "2026-12-20",
+              "sold_since": "2026-12-20"
+            },
             {
               "kind": "full",
               "ml": 125,
@@ -131748,6 +131776,13 @@
               "price": 9050,
               "first_seen": "2026-11-13",
               "sold_since": "2026-12-20"
+            },
+            {
+              "kind": "full",
+              "ml": 150,
+              "price": 10900,
+              "first_seen": "2026-12-20",
+              "sold_since": "2026-12-20"
             }
           ],
           "image": "images/pasha-de-cartier-parfum--mazaya.jpg",
@@ -160883,6 +160918,13 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 30,
+              "price": 3700,
+              "first_seen": "2026-12-20",
+              "sold_since": "2026-12-20"
+            },
+            {
+              "kind": "full",
               "ml": 50,
               "price": 5600,
               "first_seen": "2026-12-19",
@@ -167541,10 +167583,24 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 50,
+              "price": 4900,
+              "first_seen": "2026-12-20",
+              "sold_since": "2026-12-20"
+            },
+            {
+              "kind": "full",
               "ml": 100,
               "price": 6100,
               "first_seen": "2026-07-23",
               "prev_price": 7500,
+              "sold_since": "2026-12-20"
+            },
+            {
+              "kind": "full",
+              "ml": 200,
+              "price": 9900,
+              "first_seen": "2026-12-20",
               "sold_since": "2026-12-20"
             }
           ],
