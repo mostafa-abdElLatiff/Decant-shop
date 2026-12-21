@@ -151517,9 +151517,8 @@
             {
               "kind": "full",
               "ml": 50,
-              "price": 2150,
-              "first_seen": "2026-11-15",
-              "sold_since": "2026-12-02"
+              "price": 2250,
+              "first_seen": "2026-11-15"
             }
           ],
           "image": "images/shadow--dar-elarabia.jpg",
@@ -168346,7 +168345,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1750,
-              "first_seen": "2026-09-17"
+              "first_seen": "2026-09-17",
+              "sold_since": "2026-12-21"
             }
           ],
           "image": "images/thunder--dar-elarabia.jpg",
@@ -209749,7 +209749,8 @@
               "kind": "full",
               "ml": 100,
               "price": 2150,
-              "first_seen": "2026-09-03"
+              "first_seen": "2026-09-03",
+              "sold_since": "2026-12-21"
             }
           ],
           "image": "images/faris-al-arab-1788463286--dar-elarabia.jpg",
@@ -244075,6 +244076,34 @@
         }
       ],
       "_hero_source": "sniffz"
+    },
+    {
+      "id": "eau-de-brun",
+      "name_ar": "Eau De Brun",
+      "name_en": "Eau De Brun",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/eau-de-brun.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "dar.elarabia",
+          "url": "https://darelarabia.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2200,
+              "first_seen": "2026-12-21",
+              "sold_since": "2026-12-21"
+            }
+          ],
+          "image": "images/eau-de-brun--dar-elarabia.jpg",
+          "product_url": "https://darelarabia.com/products/eau-de-brun"
+        }
+      ],
+      "_hero_source": "dar.elarabia"
     }
   ]
 }
