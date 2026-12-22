@@ -3385,12 +3385,11 @@
               "kind": "full",
               "ml": 100,
               "price": 20100,
-              "first_seen": "2026-12-19",
-              "sold_since": "2026-12-22"
+              "first_seen": "2026-12-19"
             }
           ],
           "image": "images/accento-edp--mazaya.jpg",
-          "product_url": "https://mazaya.eg/en/accento-edp-50-ml-unisex"
+          "product_url": "https://mazaya.eg/en/accento-edp-100ml"
         },
         {
           "name": "perfuzone",
@@ -16797,7 +16796,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1645,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-12-22"
             }
           ],
           "image": "images/asad-bourbon--mazaya.jpg",
@@ -27341,7 +27341,8 @@
               "kind": "full",
               "ml": 100,
               "price": 28400,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-12-22"
             }
           ],
           "image": "images/blue-talisman-extrait-de-parfum-ex-nihilo--mazaya.jpg",
@@ -28917,7 +28918,8 @@
               "kind": "full",
               "ml": 100,
               "price": 7800,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-12-22"
             }
           ],
           "image": "images/boss-bottled-elixir--mazaya.jpg",
@@ -53775,8 +53777,7 @@
               "kind": "full",
               "ml": 100,
               "price": 17600,
-              "first_seen": "2026-07-23",
-              "sold_since": "2026-11-21"
+              "first_seen": "2026-07-23"
             }
           ],
           "image": "images/erba-pura--mazaya.jpg",
@@ -96364,7 +96365,8 @@
               "kind": "full",
               "ml": 100,
               "price": 3295,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-12-22"
             }
           ],
           "image": "images/lattafa-pride-spray-leen--mazaya.jpg",
@@ -102395,6 +102397,13 @@
           "name": "mazaya",
           "url": "https://mazaya.eg/",
           "offers": [
+            {
+              "kind": "full",
+              "ml": 50,
+              "price": 14200,
+              "first_seen": "2026-12-22",
+              "sold_since": "2026-12-22"
+            },
             {
               "kind": "full",
               "ml": 100,
@@ -117908,8 +117917,7 @@
               "kind": "full",
               "ml": 75,
               "price": 825,
-              "first_seen": "2026-07-23",
-              "sold_since": "2026-12-21"
+              "first_seen": "2026-07-23"
             }
           ],
           "image": "images/nice-feelings-black--mazaya.jpg",
@@ -135009,7 +135017,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1450,
+              "price": 1460,
               "first_seen": "2026-07-23"
             }
           ],
@@ -160935,7 +160943,7 @@
               "ml": 100,
               "price": 7200,
               "first_seen": "2026-12-18",
-              "sold_since": "2026-12-18"
+              "sold_since": "2026-12-22"
             }
           ],
           "image": "images/stronger-with-you-intensely--mazaya.jpg",
@@ -185070,7 +185078,7 @@
             }
           ],
           "image": "images/y-le-parfum--mazaya.jpg",
-          "product_url": "https://mazaya.eg/en/ysl-y-le-parfum-200-ml"
+          "product_url": "https://mazaya.eg/en/y-le-parfum123455-html12344"
         },
         {
           "name": "faces",
@@ -191151,7 +191159,8 @@
               "kind": "full",
               "ml": 125,
               "price": 30400,
-              "first_seen": "2026-10-19"
+              "first_seen": "2026-10-19",
+              "sold_since": "2026-12-22"
             }
           ],
           "image": "images/le-gemme-falkar--mazaya.jpg",
@@ -221039,13 +221048,13 @@
             {
               "kind": "full",
               "ml": 50,
-              "price": 6200,
+              "price": 6900,
               "first_seen": "2026-10-12",
-              "prev_price": 6900
+              "sold_since": "2026-12-22"
             }
           ],
           "image": "images/the-one-pour-homme-parfum--mazaya.jpg",
-          "product_url": "https://mazaya.eg/en/the-one-pour-homme-eau-de-parfum-50ml"
+          "product_url": "https://mazaya.eg/en/the-one-pour-homme-parfum-50ml"
         },
         {
           "name": "sniffz",
