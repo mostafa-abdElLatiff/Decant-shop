@@ -12426,7 +12426,8 @@
               "kind": "leftover",
               "ml": 50,
               "price": 775,
-              "first_seen": "2026-12-20"
+              "first_seen": "2026-12-20",
+              "sold_since": "2026-12-23"
             },
             {
               "kind": "full",
@@ -26873,7 +26874,8 @@
               "kind": "leftover",
               "ml": 40,
               "price": 520,
-              "first_seen": "2026-12-16"
+              "first_seen": "2026-12-16",
+              "sold_since": "2026-12-23"
             },
             {
               "kind": "leftover",
@@ -26894,6 +26896,13 @@
               "price": 1950,
               "first_seen": "2026-12-22",
               "sold_since": "2026-12-22"
+            },
+            {
+              "kind": "leftover",
+              "ml": 160,
+              "price": 1700,
+              "first_seen": "2026-12-23",
+              "sold_since": "2026-12-23"
             },
             {
               "kind": "full",
@@ -41122,6 +41131,13 @@
               "price": 375,
               "first_seen": "2026-12-18",
               "sold_since": "2026-12-18"
+            },
+            {
+              "kind": "leftover",
+              "ml": 50,
+              "price": 625,
+              "first_seen": "2026-12-23",
+              "sold_since": "2026-12-23"
             },
             {
               "kind": "full",
@@ -70078,7 +70094,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1550,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-23"
             }
           ],
           "image": "images/hawas-diva--og-perfume.jpg",
@@ -106473,11 +106490,25 @@
               "sold_since": "2026-12-20"
             },
             {
+              "kind": "decant",
+              "ml": 30,
+              "price": 525,
+              "first_seen": "2026-12-23",
+              "sold_since": "2026-12-23"
+            },
+            {
               "kind": "leftover",
               "ml": 40,
               "price": 1340,
               "first_seen": "2026-12-09",
               "sold_since": "2026-12-09"
+            },
+            {
+              "kind": "leftover",
+              "ml": 50,
+              "price": 800,
+              "first_seen": "2026-12-23",
+              "sold_since": "2026-12-23"
             },
             {
               "kind": "full",
@@ -163061,6 +163092,13 @@
               "prev_price": 225
             },
             {
+              "kind": "decant",
+              "ml": 30,
+              "price": 625,
+              "first_seen": "2026-12-23",
+              "sold_since": "2026-12-23"
+            },
+            {
               "kind": "leftover",
               "ml": 50,
               "price": 975,
@@ -208588,7 +208626,8 @@
               "kind": "decant",
               "ml": 30,
               "price": 500,
-              "first_seen": "2026-09-01"
+              "first_seen": "2026-09-01",
+              "sold_since": "2026-12-23"
             },
             {
               "kind": "leftover",
@@ -213707,7 +213746,8 @@
               "kind": "decant",
               "ml": 30,
               "price": 500,
-              "first_seen": "2026-12-14"
+              "first_seen": "2026-12-14",
+              "sold_since": "2026-12-23"
             },
             {
               "kind": "full",
@@ -236053,7 +236093,8 @@
               "kind": "decant",
               "ml": 30,
               "price": 275,
-              "first_seen": "2026-12-03"
+              "first_seen": "2026-12-03",
+              "sold_since": "2026-12-23"
             },
             {
               "kind": "full",
@@ -239262,7 +239303,8 @@
               "kind": "decant",
               "ml": 30,
               "price": 575,
-              "first_seen": "2026-12-14"
+              "first_seen": "2026-12-14",
+              "sold_since": "2026-12-23"
             },
             {
               "kind": "full",
@@ -243065,7 +243107,8 @@
               "kind": "decant",
               "ml": 30,
               "price": 475,
-              "first_seen": "2026-12-16"
+              "first_seen": "2026-12-16",
+              "sold_since": "2026-12-23"
             },
             {
               "kind": "full",
