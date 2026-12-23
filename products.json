@@ -12272,7 +12272,8 @@
               "kind": "full",
               "ml": 100,
               "price": 2550,
-              "first_seen": "2026-09-29"
+              "first_seen": "2026-09-29",
+              "sold_since": "2026-12-23"
             }
           ],
           "image": "images/arabian-knight--emaratiscents.jpg",
@@ -35953,7 +35954,8 @@
               "kind": "full",
               "ml": 200,
               "price": 3250,
-              "first_seen": "2026-12-16"
+              "first_seen": "2026-12-16",
+              "sold_since": "2026-12-23"
             }
           ],
           "image": "images/club-de-nuit-intense-man-edp--emaratiscents.jpg",
@@ -42490,8 +42492,7 @@
               "kind": "full",
               "ml": 100,
               "price": 19500,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-16"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/decision--emaratiscents.jpg",
@@ -142663,8 +142664,7 @@
               "kind": "full",
               "ml": 100,
               "price": 21500,
-              "first_seen": "2026-07-28",
-              "sold_since": "2026-11-26"
+              "first_seen": "2026-07-28"
             }
           ],
           "image": "images/reasons--emaratiscents.jpg",
@@ -165264,7 +165264,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1650,
-              "first_seen": "2026-08-08"
+              "first_seen": "2026-08-08",
+              "sold_since": "2026-12-23"
             }
           ],
           "image": "images/terra-rayhaan--emaratiscents.jpg",
@@ -168705,7 +168706,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1450,
-              "first_seen": "2026-07-20"
+              "first_seen": "2026-07-20",
+              "sold_since": "2026-12-23"
             }
           ],
           "image": "images/tiramisu-caramel-zimaya--emaratiscents.jpg",
@@ -208758,7 +208760,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1750,
-              "first_seen": "2026-11-04"
+              "first_seen": "2026-11-04",
+              "sold_since": "2026-12-23"
             }
           ],
           "image": "images/cedrus-blanc--emaratiscents.jpg",
@@ -228766,7 +228769,8 @@
               "kind": "full",
               "ml": 200,
               "price": 1250,
-              "first_seen": "2026-11-15"
+              "first_seen": "2026-11-15",
+              "sold_since": "2026-12-23"
             }
           ],
           "image": "images/provence-d-or--emaratiscents.jpg",
@@ -244561,6 +244565,33 @@
         }
       ],
       "_hero_source": "roseperfume"
+    },
+    {
+      "id": "opus-xiii-silver-oud",
+      "name_ar": "Opus Xiii Silver Oud",
+      "name_en": "Opus Xiii Silver Oud",
+      "brand": "Amouage",
+      "category": "niche",
+      "dupe_of": [],
+      "image": "images/opus-xiii-silver-oud.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 26250,
+              "first_seen": "2026-12-23"
+            }
+          ],
+          "image": "images/opus-xiii-silver-oud--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/opus-xiii-silver-oud"
+        }
+      ],
+      "_hero_source": "emaratiscents"
     }
   ]
 }
