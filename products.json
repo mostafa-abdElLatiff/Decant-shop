@@ -133981,8 +133981,7 @@
               "kind": "decant",
               "ml": 10,
               "price": 490,
-              "first_seen": "2026-11-03",
-              "sold_since": "2026-12-12"
+              "first_seen": "2026-11-03"
             }
           ],
           "image": "images/pink-drops--perfuzone.jpg",
@@ -176128,14 +176127,16 @@
             {
               "kind": "decant",
               "ml": 5,
-              "price": 200,
-              "first_seen": "2026-07-19"
+              "price": 150,
+              "first_seen": "2026-07-19",
+              "prev_price": 200
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 300,
-              "first_seen": "2026-07-19"
+              "price": 200,
+              "first_seen": "2026-07-19",
+              "prev_price": 300
             }
           ],
           "image": "images/vanilla-voyage-maison-asrar--perfuzone.jpg",
@@ -206222,8 +206223,7 @@
               "kind": "decant",
               "ml": 10,
               "price": 250,
-              "first_seen": "2026-08-28",
-              "sold_since": "2026-12-06"
+              "first_seen": "2026-08-28"
             }
           ],
           "image": "images/petra--perfuzone.jpg",
