@@ -99173,23 +99173,20 @@
             {
               "kind": "decant",
               "ml": 5,
-              "price": 125,
-              "first_seen": "2026-09-12",
-              "sold_since": "2026-11-21"
+              "price": 140,
+              "first_seen": "2026-09-12"
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 225,
-              "first_seen": "2026-09-12",
-              "sold_since": "2026-11-21"
+              "price": 250,
+              "first_seen": "2026-09-12"
             },
             {
               "kind": "decant",
               "ml": 30,
-              "price": 625,
-              "first_seen": "2026-09-12",
-              "sold_since": "2026-11-21"
+              "price": 700,
+              "first_seen": "2026-09-12"
             },
             {
               "kind": "full",
@@ -112468,20 +112465,19 @@
             {
               "kind": "decant",
               "ml": 5,
-              "price": 125,
+              "price": 140,
               "first_seen": "2026-09-03"
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 225,
-              "first_seen": "2026-09-03",
-              "sold_since": "2026-12-16"
+              "price": 250,
+              "first_seen": "2026-09-03"
             },
             {
               "kind": "decant",
               "ml": 30,
-              "price": 625,
+              "price": 700,
               "first_seen": "2026-09-03"
             },
             {
@@ -141218,7 +141214,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1500,
+              "price": 1550,
               "first_seen": "2026-11-15"
             }
           ],
@@ -144718,7 +144714,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1250,
+              "price": 1350,
               "first_seen": "2026-09-03"
             }
           ],
@@ -175512,19 +175508,19 @@
             {
               "kind": "decant",
               "ml": 5,
-              "price": 110,
+              "price": 120,
               "first_seen": "2026-09-06"
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 200,
+              "price": 220,
               "first_seen": "2026-09-06"
             },
             {
               "kind": "decant",
               "ml": 30,
-              "price": 575,
+              "price": 620,
               "first_seen": "2026-09-06"
             },
             {
@@ -176261,22 +176257,20 @@
             {
               "kind": "decant",
               "ml": 5,
-              "price": 110,
+              "price": 120,
               "first_seen": "2026-09-03"
             },
             {
               "kind": "decant",
               "ml": 10,
-              "price": 200,
-              "first_seen": "2026-09-03",
-              "sold_since": "2026-12-10"
+              "price": 220,
+              "first_seen": "2026-09-03"
             },
             {
               "kind": "decant",
               "ml": 30,
-              "price": 575,
-              "first_seen": "2026-09-03",
-              "sold_since": "2026-12-16"
+              "price": 620,
+              "first_seen": "2026-09-03"
             },
             {
               "kind": "full",
@@ -202361,7 +202355,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1500,
+              "price": 1550,
               "first_seen": "2026-11-18"
             }
           ],
@@ -202494,7 +202488,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1500,
+              "price": 1550,
               "first_seen": "2026-11-18"
             }
           ],
@@ -231459,7 +231453,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 700,
+              "price": 750,
               "first_seen": "2026-11-20"
             }
           ],
@@ -244607,7 +244601,7 @@
       "brand": "Maison Asrar",
       "category": "dupe",
       "dupe_of": [],
-      "image": "",
+      "image": "images/belgravia-by-maison-asrar-100ml-edp.jpg",
       "accords": [],
       "stores": [
         {
@@ -244617,14 +244611,16 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 0,
+              "price": 2500,
               "first_seen": "2026-12-23",
               "sold_since": "2026-12-23"
             }
           ],
-          "product_url": "https://roseperfume.online/products/belgravia-by-maison-asrar-100ml-edp"
+          "product_url": "https://roseperfume.online/products/belgravia-by-maison-asrar-100ml-edp",
+          "image": "images/belgravia-by-maison-asrar-100ml-edp--roseperfume.jpg"
         }
-      ]
+      ],
+      "_hero_source": "roseperfume"
     },
     {
       "id": "hectic-by-bujairami-100ml-exdp",
@@ -244679,6 +244675,117 @@
         }
       ],
       "_hero_source": "emaratiscents"
+    },
+    {
+      "id": "oud-magique-by-creation-lamis-100ml",
+      "name_ar": "",
+      "name_en": "Oud Magique by Creation Lamis 100ml",
+      "brand": "Creation Lamis",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/oud-magique-by-creation-lamis-100ml.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "roseperfume",
+          "url": "https://roseperfume.online/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 550,
+              "first_seen": "2026-12-24"
+            }
+          ],
+          "image": "images/oud-magique-by-creation-lamis-100ml--roseperfume.jpg",
+          "product_url": "https://roseperfume.online/products/oud-magique-by-creation-lamis-100ml"
+        }
+      ],
+      "_hero_source": "roseperfume"
+    },
+    {
+      "id": "amazonica-by-rayhaan-100ml-edp",
+      "name_ar": "",
+      "name_en": "Amazonica by Rayhaan 100ml EDP",
+      "brand": "Rayhaan",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/amazonica-by-rayhaan-100ml-edp.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "roseperfume",
+          "url": "https://roseperfume.online/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 110,
+              "first_seen": "2026-12-24"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 200,
+              "first_seen": "2026-12-24"
+            },
+            {
+              "kind": "decant",
+              "ml": 30,
+              "price": 575,
+              "first_seen": "2026-12-24"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1550,
+              "first_seen": "2026-12-24"
+            }
+          ],
+          "image": "images/amazonica-by-rayhaan-100ml-edp--roseperfume.jpg",
+          "product_url": "https://roseperfume.online/products/amazonica-by-rayhaan-100ml-edp"
+        }
+      ],
+      "_hero_source": "roseperfume"
+    },
+    {
+      "id": "rayhaan-elixir-by-rayhaan-100ml",
+      "name_ar": "",
+      "name_en": "Rayhaan Elixir by Rayhaan 100ml",
+      "brand": "Rayhaan",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/rayhaan-elixir-by-rayhaan-100ml.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "roseperfume",
+          "url": "https://roseperfume.online/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 100,
+              "first_seen": "2026-12-24"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 175,
+              "first_seen": "2026-12-24"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1450,
+              "first_seen": "2026-12-24"
+            }
+          ],
+          "image": "images/rayhaan-elixir-by-rayhaan-100ml--roseperfume.jpg",
+          "product_url": "https://roseperfume.online/products/rayhaan-elixir-by-rayhaan-100ml"
+        }
+      ],
+      "_hero_source": "roseperfume"
     }
   ]
 }
