@@ -101007,7 +101007,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 320,
-              "first_seen": "2026-01-01"
+              "first_seen": "2026-01-01",
+              "sold_since": "2026-12-24"
             }
           ],
           "image": "images/liquid-brun-limited-edition--sniffz.jpg",
@@ -141098,13 +141099,15 @@
               "kind": "decant",
               "ml": 3,
               "price": 140,
-              "first_seen": "2026-09-20"
+              "first_seen": "2026-09-20",
+              "sold_since": "2026-12-24"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 185,
-              "first_seen": "2026-09-20"
+              "first_seen": "2026-09-20",
+              "sold_since": "2026-12-24"
             },
             {
               "kind": "decant",
@@ -144331,13 +144334,15 @@
               "kind": "decant",
               "ml": 3,
               "price": 300,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-24"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 410,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-24"
             },
             {
               "kind": "decant",
@@ -156006,7 +156011,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 8600,
-              "first_seen": "2026-01-01"
+              "first_seen": "2026-01-01",
+              "sold_since": "2026-12-24"
             }
           ],
           "image": "images/sindbad--sniffz.jpg",
@@ -172939,22 +172945,19 @@
               "kind": "decant",
               "ml": 3,
               "price": 295,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-12-19"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "decant",
               "ml": 5,
               "price": 405,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-12-19"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 650,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-12-19"
+              "first_seen": "2026-07-19"
             },
             {
               "kind": "full",
@@ -221181,7 +221184,8 @@
               "kind": "decant",
               "ml": 3,
               "price": 295,
-              "first_seen": "2026-12-02"
+              "first_seen": "2026-12-02",
+              "sold_since": "2026-12-24"
             },
             {
               "kind": "decant",
@@ -244786,6 +244790,94 @@
         }
       ],
       "_hero_source": "roseperfume"
+    },
+    {
+      "id": "cuir-b-luga",
+      "name_ar": "",
+      "name_en": "Cuir Béluga",
+      "brand": "Guerlain",
+      "category": "niche",
+      "dupe_of": [],
+      "image": "images/cuir-b-luga.jpg",
+      "accords": [
+        {
+          "label_en": "Tangerine",
+          "label_ar": "",
+          "color": "#F9FF52",
+          "w": 100
+        },
+        {
+          "label_en": "Aldehydes",
+          "label_ar": "",
+          "color": "#d8e9f6",
+          "w": 90
+        },
+        {
+          "label_en": "Immortelle",
+          "label_ar": "",
+          "color": "#ad8359",
+          "w": 80
+        },
+        {
+          "label_en": "Patchouli",
+          "label_ar": "",
+          "color": "#63652e",
+          "w": 70
+        },
+        {
+          "label_en": "Vanilla",
+          "label_ar": "",
+          "color": "#FFFEC0",
+          "w": 60
+        },
+        {
+          "label_en": "Suede",
+          "label_ar": "",
+          "color": "#78483A",
+          "w": 50
+        },
+        {
+          "label_en": "Heliotrope",
+          "label_ar": "",
+          "color": "#EEDDCC",
+          "w": 40
+        },
+        {
+          "label_en": "Amber",
+          "label_ar": "",
+          "color": "#bc4d10",
+          "w": 40
+        }
+      ],
+      "stores": [
+        {
+          "name": "sniffz",
+          "url": "https://sniffz-eg.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 3,
+              "price": 675,
+              "first_seen": "2026-12-24"
+            },
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 960,
+              "first_seen": "2026-12-24"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 1600,
+              "first_seen": "2026-12-24"
+            }
+          ],
+          "image": "images/cuir-b-luga--sniffz.jpg",
+          "product_url": "https://sniffz-eg.com/products/guerlain-cuir-beluga"
+        }
+      ],
+      "_hero_source": "sniffz"
     }
   ]
 }
