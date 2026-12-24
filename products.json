@@ -11992,17 +11992,9 @@
             },
             {
               "kind": "decant",
-              "ml": 45,
-              "price": 600,
-              "first_seen": "2026-10-19",
-              "sold_since": "2026-10-20"
-            },
-            {
-              "kind": "decant",
-              "ml": 50,
-              "price": 750,
-              "first_seen": "2026-10-19",
-              "sold_since": "2026-11-27"
+              "ml": 55,
+              "price": 800,
+              "first_seen": "2026-12-24"
             },
             {
               "kind": "full",
@@ -20025,9 +20017,16 @@
             },
             {
               "kind": "decant",
+              "ml": 50,
+              "price": 700,
+              "first_seen": "2026-12-24"
+            },
+            {
+              "kind": "decant",
               "ml": 55,
               "price": 825,
-              "first_seen": "2026-10-19"
+              "first_seen": "2026-10-19",
+              "sold_since": "2026-12-24"
             },
             {
               "kind": "full",
@@ -130089,9 +130088,15 @@
               "sold_since": "2026-12-21"
             },
             {
+              "kind": "decant",
+              "ml": 50,
+              "price": 675,
+              "first_seen": "2026-12-24"
+            },
+            {
               "kind": "full",
               "ml": 100,
-              "price": 1250,
+              "price": 1300,
               "first_seen": "2026-07-21"
             }
           ],
@@ -133426,9 +133431,15 @@
               "sold_since": "2026-10-23"
             },
             {
+              "kind": "decant",
+              "ml": 60,
+              "price": 850,
+              "first_seen": "2026-12-24"
+            },
+            {
               "kind": "full",
               "ml": 100,
-              "price": 1250,
+              "price": 1400,
               "first_seen": "2026-07-20",
               "sold_since": "2026-11-14"
             }
@@ -179444,6 +179455,12 @@
             },
             {
               "kind": "decant",
+              "ml": 20,
+              "price": 250,
+              "first_seen": "2026-12-24"
+            },
+            {
+              "kind": "decant",
               "ml": 30,
               "price": 400,
               "first_seen": "2026-07-20",
@@ -186221,19 +186238,28 @@
               "kind": "decant",
               "ml": 5,
               "price": 120,
-              "first_seen": "2026-07-20"
+              "first_seen": "2026-07-20",
+              "sold_since": "2026-12-24"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 210,
-              "first_seen": "2026-07-20"
+              "first_seen": "2026-07-20",
+              "sold_since": "2026-12-24"
             },
             {
               "kind": "decant",
               "ml": 30,
               "price": 600,
-              "first_seen": "2026-07-20"
+              "first_seen": "2026-07-20",
+              "sold_since": "2026-12-24"
+            },
+            {
+              "kind": "decant",
+              "ml": 50,
+              "price": 900,
+              "first_seen": "2026-12-24"
             },
             {
               "kind": "full",
@@ -186371,6 +186397,12 @@
               "ml": 30,
               "price": 600,
               "first_seen": "2026-08-28"
+            },
+            {
+              "kind": "decant",
+              "ml": 50,
+              "price": 900,
+              "first_seen": "2026-12-24"
             },
             {
               "kind": "full",
@@ -207755,6 +207787,12 @@
               "ml": 30,
               "price": 575,
               "first_seen": "2026-09-01"
+            },
+            {
+              "kind": "decant",
+              "ml": 40,
+              "price": 675,
+              "first_seen": "2026-12-24"
             },
             {
               "kind": "full",
@@ -233654,22 +233692,19 @@
               "kind": "decant",
               "ml": 5,
               "price": 150,
-              "first_seen": "2026-11-30",
-              "sold_since": "2026-12-23"
+              "first_seen": "2026-11-30"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 275,
-              "first_seen": "2026-11-30",
-              "sold_since": "2026-12-23"
+              "first_seen": "2026-11-30"
             },
             {
               "kind": "decant",
               "ml": 30,
               "price": 775,
-              "first_seen": "2026-11-30",
-              "sold_since": "2026-12-23"
+              "first_seen": "2026-11-30"
             },
             {
               "kind": "full",
@@ -240165,19 +240200,28 @@
               "kind": "decant",
               "ml": 5,
               "price": 100,
-              "first_seen": "2026-12-16"
+              "first_seen": "2026-12-16",
+              "sold_since": "2026-12-24"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 175,
-              "first_seen": "2026-12-16"
+              "first_seen": "2026-12-16",
+              "sold_since": "2026-12-24"
             },
             {
               "kind": "decant",
               "ml": 30,
               "price": 475,
-              "first_seen": "2026-12-16"
+              "first_seen": "2026-12-16",
+              "sold_since": "2026-12-24"
+            },
+            {
+              "kind": "decant",
+              "ml": 60,
+              "price": 800,
+              "first_seen": "2026-12-24"
             },
             {
               "kind": "full",
@@ -241439,6 +241483,13 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 50,
+              "price": 400,
+              "first_seen": "2026-12-24",
+              "sold_since": "2026-12-24"
+            },
+            {
+              "kind": "full",
               "ml": 100,
               "price": 475,
               "first_seen": "2026-12-16",
@@ -241446,7 +241497,7 @@
             }
           ],
           "image": "images/nassem-musk-powder--roseperfume.jpg",
-          "product_url": "https://roseperfume.online/products/nassem-musk-powder-1"
+          "product_url": "https://roseperfume.online/products/nassem-musk-powder-2"
         }
       ],
       "_hero_source": "roseperfume"
