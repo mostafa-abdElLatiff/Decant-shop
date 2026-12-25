@@ -26880,7 +26880,7 @@
               "ml": 10,
               "price": 150,
               "first_seen": "2026-07-19",
-              "sold_since": "2026-12-24"
+              "sold_since": "2026-12-25"
             },
             {
               "kind": "decant",
@@ -26928,7 +26928,7 @@
               "ml": 200,
               "price": 2100,
               "first_seen": "2026-08-05",
-              "sold_since": "2026-12-24"
+              "sold_since": "2026-12-25"
             }
           ],
           "image": "images/blue-laverne-bakhur--og-perfume.jpg",
@@ -41138,13 +41138,6 @@
               "ml": 10,
               "price": 150,
               "first_seen": "2026-07-19"
-            },
-            {
-              "kind": "leftover",
-              "ml": 30,
-              "price": 375,
-              "first_seen": "2026-12-18",
-              "sold_since": "2026-12-18"
             },
             {
               "kind": "leftover",
@@ -89604,7 +89597,7 @@
               "ml": 10,
               "price": 150,
               "first_seen": "2026-07-19",
-              "sold_since": "2026-12-24"
+              "sold_since": "2026-12-25"
             },
             {
               "kind": "leftover",
@@ -89617,8 +89610,8 @@
               "kind": "leftover",
               "ml": 45,
               "price": 550,
-              "first_seen": "2026-12-18",
-              "sold_since": "2026-12-18"
+              "first_seen": "2026-12-25",
+              "sold_since": "2026-12-25"
             },
             {
               "kind": "leftover",
@@ -102007,6 +102000,26 @@
           ],
           "image": "images/lumiere-body-oud--emaratiscents.jpg",
           "product_url": "https://emaratiscents.com/products/body-oud-lumiere"
+        },
+        {
+          "name": "og-perfume",
+          "url": "https://og-perfume.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 310,
+              "first_seen": "2026-12-25"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2750,
+              "first_seen": "2026-12-25"
+            }
+          ],
+          "image": "images/lumiere-body-oud--og-perfume.jpg",
+          "product_url": "https://og-perfume.com/products/body-oud-lumiere"
         }
       ],
       "_hero_source": "dar.elarabia",
@@ -103819,39 +103832,11 @@
               "sold_since": "2026-12-20"
             },
             {
-              "kind": "decant",
-              "ml": 30,
-              "price": 525,
-              "first_seen": "2026-12-18",
-              "sold_since": "2026-12-18"
-            },
-            {
-              "kind": "leftover",
-              "ml": 50,
-              "price": 775,
-              "first_seen": "2026-12-18",
-              "sold_since": "2026-12-18"
-            },
-            {
               "kind": "full",
               "ml": 60,
               "price": 2050,
               "first_seen": "2026-12-22",
               "sold_since": "2026-12-22"
-            },
-            {
-              "kind": "leftover",
-              "ml": 70,
-              "price": 1100,
-              "first_seen": "2026-12-18",
-              "sold_since": "2026-12-18"
-            },
-            {
-              "kind": "full",
-              "ml": 100,
-              "price": 1550,
-              "first_seen": "2026-12-18",
-              "sold_since": "2026-12-18"
             }
           ],
           "image": "images/mahd-al-dhahab--og-perfume.jpg",
@@ -106519,7 +106504,7 @@
               "ml": 10,
               "price": 380,
               "first_seen": "2026-07-19",
-              "sold_since": "2026-12-24"
+              "sold_since": "2026-12-25"
             },
             {
               "kind": "leftover",
@@ -106567,7 +106552,7 @@
               "ml": 100,
               "price": 1600,
               "first_seen": "2026-07-19",
-              "sold_since": "2026-12-24"
+              "sold_since": "2026-12-25"
             }
           ],
           "image": "images/marwa--og-perfume.jpg",
@@ -163148,8 +163133,8 @@
               "kind": "leftover",
               "ml": 50,
               "price": 975,
-              "first_seen": "2026-12-18",
-              "sold_since": "2026-12-18"
+              "first_seen": "2026-12-25",
+              "sold_since": "2026-12-25"
             },
             {
               "kind": "leftover",
@@ -163162,15 +163147,15 @@
               "kind": "full",
               "ml": 100,
               "price": 2200,
-              "first_seen": "2026-12-18",
-              "sold_since": "2026-12-18"
+              "first_seen": "2026-12-25",
+              "sold_since": "2026-12-25"
             },
             {
               "kind": "full",
               "ml": 150,
               "price": 2900,
               "first_seen": "2026-07-31",
-              "sold_since": "2026-12-24"
+              "sold_since": "2026-12-25"
             }
           ],
           "image": "images/supremacy-not-only-intense--og-perfume.jpg",
@@ -191744,7 +191729,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1750,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-25"
             }
           ],
           "image": "images/ateeq--og-perfume.jpg",
@@ -223668,6 +223654,26 @@
           ],
           "image": "images/viva-milk-shake--emaratiscents.jpg",
           "product_url": "https://emaratiscents.com/products/viva-milk-shake"
+        },
+        {
+          "name": "og-perfume",
+          "url": "https://og-perfume.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 310,
+              "first_seen": "2026-12-25"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2750,
+              "first_seen": "2026-12-25"
+            }
+          ],
+          "image": "images/viva-milk-shake--og-perfume.jpg",
+          "product_url": "https://og-perfume.com/products/viva-milk-shake"
         }
       ],
       "_hero_source": "emaratiscents"
@@ -223695,6 +223701,26 @@
           ],
           "image": "images/viva-havana-banana--emaratiscents.jpg",
           "product_url": "https://emaratiscents.com/products/viva-havana-banana"
+        },
+        {
+          "name": "og-perfume",
+          "url": "https://og-perfume.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 310,
+              "first_seen": "2026-12-25"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2750,
+              "first_seen": "2026-12-25"
+            }
+          ],
+          "image": "images/viva-havana-banana--og-perfume.jpg",
+          "product_url": "https://og-perfume.com/products/viva-havana-banana"
         }
       ],
       "_hero_source": "emaratiscents"
@@ -223722,6 +223748,26 @@
           ],
           "image": "images/viva-mango-oud--emaratiscents.jpg",
           "product_url": "https://emaratiscents.com/products/viva-mango-oud"
+        },
+        {
+          "name": "og-perfume",
+          "url": "https://og-perfume.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 310,
+              "first_seen": "2026-12-25"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2750,
+              "first_seen": "2026-12-25"
+            }
+          ],
+          "image": "images/viva-mango-oud--og-perfume.jpg",
+          "product_url": "https://og-perfume.com/products/viva-mango-oud"
         }
       ],
       "_hero_source": "emaratiscents"
@@ -223776,6 +223822,26 @@
           ],
           "image": "images/viva-tiramisu--emaratiscents.jpg",
           "product_url": "https://emaratiscents.com/products/viva-tiramisu"
+        },
+        {
+          "name": "og-perfume",
+          "url": "https://og-perfume.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 310,
+              "first_seen": "2026-12-25"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2750,
+              "first_seen": "2026-12-25"
+            }
+          ],
+          "image": "images/viva-tiramisu--og-perfume.jpg",
+          "product_url": "https://og-perfume.com/products/viva-tiramisu"
         }
       ],
       "_hero_source": "emaratiscents"
@@ -223803,6 +223869,26 @@
           ],
           "image": "images/viva-matcha-cookie--emaratiscents.jpg",
           "product_url": "https://emaratiscents.com/products/viva-matcha-cookie"
+        },
+        {
+          "name": "og-perfume",
+          "url": "https://og-perfume.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 310,
+              "first_seen": "2026-12-25"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2750,
+              "first_seen": "2026-12-25"
+            }
+          ],
+          "image": "images/viva-matcha-cookie--og-perfume.jpg",
+          "product_url": "https://og-perfume.com/products/viva-matcha-cookie"
         }
       ],
       "_hero_source": "emaratiscents"
@@ -223830,6 +223916,26 @@
           ],
           "image": "images/viva-macaron--emaratiscents.jpg",
           "product_url": "https://emaratiscents.com/products/viva-macaron"
+        },
+        {
+          "name": "og-perfume",
+          "url": "https://og-perfume.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 310,
+              "first_seen": "2026-12-25"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2750,
+              "first_seen": "2026-12-25"
+            }
+          ],
+          "image": "images/viva-macaron--og-perfume.jpg",
+          "product_url": "https://og-perfume.com/products/viva-macaron"
         }
       ],
       "_hero_source": "emaratiscents"
@@ -244889,6 +244995,171 @@
         }
       ],
       "_hero_source": "sniffz"
+    },
+    {
+      "id": "safari-la-femme",
+      "name_ar": "Safari La Femme",
+      "name_en": "Safari La Femme",
+      "brand": "Abdul Samad Al Qurashi",
+      "category": "niche",
+      "dupe_of": [],
+      "image": "images/safari-la-femme.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "og-perfume",
+          "url": "https://og-perfume.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 530,
+              "first_seen": "2026-12-25"
+            },
+            {
+              "kind": "full",
+              "ml": 75,
+              "price": 3750,
+              "first_seen": "2026-12-25"
+            }
+          ],
+          "image": "images/safari-la-femme--og-perfume.jpg",
+          "product_url": "https://og-perfume.com/products/safari-la-femme"
+        }
+      ],
+      "_hero_source": "og-perfume"
+    },
+    {
+      "id": "body-oud-candy",
+      "name_ar": "Body Oud Candy",
+      "name_en": "Body Oud Candy",
+      "brand": "Abdul Samad Al Qurashi",
+      "category": "niche",
+      "dupe_of": [],
+      "image": "images/body-oud-candy.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "og-perfume",
+          "url": "https://og-perfume.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 310,
+              "first_seen": "2026-12-25"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2750,
+              "first_seen": "2026-12-25"
+            }
+          ],
+          "image": "images/body-oud-candy--og-perfume.jpg",
+          "product_url": "https://og-perfume.com/products/body-oud-candy"
+        }
+      ],
+      "_hero_source": "og-perfume"
+    },
+    {
+      "id": "viva-la-vida",
+      "name_ar": "Viva La Vida",
+      "name_en": "Viva La Vida",
+      "brand": "Abdul Samad Al Qurashi",
+      "category": "niche",
+      "dupe_of": [],
+      "image": "images/viva-la-vida.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "og-perfume",
+          "url": "https://og-perfume.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 310,
+              "first_seen": "2026-12-25"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2750,
+              "first_seen": "2026-12-25"
+            }
+          ],
+          "image": "images/viva-la-vida--og-perfume.jpg",
+          "product_url": "https://og-perfume.com/products/viva-la-vida"
+        }
+      ],
+      "_hero_source": "og-perfume"
+    },
+    {
+      "id": "viva-la-oud",
+      "name_ar": "Viva La Oud",
+      "name_en": "Viva La Oud",
+      "brand": "Abdul Samad Al Qurashi",
+      "category": "niche",
+      "dupe_of": [],
+      "image": "images/viva-la-oud.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "og-perfume",
+          "url": "https://og-perfume.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 310,
+              "first_seen": "2026-12-25"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2750,
+              "first_seen": "2026-12-25"
+            }
+          ],
+          "image": "images/viva-la-oud--og-perfume.jpg",
+          "product_url": "https://og-perfume.com/products/viva-la-oud"
+        }
+      ],
+      "_hero_source": "og-perfume"
+    },
+    {
+      "id": "viva-la-rose",
+      "name_ar": "Viva La Rose",
+      "name_en": "Viva La Rose",
+      "brand": "Abdul Samad Al Qurashi",
+      "category": "niche",
+      "dupe_of": [],
+      "image": "images/viva-la-rose.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "og-perfume",
+          "url": "https://og-perfume.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 310,
+              "first_seen": "2026-12-25"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2750,
+              "first_seen": "2026-12-25"
+            }
+          ],
+          "image": "images/viva-la-rose--og-perfume.jpg",
+          "product_url": "https://og-perfume.com/products/viva-la-rose"
+        }
+      ],
+      "_hero_source": "og-perfume"
     }
   ]
 }
