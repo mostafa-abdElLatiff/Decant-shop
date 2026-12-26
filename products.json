@@ -2220,7 +2220,8 @@
               "kind": "leftover",
               "ml": 50,
               "price": 1075,
-              "first_seen": "2026-07-27"
+              "first_seen": "2026-07-27",
+              "sold_since": "2026-12-26"
             },
             {
               "kind": "full",
@@ -181999,8 +182000,9 @@
             {
               "kind": "full",
               "ml": 150,
-              "price": 1700,
-              "first_seen": "2026-07-18"
+              "price": 1600,
+              "first_seen": "2026-07-18",
+              "prev_price": 1700
             }
           ],
           "image": "images/white-regent-diamond--eldesoki-fragrances.jpg",
@@ -194548,6 +194550,20 @@
           ],
           "image": "images/boom-blue--og-perfume.jpg",
           "product_url": "https://og-perfume.com/products/boom-blue"
+        },
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 200,
+              "price": 1500,
+              "first_seen": "2026-12-26"
+            }
+          ],
+          "image": "images/boom-blue--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/boom-blue-assaf-200ml-%d8%a8%d9%88%d9%85-%d8%a8%d9%84%d9%88-200%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d8%b9%d8%b3%d8%a7%d9%81/"
         }
       ],
       "_hero_source": "emaratiscents",
