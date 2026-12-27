@@ -884,6 +884,13 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 100,
+              "price": 5300,
+              "first_seen": "2026-12-27",
+              "sold_since": "2026-12-27"
+            },
+            {
+              "kind": "full",
               "ml": 200,
               "price": 6000,
               "first_seen": "2026-12-27",
@@ -12063,11 +12070,11 @@
               "ml": 100,
               "price": 9500,
               "first_seen": "2026-07-23",
-              "sold_since": "2026-12-24"
+              "sold_since": "2026-12-27"
             }
           ],
           "image": "images/aqva-pour-homme-edt--mazaya.jpg",
-          "product_url": "https://mazaya.eg/en/aqva-pour-homme-edt-100-ml"
+          "product_url": "https://mazaya.eg/en/bvlgari-aqva-pour-homme-edt-100ml"
         },
         {
           "name": "feel22",
@@ -26808,7 +26815,8 @@
               "kind": "full",
               "ml": 100,
               "price": 2850,
-              "first_seen": "2026-10-15"
+              "first_seen": "2026-10-15",
+              "sold_since": "2026-12-27"
             }
           ],
           "image": "images/blue-laverne--mazaya.jpg",
@@ -63119,6 +63127,13 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 30,
+              "price": 9500,
+              "first_seen": "2026-12-27",
+              "sold_since": "2026-12-27"
+            },
+            {
+              "kind": "full",
               "ml": 100,
               "price": 15800,
               "first_seen": "2026-09-21",
@@ -84597,7 +84612,8 @@
               "kind": "full",
               "ml": 100,
               "price": 35500,
-              "first_seen": "2026-09-27"
+              "first_seen": "2026-09-27",
+              "sold_since": "2026-12-27"
             }
           ],
           "image": "images/jubilation-40--mazaya.jpg",
@@ -107730,8 +107746,7 @@
               "kind": "full",
               "ml": 100,
               "price": 23550,
-              "first_seen": "2026-07-29",
-              "sold_since": "2026-12-24"
+              "first_seen": "2026-07-29"
             }
           ],
           "image": "images/meant-to-be-seen--mazaya.jpg",
@@ -169208,7 +169223,8 @@
               "kind": "full",
               "ml": 100,
               "price": 955,
-              "first_seen": "2026-07-23"
+              "first_seen": "2026-07-23",
+              "sold_since": "2026-12-27"
             }
           ],
           "image": "images/titanium-edp--mazaya.jpg",
