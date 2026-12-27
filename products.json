@@ -12444,7 +12444,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1949,
+              "price": 2430,
               "first_seen": "2026-07-23"
             },
             {
@@ -40909,7 +40909,7 @@
             {
               "kind": "full",
               "ml": 150,
-              "price": 1949,
+              "price": 2356,
               "first_seen": "2026-07-23"
             },
             {
@@ -57701,21 +57701,21 @@
             {
               "kind": "full",
               "ml": 50,
-              "price": 1557,
+              "price": 4999,
               "first_seen": "2026-07-23",
               "sold_since": "2026-07-23"
             },
             {
               "kind": "full",
               "ml": 100,
-              "price": 8355,
+              "price": 8445,
               "first_seen": "2026-07-23",
               "sold_since": "2026-10-20"
             },
             {
               "kind": "full",
               "ml": 200,
-              "price": 11798,
+              "price": 12499,
               "first_seen": "2026-07-23"
             }
           ],
@@ -148572,7 +148572,7 @@
             {
               "kind": "full",
               "ml": 150,
-              "price": 1949,
+              "price": 2394,
               "first_seen": "2026-12-21"
             }
           ],
@@ -158261,7 +158261,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1949,
+              "price": 2394,
               "first_seen": "2026-07-23"
             }
           ],
@@ -163305,7 +163305,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2089,
+              "price": 2221,
               "first_seen": "2026-07-23"
             },
             {
@@ -245334,6 +245334,39 @@
         }
       ],
       "_hero_source": "roseperfume"
+    },
+    {
+      "id": "ibraq-balas-rose-eau-de-parfum-unisex",
+      "name_ar": "Ibraq Balas Rose Eau de Parfum Unisex",
+      "name_en": "Ibraq Balas Rose Eau de Parfum Unisex",
+      "brand": "Ibrahim Al qurashi",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/ibraq-balas-rose-eau-de-parfum-unisex.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "feel22",
+          "url": "https://eg.feel22.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 75,
+              "price": 1615,
+              "first_seen": "2026-12-27"
+            },
+            {
+              "kind": "full",
+              "ml": 150,
+              "price": 2394,
+              "first_seen": "2026-12-27"
+            }
+          ],
+          "image": "images/ibraq-balas-rose-eau-de-parfum-unisex--feel22.jpg",
+          "product_url": "https://eg.feel22.com/products/ibrahim-al-qurashi-ibraq-balas-rose-eau-de-parfum-unisex"
+        }
+      ],
+      "_hero_source": "feel22"
     }
   ]
 }
