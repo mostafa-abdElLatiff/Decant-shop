@@ -15790,15 +15790,13 @@
               "kind": "decant",
               "ml": 5,
               "price": 140,
-              "first_seen": "2026-07-20",
-              "sold_since": "2026-12-18"
+              "first_seen": "2026-07-20"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 260,
-              "first_seen": "2026-07-20",
-              "sold_since": "2026-12-03"
+              "first_seen": "2026-07-20"
             },
             {
               "kind": "decant",
@@ -55167,19 +55165,22 @@
               "kind": "decant",
               "ml": 5,
               "price": 90,
-              "first_seen": "2026-07-20"
+              "first_seen": "2026-07-20",
+              "sold_since": "2026-12-27"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 150,
-              "first_seen": "2026-07-20"
+              "first_seen": "2026-07-20",
+              "sold_since": "2026-12-27"
             },
             {
               "kind": "decant",
               "ml": 30,
               "price": 450,
-              "first_seen": "2026-07-20"
+              "first_seen": "2026-07-20",
+              "sold_since": "2026-12-27"
             },
             {
               "kind": "full",
@@ -198659,8 +198660,7 @@
               "kind": "decant",
               "ml": 10,
               "price": 210,
-              "first_seen": "2026-08-30",
-              "sold_since": "2026-12-03"
+              "first_seen": "2026-08-30"
             },
             {
               "kind": "decant",
@@ -198672,7 +198672,8 @@
               "kind": "decant",
               "ml": 50,
               "price": 900,
-              "first_seen": "2026-12-20"
+              "first_seen": "2026-12-20",
+              "sold_since": "2026-12-27"
             },
             {
               "kind": "full",
@@ -245383,6 +245384,33 @@
         }
       ],
       "_hero_source": "feel22"
+    },
+    {
+      "id": "ex-parfum-lahab-30ml-edp",
+      "name_ar": "",
+      "name_en": "EX Parfum Lahab 30ml EDP",
+      "brand": "EX",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/ex-parfum-lahab-30ml-edp.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "roseperfume",
+          "url": "https://roseperfume.online/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 30,
+              "price": 150,
+              "first_seen": "2026-12-27"
+            }
+          ],
+          "image": "images/ex-parfum-lahab-30ml-edp--roseperfume.jpg",
+          "product_url": "https://roseperfume.online/products/ex-parfum-lahab-30ml-edp"
+        }
+      ],
+      "_hero_source": "roseperfume"
     }
   ]
 }
