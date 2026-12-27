@@ -54485,8 +54485,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 4350,
-              "first_seen": "2026-09-27"
+              "price": 3750,
+              "first_seen": "2026-09-27",
+              "prev_price": 4350
             },
             {
               "kind": "full",
@@ -80462,8 +80463,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 5950,
-              "first_seen": "2026-08-02"
+              "price": 5200,
+              "first_seen": "2026-08-02",
+              "prev_price": 5950
             }
           ],
           "image": "images/invictus-victory-elixir--eldesoki-fragrances.jpg",
@@ -141678,7 +141680,8 @@
               "kind": "leftover",
               "ml": 50,
               "price": 1025,
-              "first_seen": "2026-09-05"
+              "first_seen": "2026-09-05",
+              "sold_since": "2026-12-27"
             },
             {
               "kind": "full",
@@ -235726,7 +235729,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2300,
+              "price": 2650,
               "first_seen": "2026-12-03"
             }
           ],
