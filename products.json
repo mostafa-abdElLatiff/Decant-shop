@@ -26614,8 +26614,9 @@
             {
               "kind": "full",
               "ml": 150,
-              "price": 1750,
+              "price": 1700,
               "first_seen": "2026-07-18",
+              "prev_price": 1750,
               "sold_since": "2026-11-14"
             }
           ],
@@ -26882,6 +26883,12 @@
               "price": 1200,
               "first_seen": "2026-07-18",
               "sold_since": "2026-09-21"
+            },
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1550,
+              "first_seen": "2026-12-28"
             },
             {
               "kind": "full",
@@ -40711,6 +40718,20 @@
           ],
           "image": "images/cuir-150ml-al-majed-oud--og-perfume.jpg",
           "product_url": "https://og-perfume.com/products/cuir-150ml-al-majed-oud"
+        },
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 150,
+              "price": 2600,
+              "first_seen": "2026-12-28"
+            }
+          ],
+          "image": "images/cuir-150ml-al-majed-oud--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/cuir-150ml-al-majed-oud-%d9%83%d9%88%d9%8a%d8%b1-150%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d8%a7%d8%ac%d8%af-%d9%84%d9%84%d8%b9%d9%88%d8%af/"
         }
       ],
       "_hero_source": "og-perfume",
@@ -50789,7 +50810,14 @@
               "kind": "full",
               "ml": 15,
               "price": 1850,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-28"
+            },
+            {
+              "kind": "full",
+              "ml": 260,
+              "price": 1750,
+              "first_seen": "2026-12-28"
             }
           ],
           "image": "images/elviera-edition-ladore-set-jean-antoine-200ml-4--eldesoki-fragrances.jpg",
@@ -60574,8 +60602,7 @@
               "kind": "full",
               "ml": 100,
               "price": 750,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-10-15"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/fortnight-for-men--eldesoki-fragrances.jpg",
@@ -67401,7 +67428,7 @@
             {
               "kind": "full",
               "ml": 150,
-              "price": 1500,
+              "price": 1700,
               "first_seen": "2026-07-19"
             }
           ],
@@ -89465,9 +89492,9 @@
             {
               "kind": "full",
               "ml": 200,
-              "price": 2450,
+              "price": 2350,
               "first_seen": "2026-07-18",
-              "sold_since": "2026-12-11"
+              "prev_price": 2450
             }
           ],
           "image": "images/king-tobacco-laverne--eldesoki-fragrances.jpg",
@@ -99399,7 +99426,8 @@
               "kind": "full",
               "ml": 100,
               "price": 2250,
-              "first_seen": "2026-08-09"
+              "first_seen": "2026-08-09",
+              "sold_since": "2026-12-28"
             }
           ],
           "image": "images/legend-collection--eldesoki-fragrances.jpg",
@@ -108689,7 +108717,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1500,
+              "price": 1700,
               "first_seen": "2026-07-18"
             }
           ],
@@ -245448,6 +245476,33 @@
         }
       ],
       "_hero_source": "roseperfume"
+    },
+    {
+      "id": "elviera-ombra-set",
+      "name_ar": "باقة الفييرا اومبرا 260ملي عطور من جين انطوان",
+      "name_en": "Elviera Ombra Set &",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/elviera-ombra-set.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 260,
+              "price": 1750,
+              "first_seen": "2026-12-28"
+            }
+          ],
+          "image": "images/elviera-ombra-set--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/elviera-ombra-260ml-set-%d8%a8%d8%a7%d9%82%d8%a9-%d8%a7%d9%84%d9%81%d9%8a%d9%8a%d8%b1%d8%a7-%d8%a7%d9%88%d9%85%d8%a8%d8%b1%d8%a7-260%d9%85%d9%84%d9%8a-%d8%b9%d8%b7%d9%88%d8%b1-%d9%85%d9%86/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
     }
   ]
 }
