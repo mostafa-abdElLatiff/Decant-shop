@@ -245834,6 +245834,33 @@
         }
       ],
       "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "ethos-aoud-oud",
+      "name_ar": "Ethos Aoud Oud",
+      "name_en": "Ethos Aoud Oud",
+      "brand": "French Avenue",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/ethos-aoud-oud.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "dar.elarabia",
+          "url": "https://darelarabia.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2100,
+              "first_seen": "2026-12-29"
+            }
+          ],
+          "image": "images/ethos-aoud-oud--dar-elarabia.jpg",
+          "product_url": "https://darelarabia.com/products/ethos-aoud-oud"
+        }
+      ],
+      "_hero_source": "dar.elarabia"
     }
   ]
 }
