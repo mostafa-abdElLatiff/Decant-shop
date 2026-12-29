@@ -1709,9 +1709,8 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1650,
-              "first_seen": "2026-07-30",
-              "sold_since": "2026-12-01"
+              "price": 1675,
+              "first_seen": "2026-07-30"
             }
           ],
           "image": "images/9pm--eldesoki-fragrances.jpg",
@@ -1927,9 +1926,8 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1600,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-10-06"
+              "price": 1700,
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/9pm-elixir--eldesoki-fragrances.jpg",
@@ -2226,7 +2224,8 @@
               "kind": "decant",
               "ml": 10,
               "price": 210,
-              "first_seen": "2026-08-01"
+              "first_seen": "2026-08-01",
+              "sold_since": "2026-12-29"
             },
             {
               "kind": "leftover",
@@ -2597,9 +2596,8 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1675,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-08-15"
+              "price": 1700,
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/9pm-rebel--eldesoki-fragrances.jpg",
@@ -48220,6 +48218,12 @@
           "url": "https://eldesoki-fragrances.com/",
           "offers": [
             {
+              "kind": "decant",
+              "ml": 1,
+              "price": 95,
+              "first_seen": "2026-12-29"
+            },
+            {
               "kind": "full",
               "ml": 200,
               "price": 4850,
@@ -48228,7 +48232,7 @@
             }
           ],
           "image": "images/dylan-blue--eldesoki-fragrances.jpg",
-          "product_url": "https://eldesoki-fragrances.com/product/versace-dylan-blue-200ml%d9%81%d9%8a%d8%b1%d8%b3%d8%a7%d8%aa%d8%b4%d9%8a-%d8%af%d9%8a%d9%84%d8%a7%d9%86-%d8%a8%d9%84%d9%88-%d9%a2%d9%a0%d9%a0%d9%85%d9%84%d9%8a-%d9%85%d8%a7%d8%b3%d8%aa%d8%b1/"
+          "product_url": "https://eldesoki-fragrances.com/product/versace-dylan-blue-1ml/"
         },
         {
           "name": "perfuzone",
@@ -56854,6 +56858,20 @@
           ],
           "image": "images/exotic-rose--sniffz.jpg",
           "product_url": "https://sniffz-eg.com/products/french-avenue-exotic-rose"
+        },
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1400,
+              "first_seen": "2026-12-29"
+            }
+          ],
+          "image": "images/exotic-rose--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/exotic-rose-100ml-%d8%a7%d9%83%d8%b3%d9%88%d8%aa%d9%83-%d8%b1%d9%88%d8%b2-100%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d9%81%d8%b1%d9%8a%d9%86%d8%b4-%d8%a7%d9%81%d9%8a%d9%86%d9%88/"
         }
       ],
       "_hero_source": "og-perfume",
@@ -62666,7 +62684,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1500,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2026-12-29"
             }
           ],
           "image": "images/french-tobacco--eldesoki-fragrances.jpg",
@@ -71369,9 +71388,8 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1500,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-16"
+              "price": 1650,
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/hawas-for-him-ice--eldesoki-fragrances.jpg",
@@ -88358,9 +88376,8 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1475,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-11-30"
+              "price": 1525,
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/khamrah-qahwa--eldesoki-fragrances.jpg",
@@ -101436,8 +101453,7 @@
               "kind": "full",
               "ml": 150,
               "price": 2150,
-              "first_seen": "2026-07-18",
-              "prev_price": 2300
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/liquid-brun-limited-edition--eldesoki-fragrances.jpg",
@@ -106455,8 +106471,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1875,
-              "first_seen": "2026-08-13",
-              "sold_since": "2026-12-24"
+              "first_seen": "2026-08-13"
             }
           ],
           "image": "images/marmara--eldesoki-fragrances.jpg",
@@ -121666,9 +121681,8 @@
             {
               "kind": "full",
               "ml": 150,
-              "price": 1700,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-05"
+              "price": 1775,
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/nude-coral-diamond--eldesoki-fragrances.jpg",
@@ -152825,9 +152839,8 @@
             {
               "kind": "full",
               "ml": 75,
-              "price": 2475,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
+              "price": 2775,
+              "first_seen": "2026-07-19"
             }
           ],
           "image": "images/shaghaf-oud-tonka--eldesoki-fragrances.jpg",
@@ -172398,9 +172411,8 @@
             {
               "kind": "full",
               "ml": 90,
-              "price": 1875,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-07-19"
+              "price": 2000,
+              "first_seen": "2026-07-19"
             }
           ],
           "image": "images/turathi-blue-afnan--eldesoki-fragrances.jpg",
@@ -177062,7 +177074,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1575,
+              "price": 1650,
               "first_seen": "2026-09-02"
             }
           ],
@@ -212129,6 +212141,20 @@
           ],
           "image": "images/revolt-uprising--roseperfume.jpg",
           "product_url": "https://roseperfume.online/products/revolt-uprising-100ml-eau-de-parfum-arabiyat-prestige"
+        },
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1775,
+              "first_seen": "2026-12-29"
+            }
+          ],
+          "image": "images/revolt-uprising--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/revolt-uprising-100ml-arabiyat-%d8%b1%d9%8a%da%a4%d9%88%d9%84%d8%aa-%d8%a7%d8%a8-%d8%b1%d8%a7%d9%8a%d8%b2%d9%86%d8%ac-%d9%85%d9%86-%d8%b9%d8%b1%d8%a8%d9%8a%d8%a7%d8%aa-%d8%a8%d8%b1%d9%8a%d8%b3/"
         }
       ],
       "_hero_source": "emaratiscents"
@@ -221808,8 +221834,9 @@
             {
               "kind": "full",
               "ml": 90,
-              "price": 7750,
-              "first_seen": "2026-10-12"
+              "price": 7200,
+              "first_seen": "2026-10-12",
+              "prev_price": 7750
             }
           ],
           "image": "images/al-qurashi-blend-abdul-samad-al-qurashi--eldesoki-fragrances.jpg",
@@ -231612,8 +231639,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1800,
-              "first_seen": "2026-11-28"
+              "price": 1575,
+              "first_seen": "2026-11-28",
+              "prev_price": 1800
             }
           ],
           "image": "images/azure-oud--eldesoki-fragrances.jpg",
@@ -240361,7 +240389,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2750,
+              "price": 2975,
               "first_seen": "2026-12-13"
             }
           ],
@@ -240388,7 +240416,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 2750,
+              "price": 2975,
               "first_seen": "2026-12-13"
             }
           ],
@@ -244594,6 +244622,20 @@
           ],
           "image": "images/swiss-arabian-vanilla-01--sniffz.jpg",
           "product_url": "https://sniffz-eg.com/products/swiss-arabian-vanilla-01"
+        },
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 50,
+              "price": 2800,
+              "first_seen": "2026-12-29"
+            }
+          ],
+          "image": "images/swiss-arabian-vanilla-01--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/vanilla-01-50ml-swiss-arabian-%d9%81%d8%a7%d9%86%d9%8a%d9%84%d8%a7-01-50%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d8%b3%d9%88%d9%8a%d8%b3-%d8%a7%d8%b1%d8%a7%d8%a8%d9%8a%d8%a7%d9%86/"
         }
       ],
       "_hero_source": "sniffz"
@@ -244935,8 +244977,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1400,
-              "first_seen": "2026-12-19",
-              "prev_price": 1575
+              "first_seen": "2026-12-19"
             }
           ],
           "image": "images/khamra-waha--eldesoki-fragrances.jpg",
@@ -246236,6 +246277,114 @@
           ],
           "image": "images/elviera-ombra-set--eldesoki-fragrances.jpg",
           "product_url": "https://eldesoki-fragrances.com/product/elviera-ombra-260ml-set-%d8%a8%d8%a7%d9%82%d8%a9-%d8%a7%d9%84%d9%81%d9%8a%d9%8a%d8%b1%d8%a7-%d8%a7%d9%88%d9%85%d8%a8%d8%b1%d8%a7-260%d9%85%d9%84%d9%8a-%d8%b9%d8%b7%d9%88%d8%b1-%d9%85%d9%86/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "lutfah-beyond-arabiyat",
+      "name_ar": "لطفة بيوند 100ملي من عربيات بريستيچ",
+      "name_en": "Lutfah Beyond Arabiyat &",
+      "brand": "Arabiyat Prestige",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/lutfah-beyond-arabiyat.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1300,
+              "first_seen": "2026-12-29"
+            }
+          ],
+          "image": "images/lutfah-beyond-arabiyat--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/lutfah-beyond-100ml-arabiyat-%d9%84%d8%b7%d9%81%d8%a9-%d8%a8%d9%8a%d9%88%d9%86%d8%af-100%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d8%b9%d8%b1%d8%a8%d9%8a%d8%a7%d8%aa-%d8%a8%d8%b1%d9%8a%d8%b3%d8%aa%d9%8a/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "versace-eros-najm",
+      "name_ar": "Versace Eros Najm 1ml",
+      "name_en": "Versace Eros Najm",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/versace-eros-najm.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 1,
+              "price": 95,
+              "first_seen": "2026-12-29"
+            }
+          ],
+          "image": "images/versace-eros-najm--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/versace-eros-najm-1ml/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "invictus-victory-1",
+      "name_ar": "Invictus Victory 1.5ml",
+      "name_en": "Invictus Victory 1.",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/invictus-victory-1.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 105,
+              "first_seen": "2026-12-29"
+            }
+          ],
+          "image": "images/invictus-victory-1--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/invictus-victory-1-5ml/"
+        }
+      ],
+      "_hero_source": "eldesoki-fragrances"
+    },
+    {
+      "id": "scandal-le-parfum-edp-intense-pour-homme-1",
+      "name_ar": "Scandal Le parfum Edp intense pour homme 1.5ml",
+      "name_en": "Scandal Le parfum Edp intense pour homme 1.",
+      "brand": "",
+      "category": "",
+      "dupe_of": [],
+      "image": "images/scandal-le-parfum-edp-intense-pour-homme-1.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 105,
+              "first_seen": "2026-12-29"
+            }
+          ],
+          "image": "images/scandal-le-parfum-edp-intense-pour-homme-1--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/scandal-le-parfum-edp-intense-pour-homme-1-5ml/"
         }
       ],
       "_hero_source": "eldesoki-fragrances"
