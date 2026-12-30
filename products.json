@@ -27884,6 +27884,13 @@
               "sold_since": "2026-12-30"
             },
             {
+              "kind": "full",
+              "ml": 20,
+              "price": 175,
+              "first_seen": "2026-12-30",
+              "sold_since": "2026-12-30"
+            },
+            {
               "kind": "decant",
               "ml": 30,
               "price": 350,
@@ -88889,13 +88896,15 @@
               "kind": "decant",
               "ml": 5,
               "price": 75,
-              "first_seen": "2026-07-20"
+              "first_seen": "2026-07-20",
+              "sold_since": "2026-12-30"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 125,
-              "first_seen": "2026-07-20"
+              "first_seen": "2026-07-20",
+              "sold_since": "2026-12-30"
             },
             {
               "kind": "decant",
@@ -88905,10 +88914,17 @@
               "sold_since": "2026-08-28"
             },
             {
+              "kind": "decant",
+              "ml": 60,
+              "price": 450,
+              "first_seen": "2026-12-30"
+            },
+            {
               "kind": "full",
               "ml": 100,
-              "price": 625,
-              "first_seen": "2026-07-20"
+              "price": 700,
+              "first_seen": "2026-07-20",
+              "sold_since": "2026-12-30"
             }
           ],
           "image": "images/khumar-cafe--roseperfume.jpg",
@@ -106159,8 +106175,7 @@
               "kind": "decant",
               "ml": 30,
               "price": 525,
-              "first_seen": "2026-07-20",
-              "prev_price": 620
+              "first_seen": "2026-07-20"
             },
             {
               "kind": "full",
@@ -245179,7 +245194,8 @@
               "kind": "full",
               "ml": 100,
               "price": 2500,
-              "first_seen": "2026-12-23"
+              "first_seen": "2026-12-23",
+              "sold_since": "2026-12-30"
             }
           ],
           "product_url": "https://roseperfume.online/products/belgravia-by-maison-asrar-100ml-edp",
