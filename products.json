@@ -32822,7 +32822,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1375,
+              "price": 1400,
               "first_seen": "2026-12-13"
             }
           ],
@@ -72055,8 +72055,9 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1750,
-              "first_seen": "2026-08-05"
+              "price": 1500,
+              "first_seen": "2026-08-05",
+              "prev_price": 1750
             }
           ],
           "image": "images/hawas-london--eldesoki-fragrances.jpg",
@@ -79484,8 +79485,9 @@
             {
               "kind": "leftover",
               "ml": 50,
-              "price": 1200,
-              "first_seen": "2026-12-19"
+              "price": 1175,
+              "first_seen": "2026-12-19",
+              "prev_price": 1200
             }
           ],
           "image": "images/intense--eldesoki-fragrances.jpg",
@@ -119944,6 +119946,20 @@
           ],
           "image": "images/noir-150ml-al-majed-oud--sniffz.jpg",
           "product_url": "https://sniffz-eg.com/products/al-majed-oud-noir"
+        },
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 150,
+              "price": 2600,
+              "first_seen": "2026-12-30"
+            }
+          ],
+          "image": "images/noir-150ml-al-majed-oud--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/noir-al-majed-oud-150ml-%d9%86%d9%88%d8%a7%d8%b1-150%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d8%a7%d8%ac%d8%af-%d9%84%d9%84%d8%b9%d9%88%d8%af/"
         }
       ],
       "_hero_source": "og-perfume",
@@ -151680,6 +151696,20 @@
           ],
           "image": "images/serious-al-majed-oud--og-perfume.jpg",
           "product_url": "https://og-perfume.com/products/serious-al-majed-oud"
+        },
+        {
+          "name": "eldesoki-fragrances",
+          "url": "https://eldesoki-fragrances.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2550,
+              "first_seen": "2026-12-30"
+            }
+          ],
+          "image": "images/serious-al-majed-oud--eldesoki-fragrances.jpg",
+          "product_url": "https://eldesoki-fragrances.com/product/serious-100ml-al-majed-oud-%d8%b3%d9%8a%d8%b1%d9%8a%d9%88%d8%b3-100%d9%85%d9%84%d9%8a-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d8%a7%d8%ac%d8%af-%d9%84%d9%84%d8%b9%d9%88%d8%af/"
         }
       ],
       "_hero_source": "og-perfume",
@@ -214927,8 +214957,7 @@
               "kind": "full",
               "ml": 200,
               "price": 2100,
-              "first_seen": "2026-11-24",
-              "sold_since": "2026-12-03"
+              "first_seen": "2026-11-24"
             }
           ],
           "image": "images/attacks-blue--eldesoki-fragrances.jpg",
@@ -238456,7 +238485,7 @@
             {
               "kind": "full",
               "ml": 100,
-              "price": 1550,
+              "price": 1650,
               "first_seen": "2026-12-07"
             }
           ],
