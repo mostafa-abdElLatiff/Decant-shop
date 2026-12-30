@@ -14735,6 +14735,12 @@
               "first_seen": "2026-09-03"
             },
             {
+              "kind": "decant",
+              "ml": 40,
+              "price": 800,
+              "first_seen": "2026-12-30"
+            },
+            {
               "kind": "full",
               "ml": 100,
               "price": 2000,
@@ -27878,29 +27884,22 @@
               "kind": "decant",
               "ml": 5,
               "price": 75,
-              "first_seen": "2026-12-23",
-              "sold_since": "2026-12-23"
+              "first_seen": "2026-12-30",
+              "sold_since": "2026-12-30"
             },
             {
               "kind": "decant",
               "ml": 10,
               "price": 125,
-              "first_seen": "2026-12-23",
-              "sold_since": "2026-12-23"
-            },
-            {
-              "kind": "full",
-              "ml": 20,
-              "price": 175,
-              "first_seen": "2026-12-23",
-              "sold_since": "2026-12-23"
+              "first_seen": "2026-12-30",
+              "sold_since": "2026-12-30"
             },
             {
               "kind": "decant",
               "ml": 30,
               "price": 350,
-              "first_seen": "2026-12-23",
-              "sold_since": "2026-12-23"
+              "first_seen": "2026-12-30",
+              "sold_since": "2026-12-30"
             },
             {
               "kind": "full",
@@ -104076,7 +104075,8 @@
               "kind": "decant",
               "ml": 5,
               "price": 100,
-              "first_seen": "2026-07-20"
+              "first_seen": "2026-07-20",
+              "sold_since": "2026-12-30"
             },
             {
               "kind": "decant",
@@ -104089,12 +104089,19 @@
               "kind": "decant",
               "ml": 30,
               "price": 475,
-              "first_seen": "2026-07-20"
+              "first_seen": "2026-07-20",
+              "sold_since": "2026-12-30"
+            },
+            {
+              "kind": "decant",
+              "ml": 50,
+              "price": 800,
+              "first_seen": "2026-12-30"
             },
             {
               "kind": "full",
               "ml": 100,
-              "price": 1500,
+              "price": 1550,
               "first_seen": "2026-07-20"
             }
           ],
@@ -106187,14 +106194,14 @@
               "kind": "decant",
               "ml": 10,
               "price": 220,
-              "first_seen": "2026-07-20",
-              "sold_since": "2026-12-29"
+              "first_seen": "2026-07-20"
             },
             {
               "kind": "decant",
               "ml": 30,
-              "price": 620,
-              "first_seen": "2026-07-20"
+              "price": 525,
+              "first_seen": "2026-07-20",
+              "prev_price": 620
             },
             {
               "kind": "full",
@@ -124209,7 +124216,8 @@
               "kind": "decant",
               "ml": 50,
               "price": 700,
-              "first_seen": "2026-12-16"
+              "first_seen": "2026-12-16",
+              "sold_since": "2026-12-30"
             },
             {
               "kind": "full",
@@ -142305,7 +142313,8 @@
               "kind": "decant",
               "ml": 5,
               "price": 110,
-              "first_seen": "2026-07-20"
+              "first_seen": "2026-07-20",
+              "sold_since": "2026-12-30"
             },
             {
               "kind": "decant",
@@ -180622,6 +180631,12 @@
               "ml": 30,
               "price": 600,
               "first_seen": "2026-07-21"
+            },
+            {
+              "kind": "decant",
+              "ml": 45,
+              "price": 725,
+              "first_seen": "2026-12-30"
             },
             {
               "kind": "full",
@@ -245243,7 +245258,8 @@
               "kind": "decant",
               "ml": 30,
               "price": 925,
-              "first_seen": "2026-12-29"
+              "first_seen": "2026-12-29",
+              "sold_since": "2026-12-30"
             },
             {
               "kind": "full",
