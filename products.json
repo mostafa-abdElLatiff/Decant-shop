@@ -5853,8 +5853,8 @@
               "kind": "full",
               "ml": 15,
               "price": 225,
-              "first_seen": "2026-12-24",
-              "sold_since": "2026-12-24"
+              "first_seen": "2026-12-31",
+              "sold_since": "2026-12-31"
             },
             {
               "kind": "full",
@@ -20070,13 +20070,6 @@
               "ml": 50,
               "price": 700,
               "first_seen": "2026-12-24"
-            },
-            {
-              "kind": "decant",
-              "ml": 55,
-              "price": 825,
-              "first_seen": "2026-10-19",
-              "sold_since": "2026-12-24"
             },
             {
               "kind": "full",
@@ -82977,7 +82970,8 @@
               "kind": "full",
               "ml": 100,
               "price": 125,
-              "first_seen": "2026-01-01"
+              "first_seen": "2026-01-01",
+              "sold_since": "2026-12-31"
             }
           ],
           "image": "images/jad-rustic--roseperfume.jpg",
@@ -242197,13 +242191,6 @@
               "ml": 50,
               "price": 400,
               "first_seen": "2026-12-24",
-              "sold_since": "2026-12-24"
-            },
-            {
-              "kind": "full",
-              "ml": 100,
-              "price": 475,
-              "first_seen": "2026-12-16",
               "sold_since": "2026-12-24"
             }
           ],
