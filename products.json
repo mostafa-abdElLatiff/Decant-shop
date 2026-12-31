@@ -101301,8 +101301,9 @@
             {
               "kind": "full",
               "ml": 150,
-              "price": 2400,
-              "first_seen": "2026-07-19"
+              "price": 2350,
+              "first_seen": "2026-07-19",
+              "prev_price": 2400
             }
           ],
           "image": "images/liquid-brun-limited-edition--dar-elarabia.jpg",
@@ -209313,7 +209314,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1500,
-              "first_seen": "2026-11-09"
+              "first_seen": "2026-11-09",
+              "sold_since": "2026-12-31"
             }
           ],
           "image": "images/cedrus-blanc--dar-elarabia.jpg",
@@ -231179,7 +231181,8 @@
               "kind": "full",
               "ml": 90,
               "price": 4200,
-              "first_seen": "2026-11-18"
+              "first_seen": "2026-11-18",
+              "sold_since": "2026-12-31"
             }
           ],
           "image": "images/bun-shaikh--dar-elarabia.jpg",
@@ -231205,8 +231208,9 @@
             {
               "kind": "full",
               "ml": 90,
-              "price": 3950,
-              "first_seen": "2026-11-18"
+              "price": 3900,
+              "first_seen": "2026-11-18",
+              "prev_price": 3950
             }
           ],
           "image": "images/bin-ameer--dar-elarabia.jpg",
