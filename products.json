@@ -70299,6 +70299,13 @@
             },
             {
               "kind": "leftover",
+              "ml": 30,
+              "price": 465,
+              "first_seen": "2026-12-31",
+              "sold_since": "2026-12-31"
+            },
+            {
+              "kind": "leftover",
               "ml": 40,
               "price": 620,
               "first_seen": "2026-10-01",
@@ -139230,7 +139237,8 @@
               "kind": "full",
               "ml": 150,
               "price": 1650,
-              "first_seen": "2026-07-19"
+              "first_seen": "2026-07-19",
+              "sold_since": "2026-12-31"
             }
           ],
           "image": "images/purple-heart-diamond--og-perfume.jpg",
@@ -230774,7 +230782,8 @@
               "kind": "full",
               "ml": 100,
               "price": 4000,
-              "first_seen": "2026-11-22"
+              "first_seen": "2026-11-22",
+              "sold_since": "2026-12-31"
             }
           ],
           "image": "images/essence-of-casablanca--og-perfume.jpg",
@@ -243907,8 +243916,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1350,
-              "first_seen": "2026-12-16",
-              "sold_since": "2026-12-28"
+              "first_seen": "2026-12-16"
             }
           ],
           "image": "images/blue-oud-ahmed-al-maghribi--og-perfume.jpg",
