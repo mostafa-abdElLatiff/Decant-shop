@@ -2318,7 +2318,8 @@
               "kind": "decant",
               "ml": 5,
               "price": 110,
-              "first_seen": "2026-07-20"
+              "first_seen": "2026-07-20",
+              "sold_since": "2026-12-31"
             },
             {
               "kind": "decant",
@@ -82984,8 +82985,7 @@
               "kind": "full",
               "ml": 100,
               "price": 125,
-              "first_seen": "2026-01-01",
-              "sold_since": "2026-12-31"
+              "first_seen": "2026-01-01"
             }
           ],
           "image": "images/jad-rustic--roseperfume.jpg",
