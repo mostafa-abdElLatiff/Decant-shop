@@ -4969,6 +4969,20 @@
           ],
           "image": "images/ahl--og-perfume.jpg",
           "product_url": "https://og-perfume.com/products/ahl"
+        },
+        {
+          "name": "dar.elarabia",
+          "url": "https://darelarabia.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 60,
+              "price": 2750,
+              "first_seen": "2027-01-01"
+            }
+          ],
+          "image": "images/ahl--dar-elarabia.jpg",
+          "product_url": "https://darelarabia.com/products/ahl"
         }
       ],
       "_hero_source": "og-perfume",
@@ -120699,8 +120713,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1850,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-11-04"
+              "first_seen": "2026-07-19"
             }
           ],
           "image": "images/nomad--dar-elarabia.jpg",
