@@ -2198,7 +2198,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1950,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2027-01-01"
             }
           ],
           "image": "images/9pm-night-out--emaratiscents.jpg",
@@ -6384,7 +6385,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1550,
-              "first_seen": "2026-07-18"
+              "first_seen": "2026-07-18",
+              "sold_since": "2027-01-01"
             }
           ],
           "image": "images/al-nashama-caprice--emaratiscents.jpg",
@@ -19243,7 +19245,8 @@
               "kind": "full",
               "ml": 100,
               "price": 950,
-              "first_seen": "2026-09-07"
+              "first_seen": "2026-09-07",
+              "sold_since": "2027-01-01"
             }
           ],
           "image": "images/aura-jean-antoine--emaratiscents.jpg",
@@ -56571,8 +56574,7 @@
               "kind": "full",
               "ml": 100,
               "price": 19500,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-19"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/existence--emaratiscents.jpg",
@@ -130032,8 +130034,7 @@
               "kind": "full",
               "ml": 100,
               "price": 24500,
-              "first_seen": "2026-07-18",
-              "sold_since": "2027-01-01"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/outlands--emaratiscents.jpg",
@@ -165097,8 +165098,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2350,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-21"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/teriaq-gift-set--emaratiscents.jpg",
@@ -182823,8 +182823,7 @@
               "kind": "full",
               "ml": 150,
               "price": 2450,
-              "first_seen": "2026-07-18",
-              "sold_since": "2027-01-01"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/wild-colt-bakhur--emaratiscents.jpg",
@@ -209287,7 +209286,8 @@
               "kind": "full",
               "ml": 100,
               "price": 1750,
-              "first_seen": "2026-11-04"
+              "first_seen": "2026-11-04",
+              "sold_since": "2027-01-01"
             }
           ],
           "image": "images/cedrus-blanc--emaratiscents.jpg",
@@ -232473,8 +232473,7 @@
               "kind": "full",
               "ml": 200,
               "price": 2550,
-              "first_seen": "2026-11-20",
-              "sold_since": "2026-12-30"
+              "first_seen": "2026-11-20"
             }
           ],
           "image": "images/blue-laverne-bakhur-jaguar--emaratiscents.jpg",
@@ -246220,6 +246219,33 @@
           ],
           "image": "images/laverne-gift-set-for-him--emaratiscents.jpg",
           "product_url": "https://emaratiscents.com/products/laverne-gift-set-for-him"
+        }
+      ],
+      "_hero_source": "emaratiscents"
+    },
+    {
+      "id": "asad-zanzibar-gift-set",
+      "name_ar": "Asad Zanzibar Gift Set",
+      "name_en": "Asad Zanzibar Gift Set",
+      "brand": "Lattafa",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/asad-zanzibar-gift-set.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 1850,
+              "first_seen": "2027-01-01"
+            }
+          ],
+          "image": "images/asad-zanzibar-gift-set--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/asad-zanzibar-gift-set"
         }
       ],
       "_hero_source": "emaratiscents"
