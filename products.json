@@ -168994,6 +168994,13 @@
           "offers": [
             {
               "kind": "full",
+              "ml": 30,
+              "price": 9500,
+              "first_seen": "2027-01-01",
+              "sold_since": "2027-01-01"
+            },
+            {
+              "kind": "full",
               "ml": 100,
               "price": 15800,
               "first_seen": "2027-01-01",
@@ -194243,6 +194250,13 @@
           "name": "mazaya",
           "url": "https://mazaya.eg/",
           "offers": [
+            {
+              "kind": "full",
+              "ml": 50,
+              "price": 21700,
+              "first_seen": "2027-01-01",
+              "sold_since": "2027-01-01"
+            },
             {
               "kind": "full",
               "ml": 100,
