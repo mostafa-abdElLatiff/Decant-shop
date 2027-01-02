@@ -1598,8 +1598,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1650,
-              "first_seen": "2026-07-18",
-              "sold_since": "2027-01-01"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/9pm--emaratiscents.jpg",
@@ -30731,8 +30730,7 @@
               "kind": "full",
               "ml": 100,
               "price": 12200,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-13"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/caden--emaratiscents.jpg",
@@ -101105,8 +101103,7 @@
               "kind": "full",
               "ml": 100,
               "price": 2000,
-              "first_seen": "2026-07-18",
-              "sold_since": "2027-01-02"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/liquid-brun--emaratiscents.jpg",
@@ -106752,8 +106749,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1550,
-              "first_seen": "2026-07-18",
-              "sold_since": "2027-01-01"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/marwa--emaratiscents.jpg",
@@ -144394,8 +144390,7 @@
               "kind": "full",
               "ml": 100,
               "price": 24000,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-31"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/remain--emaratiscents.jpg",
@@ -147694,8 +147689,7 @@
               "kind": "full",
               "ml": 100,
               "price": 12700,
-              "first_seen": "2026-07-18",
-              "sold_since": "2026-12-16"
+              "first_seen": "2026-07-18"
             }
           ],
           "image": "images/royal-incense--emaratiscents.jpg",
@@ -166303,7 +166297,8 @@
               "kind": "full",
               "ml": 205,
               "price": 4200,
-              "first_seen": "2026-07-21"
+              "first_seen": "2026-07-21",
+              "sold_since": "2027-01-02"
             }
           ],
           "image": "images/the-alpha-bundle--emaratiscents.jpg",
@@ -176737,8 +176732,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1700,
-              "first_seen": "2026-07-19",
-              "sold_since": "2026-12-31"
+              "first_seen": "2026-07-19"
             }
           ],
           "image": "images/vanilla-voyage-maison-asrar--emaratiscents.jpg",
@@ -188701,7 +188695,7 @@
             }
           ],
           "image": "images/qasida-signature--emaratiscents.jpg",
-          "product_url": "https://emaratiscents.com/products/qasida-signature-100-ml"
+          "product_url": "https://emaratiscents.com/products/qasida-signature-200-ml"
         },
         {
           "name": "eldesoki-fragrances",
@@ -188786,8 +188780,7 @@
               "kind": "full",
               "ml": 100,
               "price": 1550,
-              "first_seen": "2026-09-17",
-              "sold_since": "2026-12-31"
+              "first_seen": "2026-09-17"
             }
           ],
           "image": "images/qasida-bakhour--emaratiscents.jpg",
@@ -246349,6 +246342,33 @@
         }
       ],
       "_hero_source": "roseperfume"
+    },
+    {
+      "id": "hawas-ice-ultradose",
+      "name_ar": "Hawas Ice Ultradose",
+      "name_en": "Hawas Ice Ultradose",
+      "brand": "Rasasi",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/hawas-ice-ultradose.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "emaratiscents",
+          "url": "https://emaratiscents.com/",
+          "offers": [
+            {
+              "kind": "full",
+              "ml": 100,
+              "price": 2250,
+              "first_seen": "2027-01-02"
+            }
+          ],
+          "image": "images/hawas-ice-ultradose--emaratiscents.jpg",
+          "product_url": "https://emaratiscents.com/products/hawas-ice-ultradose"
+        }
+      ],
+      "_hero_source": "emaratiscents"
     }
   ]
 }
