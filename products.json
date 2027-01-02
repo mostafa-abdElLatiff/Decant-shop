@@ -12044,7 +12044,8 @@
               "kind": "decant",
               "ml": 55,
               "price": 800,
-              "first_seen": "2026-12-24"
+              "first_seen": "2026-12-24",
+              "sold_since": "2027-01-02"
             },
             {
               "kind": "full",
@@ -246297,6 +246298,51 @@
         }
       ],
       "_hero_source": "emaratiscents"
+    },
+    {
+      "id": "rifaaqat-ume-by-paris-corner-eau-de-parfum-85ml",
+      "name_ar": "",
+      "name_en": "Rifaaqat Ume by Paris Corner Eau de Parfum 85ml",
+      "brand": "Paris Corner",
+      "category": "dupe",
+      "dupe_of": [],
+      "image": "images/rifaaqat-ume-by-paris-corner-eau-de-parfum-85ml.jpg",
+      "accords": [],
+      "stores": [
+        {
+          "name": "roseperfume",
+          "url": "https://roseperfume.online/",
+          "offers": [
+            {
+              "kind": "decant",
+              "ml": 5,
+              "price": 130,
+              "first_seen": "2027-01-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 10,
+              "price": 240,
+              "first_seen": "2027-01-02"
+            },
+            {
+              "kind": "decant",
+              "ml": 30,
+              "price": 650,
+              "first_seen": "2027-01-02"
+            },
+            {
+              "kind": "full",
+              "ml": 85,
+              "price": 1750,
+              "first_seen": "2027-01-02"
+            }
+          ],
+          "image": "images/rifaaqat-ume-by-paris-corner-eau-de-parfum-85ml--roseperfume.jpg",
+          "product_url": "https://roseperfume.online/products/rifaaqat-ume-by-paris-corner-eau-de-parfum-85ml"
+        }
+      ],
+      "_hero_source": "roseperfume"
     }
   ]
 }
